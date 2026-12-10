@@ -1,15 +1,24 @@
 # Location Matters
 
-Ranks 150 US metros, then neighborhoods in 10 of them, against a person's
-resume and survey answers. It runs as a claude.ai Artifact:
-https://claude.ai/artifact/4R7KznY12RWafEDc7GK9nY
+Ranks 150 US metros, then 590 neighborhoods across 45 of them, against a
+person's resume and survey answers. The ranking is plain, explainable code; a
+model only reads the resume and explains the result. It runs as a claude.ai
+Artifact (https://claude.ai/artifact/4R7KznY12RWafEDc7GK9nY, private to its
+owner's organization), from any static server, or as a Mac app.
 
-The spec lives in `location_matters.md`.
+![Results for a remote tech worker: the top ten metros on a US map, with Seattle first](docs/screenshot.png)
+
+- [Instructions](docs/INSTRUCTIONS.md): set up, run and use it
+- [System design](docs/SYSTEM-DESIGN.md): architecture, flows, where data lives, limits
+- [File structure](docs/FILE-STRUCTURE.md): what's where
+- [Spec](location_matters.md): goals, constraints, decisions and changelog
 
 ## Layout
 
+The main files; every file is in [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+
 ```
-data/raw/*.csv          editable source data (metros_1-3.csv, districts.csv)
+data/raw/*.csv          editable source data (metros_*.csv, districts*.csv)
 data/build_metros.mjs   validates metro CSVs  -> data/metros.json
 data/build_districts.mjs validates districts  -> data/districts/<metro>.json
 data/bundle.mjs         bundles both          -> app/data.js
@@ -20,7 +29,10 @@ app/index.html          page markup + styles
 app/app.js              UI, resume reading, saving, feedback
 app/survey.js           questions, defaults, profile normalization (pure)
 app/scoring.js          deterministic metro + district ranking (pure)
-tests/                  node:test suites for scoring and profiles
+app/geomap.js           map projection, Voronoi, labels (pure)
+app/listings.js         rent by size, rental-site search links (pure)
+tests/                  node:test suites (44 tests)
+desktop/                the Mac app (Electron)
 samples/resume_sample.txt fictional resume for trying the flow
 ```
 
@@ -32,10 +44,11 @@ Rebuild data after editing a CSV:
 npm run data
 ```
 
-Refetch one neighborhood's photo after changing data/photo_sources.json, then rebundle:
+Refetch one neighborhood's photo after changing data/photo_sources.json, then
+rebuild that city's sprite sheet and rebundle:
 
 ```bash
-node data/fetch_photos.mjs --force --only miami/wynwood && node data/bundle.mjs
+node data/fetch_photos.mjs --force --only miami/wynwood && node data/build_sprites.mjs && node data/bundle.mjs
 ```
 
 Run tests:
@@ -51,8 +64,9 @@ python3 -m http.server 8791 --directory app
 ```
 
 To republish, ask Claude Code to republish `app/index.html` to the artifact URL
-above with `app.js`, `scoring.js`, `survey.js`, `data.js` and every file under
-`photos/` as supporting files. Keep the declared capabilities as they are.
+above with `app.js`, `scoring.js`, `survey.js`, `geomap.js`, `listings.js`,
+`data.js`, `districts/`, `geo/`, `photos/_sprites/` and `photos/_metros/` as
+supporting files. Keep the declared capabilities as they are.
 
 ## Runtime capabilities
 
@@ -71,7 +85,7 @@ cd desktop
 npm install          # once
 npm start            # run it
 npm run dmg          # build dist/Location Matters-1.0.0.dmg
-npx electron smoke-test.mjs   # 13 checks against the packaged UI
+npx electron smoke-test.mjs   # 21 checks against the synced UI
 ```
 
 `sync-renderer.mjs` copies `app/` into `desktop/renderer`, so rebuild the web
@@ -86,3 +100,9 @@ Differences from the web version:
   `claude-opus-5-5` directly.
 - The roommate finder is hidden: listings are shared data and need the web version.
 - Unsigned: first launch needs right-click → Open.
+
+## Licence
+
+Code: [MIT](LICENSE). Photos keep their own Creative Commons or public-domain
+licences, credited in `data/photo_credits.json` and
+`data/metro_photo_credits.json`. Map geometry © OpenStreetMap contributors (ODbL).

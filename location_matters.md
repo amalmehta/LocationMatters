@@ -316,6 +316,8 @@ narrows it down to specific districts/neighborhoods.
 - `app/geomap.js` — map projection, framing, Voronoi, labelling (pure, tested)
 - `app/listings.js` — rent by apartment size and the rental-site search links (pure, tested)
 - `README.md` — how to rebuild data, run tests, and republish
+- `docs/INSTRUCTIONS.md`, `docs/SYSTEM-DESIGN.md`, `docs/FILE-STRUCTURE.md`, `docs/screenshot.png` — setup and use, architecture, what's where, README picture
+- `LICENSE` — MIT for the code; photos and map data keep their own licences
 - `desktop/` — macOS app (Electron): `main.js`, `preload.js` (local storage + Anthropic API in place of the artifact platform), `sync-renderer.mjs`, `smoke-test.mjs`, `icon.icns`
 
 ## DONE CRITERIA
@@ -386,3 +388,4 @@ FUTURE (not in scope):
 - 2026-10-20 — neighborhoods split per city and loaded on demand (initial data 434 KB → 134 KB); cities got their own URLs (`#/<metro>`, back/forward, shareable); city maps became keyboard-navigable and screen-reader readable
 - 2026-11-09 — updated the meta-instructions to the current meta doc
 - 2026-12-10 — updated the meta-instructions to the current meta doc
+- 2026-12-10 — open-sourced: git repo with .gitignore, MIT licence, README screenshot and doc links; added docs/INSTRUCTIONS.md, docs/SYSTEM-DESIGN.md, docs/FILE-STRUCTURE.md
