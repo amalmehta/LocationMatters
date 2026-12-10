@@ -1,0 +1,201 @@
+metro_id,id,name,rent_1br,safety,walkability,transit,nightlife,quiet,family,green,dining,commute_min,tags,blurb
+detroit,midtown_det,Midtown,1300,3,5,4,4,3,2,3,5,5,artsy|student|foodie,Wayne State, the DIA and the city's densest walkable blocks.
+detroit,corktown,Corktown,1400,3,5,3,4,3,3,2,5,5,historic|foodie|young_professional,Detroit's oldest neighborhood, now anchored by the restored train station.
+detroit,downtown_det,Downtown,1500,4,5,5,4,2,2,3,5,5,young_professional|tech,Stadiums, the QLine and renovated skyscrapers full of offices.
+detroit,royal_oak,Royal Oak,1300,5,4,2,4,4,5,4,4,25,suburban|family|nightlife,A walkable suburban downtown with bars and a farmers market.
+detroit,ferndale,Ferndale,1200,4,4,2,4,4,4,3,4,20,lgbtq|artsy|diverse,Nine Mile's indie shops and a long-standing LGBTQ+ community.
+detroit,birmingham,Birmingham,1800,5,4,2,3,5,5,4,5,30,upscale|family|suburban,Boutiques, galleries and the metro's most expensive housing.
+detroit,ann_arbor_det,Dearborn,1100,4,3,2,2,4,5,3,5,20,diverse|family,The largest Arab American community in the US and Ford's headquarters.
+detroit,grosse_pointe,Grosse Pointe,1400,5,3,2,2,5,5,4,4,25,upscale|family|historic,Lakefront mansions and village shopping streets east of the city.
+detroit,new_center,New Center / Boston-Edison,1200,3,4,4,2,4,4,4,4,10,historic|diverse,Grand old homes built by auto executives, now far cheaper.
+detroit,plymouth_det,Plymouth / Northville,1300,5,4,1,3,5,5,4,4,40,suburban|family|historic,Small historic downtowns with good schools west of the city.
+baltimore,fells_point,Fells Point,1600,3,5,3,5,2,3,2,5,10,historic|nightlife|foodie,Cobblestone waterfront streets with the city's oldest pubs.
+baltimore,canton,Canton,1700,4,5,3,4,3,4,4,5,10,young_professional|outdoorsy,Rowhouses around a square with a waterfront promenade.
+baltimore,hampden,Hampden,1400,4,5,3,4,3,4,3,5,15,artsy|foodie|historic,The Avenue's vintage shops and famously eccentric local culture.
+baltimore,mount_vernon,Mount Vernon,1300,3,5,5,4,3,2,3,5,5,historic|lgbtq|artsy,The Peabody, the Walters and the first Washington Monument.
+baltimore,federal_hill,Federal Hill,1600,4,5,4,5,2,3,4,4,10,young_professional|nightlife,A hilltop park with skyline views over the Inner Harbor.
+baltimore,roland_park,Roland Park,1500,5,3,3,2,5,5,5,4,20,upscale|family|historic,One of America's first planned suburbs, now inside the city.
+baltimore,charles_village,Charles Village,1200,3,5,4,3,4,4,4,4,15,student|diverse,Johns Hopkins' painted ladies and a weekly farmers market.
+baltimore,towson,Towson,1500,4,4,3,3,4,5,4,4,25,suburban|family|student,County seat with a university, big malls and quiet streets.
+baltimore,locust_point,Locust Point / Riverside,1700,4,4,3,3,4,4,4,4,10,young_professional|family,Under Armour's campus beside small rowhouse blocks.
+baltimore,ellicott_city,Ellicott City,1700,5,4,2,2,5,5,5,4,35,historic|family|suburban,A stone mill town with top schools, prone to flash flooding.
+st_louis,the_hill,The Hill,1100,4,4,2,3,4,5,3,5,15,historic|foodie|family,Italian-American neighborhood with the city's best red sauce.
+st_louis,central_west_end,Central West End,1400,3,5,4,4,3,3,5,5,10,upscale|historic|foodie,Gilded-age homes, Forest Park and the medical campus.
+st_louis,soulard,Soulard,1100,3,5,3,5,2,3,3,4,5,historic|nightlife,The oldest farmers market in the country and Mardi Gras crowds.
+st_louis,tower_grove,Tower Grove South,1000,3,4,3,3,4,4,5,5,15,diverse|foodie|outdoorsy,Brick homes around a Victorian park with South Grand's restaurants.
+st_louis,clayton,Clayton,1600,5,4,3,3,4,5,4,5,15,upscale|family|suburban,The county's business district with excellent schools.
+st_louis,lafayette_square,Lafayette Square,1300,4,4,3,2,4,4,5,4,10,historic|family,Victorian houses around the city's oldest park.
+st_louis,university_city,University City (Loop),1100,3,5,4,4,3,4,4,5,20,student|diverse|artsy,The Delmar Loop's music venues beside Washington University.
+st_louis,maplewood,Maplewood,1000,4,4,3,3,4,5,3,5,20,suburban|family|foodie,A small main street of breweries and restaurants.
+st_louis,kirkwood,Kirkwood,1300,5,4,3,2,5,5,4,4,30,suburban|family|historic,Train station downtown, big trees and strong schools.
+st_louis,downtown_stl,Downtown / Washington Ave,1000,2,5,4,4,2,2,3,4,5,historic|artsy,Loft conversions in old warehouses by the Arch.
+kansas_city,crossroads,Crossroads Arts District,1200,3,5,4,4,3,2,2,5,5,artsy|foodie|young_professional,First Friday gallery walks and the streetcar line.
+kansas_city,westport,Westport,1100,3,5,3,5,2,3,3,4,10,nightlife|young_professional,The city's oldest bar district with cheap apartments.
+kansas_city,brookside,Brookside,1200,5,4,2,2,5,5,4,4,15,family|historic,Tudor shopping village with tree-lined streets.
+kansas_city,river_market,River Market,1300,4,5,4,3,3,3,3,5,5,foodie|young_professional,A big public market and lofts at the north end of the streetcar.
+kansas_city,waldo,Waldo,1000,4,4,2,3,4,5,3,4,20,family|suburban,Affordable bungalows with a small strip of bars and diners.
+kansas_city,plaza,Country Club Plaza,1400,4,5,2,4,3,3,4,5,10,upscale|historic,Spanish-style shopping district famous for Christmas lights.
+kansas_city,overland_park,Overland Park,1200,5,2,1,2,5,5,4,4,30,suburban|family,Kansas side suburb with some of the metro's best schools.
+kansas_city,northeast_kc,Historic Northeast,900,3,4,3,2,4,4,4,5,10,diverse|historic,Mansions on Gladstone Boulevard and a growing immigrant community.
+kansas_city,lees_summit,Lee's Summit,1100,5,3,1,2,5,5,4,3,35,suburban|family,Growing southeast suburb with a walkable old downtown.
+kansas_city,columbus_park,Columbus Park,1100,3,4,4,3,3,3,2,5,5,diverse|foodie,The city's Little Italy and Vietnamese restaurants near downtown.
+columbus,short_north,Short North,1400,4,5,4,5,2,3,3,5,5,artsy|lgbtq|foodie,Gallery hop arches, restaurants and the densest nightlife.
+columbus,german_village,German Village,1500,5,5,3,3,4,4,4,5,10,historic|upscale,Brick streets and tiny 19th-century cottages south of downtown.
+columbus,clintonville,Clintonville,1200,4,4,3,3,4,5,5,4,20,family|outdoorsy,Ravines, a co-op grocery and solid schools north of campus.
+columbus,grandview,Grandview Heights,1400,5,4,2,3,4,5,4,5,15,family|suburban|foodie,Its own small city with a walkable avenue and good schools.
+columbus,italian_village,Italian Village,1300,4,5,4,4,3,3,2,5,5,young_professional|historic,New infill apartments between Short North and the arena district.
+columbus,osu_campus,University District,1000,3,5,5,4,2,2,3,4,10,student|diverse,Ohio State's doorstep with the cheapest rents in the core.
+columbus,worthington,Worthington,1300,5,4,2,2,5,5,4,4,25,suburban|family|historic,A colonial-style village green and top-rated schools.
+columbus,olde_towne_east,Olde Towne East,1100,3,4,4,2,4,4,3,4,10,historic|diverse,Victorian mansions being restored just east of downtown.
+columbus,dublin_oh,Dublin,1400,5,3,1,2,5,5,5,4,30,suburban|family|tech,Corporate campuses, bike paths and highly rated schools.
+columbus,franklinton,Franklinton,1000,3,4,3,3,3,3,2,4,5,artsy|diverse,Studios and breweries in a long-overlooked area west of downtown.
+indianapolis,broad_ripple,Broad Ripple,1100,3,4,2,5,3,3,4,4,20,nightlife|artsy|outdoorsy,Canal towpath and the city's busiest bar village.
+indianapolis,fountain_square,Fountain Square,1000,3,4,3,4,3,3,3,5,10,artsy|foodie|diverse,Duckpin bowling, murals and a cultural trail to downtown.
+indianapolis,mass_ave,Mass Ave,1300,4,5,3,4,3,2,3,5,5,artsy|young_professional,Theaters and restaurants along a diagonal downtown street.
+indianapolis,irvington,Irvington,900,3,4,2,2,4,4,4,4,20,historic|family,A planned 19th-century suburb with winding streets and old homes.
+indianapolis,carmel,Carmel,1300,5,3,1,2,5,5,5,4,30,suburban|family,Roundabouts, an arts district and nationally ranked schools.
+indianapolis,meridian_kessler,Meridian-Kessler,1100,4,3,2,2,5,5,4,4,15,family|historic|upscale,Large old homes on wide, shaded streets.
+indianapolis,fletcher_place,Fletcher Place / Holy Rosary,1200,4,5,3,3,4,3,3,5,5,historic|foodie,Small walkable blocks beside downtown with popular restaurants.
+indianapolis,speedway,Speedway,900,4,3,1,2,4,4,3,3,20,suburban|family,The town around the Motor Speedway, with a revived main street.
+indianapolis,zionsville,Zionsville,1300,5,3,1,2,5,5,5,4,35,suburban|family|historic,Brick-paved village street and the metro's wealthiest schools.
+indianapolis,garfield_park,Garfield Park,850,3,3,2,2,4,4,5,3,15,family|diverse,Affordable homes beside a conservatory and sunken gardens.
+milwaukee,third_ward,Historic Third Ward,1400,4,5,4,4,3,2,3,5,5,historic|foodie|artsy,Warehouse lofts, the public market and a riverwalk.
+milwaukee,bay_view,Bay View,1100,4,4,3,4,4,4,4,5,15,young_professional|foodie|diverse,Lakefront parks and Kinnickinnic Avenue's bars and restaurants.
+milwaukee,east_side,East Side / Brady Street,1100,3,5,4,5,3,3,4,5,10,student|nightlife|diverse,UWM students, old taverns and a lakeside bluff.
+milwaukee,walkers_point,Walker's Point,1200,3,5,4,5,2,3,2,5,5,lgbtq|nightlife|foodie,Former factories turned bars, with the city's gay nightlife.
+milwaukee,wauwatosa,Wauwatosa,1200,5,4,3,3,4,5,5,4,20,suburban|family,Village shops, the medical complex and the Menomonee River parkway.
+milwaukee,shorewood,Shorewood,1300,5,4,3,2,5,5,4,4,15,family|suburban,Small lakefront suburb with the area's best schools.
+milwaukee,riverwest,Riverwest,900,3,4,3,4,3,3,4,4,10,artsy|diverse,Co-ops, music houses and the city's most bohemian corner.
+milwaukee,washington_heights,Washington Heights,900,4,3,3,2,4,5,4,3,15,family|historic,Bungalows and period revival homes near a big county park.
+milwaukee,downtown_mke,Downtown / Westown,1300,4,5,5,4,3,2,3,4,5,young_professional,Lakefront museums, the arena and new apartment towers.
+milwaukee,oak_creek,Oak Creek,1100,5,2,2,2,5,5,4,3,30,suburban|family,Newer south-side subdivisions with a Metra-style commuter rail stop.
+cincinnati,otr,Over-the-Rhine,1300,3,5,4,5,2,2,3,5,5,historic|foodie|nightlife,The country's largest Italianate district, with Findlay Market.
+cincinnati,hyde_park_cin,Hyde Park,1400,5,4,2,3,4,5,4,5,15,upscale|family,A square lined with shops and some of the city's priciest homes.
+cincinnati,northside_cin,Northside,900,3,4,3,4,3,3,3,4,15,artsy|lgbtq|diverse,Independent venues, a Fourth of July parade and cheap old houses.
+cincinnati,mount_adams,Mount Adams,1300,4,4,2,4,3,2,5,4,5,historic|nightlife,A hillside village of bars with views over the Ohio River.
+cincinnati,oakley,Oakley,1200,4,4,2,4,4,4,3,5,15,young_professional|family,A square with breweries and new shopping on an old industrial site.
+cincinnati,clifton,Clifton,900,3,5,4,3,3,3,4,4,10,student|diverse|historic,The University of Cincinnati, a gaslight district and old mansions.
+cincinnati,covington,Covington,1000,3,4,3,4,3,3,3,5,5,historic|artsy,Across the river in Kentucky, with lower taxes and skyline views.
+cincinnati,madeira,Madeira / Mariemont,1300,5,3,1,2,5,5,4,4,25,suburban|family|historic,Planned garden suburbs with strong schools.
+cincinnati,walnut_hills,Walnut Hills,1000,3,4,4,3,3,3,4,4,10,historic|diverse,Hilltop neighborhood with grand old buildings coming back.
+cincinnati,west_chester,West Chester,1100,5,2,1,2,5,5,3,3,35,suburban|family|diverse,Fast-growing northern suburb between Cincinnati and Dayton.
+cleveland,ohio_city,Ohio City,1200,3,5,4,5,3,3,3,5,5,foodie|young_professional,The West Side Market and the city's densest brewery scene.
+cleveland,tremont,Tremont,1200,3,4,3,4,3,3,3,5,5,artsy|historic|foodie,Church steeples, galleries and restaurants on a hill above the flats.
+cleveland,university_circle,University Circle,1100,4,5,4,3,4,3,5,4,10,student|artsy,Museums, the orchestra and the Cleveland Clinic in one square mile.
+cleveland,lakewood_oh,Lakewood,1000,4,5,4,4,4,4,4,5,15,diverse|family|lgbtq,Dense, walkable first-ring suburb on the lake with cheap rents.
+cleveland,shaker_heights,Shaker Heights,1100,4,4,4,2,5,5,5,4,25,family|historic|diverse,A planned streetcar suburb with rapid transit and strong schools.
+cleveland,detroit_shoreway,Detroit Shoreway / Gordon Square,1000,3,4,3,4,3,3,4,4,10,artsy|lgbtq,A theater district with lakefront access and new housing.
+cleveland,downtown_cle,Downtown / Warehouse District,1200,3,5,5,4,2,2,3,4,5,young_professional|historic,Converted warehouses, stadiums and the lakefront.
+cleveland,rocky_river,Rocky River,1200,5,4,2,2,5,5,4,4,25,suburban|family|upscale,Lakefront suburb with a reservation park and good schools.
+cleveland,little_italy_cle,Little Italy,1100,4,4,4,3,4,3,3,5,10,historic|foodie|student,Murray Hill's restaurants and galleries beside Case Western.
+cleveland,cleveland_heights,Cleveland Heights,900,3,4,4,3,4,4,4,4,20,diverse|family|artsy,Affordable century homes, an arthouse cinema and parks.
+orlando,thornton_park,Thornton Park,1800,4,5,3,4,3,3,4,5,5,young_professional|foodie,Brick streets beside Lake Eola and downtown.
+orlando,winter_park,Winter Park,2000,5,4,2,3,4,5,5,5,15,upscale|family|historic,Park Avenue shopping, museums and chain-of-lakes boat tours.
+orlando,college_park,College Park,1700,4,4,2,3,4,5,4,5,10,family|historic,Streets named for colleges with a small walkable strip.
+orlando,mills_fifty,Mills 50,1600,3,4,2,4,3,3,2,5,5,artsy|diverse|foodie,Murals and the city's Vietnamese business district.
+orlando,baldwin_park,Baldwin Park,2000,5,4,1,2,5,5,5,4,15,family|suburban,A new urbanist community built on an old naval base.
+orlando,lake_nona,Lake Nona,1900,5,3,1,2,5,5,4,4,30,suburban|family|tech,Medical city, tech campuses and brand-new subdivisions.
+orlando,audubon_park,Audubon Park,1600,4,4,2,3,4,4,4,5,10,family|foodie,A garden district with a weekly market and local restaurants.
+orlando,altamonte,Altamonte Springs / Maitland,1600,4,3,2,2,4,4,4,4,25,suburban|family,Affordable apartments with SunRail stops and lakes.
+orlando,downtown_orl,Downtown Orlando,1800,3,5,3,5,2,2,3,4,5,nightlife|young_professional,High-rises, Church Street bars and the sports arena.
+orlando,kissimmee,Kissimmee,1500,3,2,2,3,4,4,3,4,35,suburban|family|diverse,Close to the theme parks with the metro's lowest rents.
+las_vegas,summerlin,Summerlin,1600,5,3,1,3,5,5,5,4,25,suburban|family|outdoorsy,Master-planned west side against Red Rock Canyon.
+las_vegas,henderson,Henderson,1500,5,3,1,2,5,5,4,4,25,suburban|family,Consistently ranked among the safest big suburbs in the country.
+las_vegas,arts_district_lv,Arts District,1400,3,4,3,5,2,2,2,5,5,artsy|nightlife|lgbtq,Antique shops, breweries and First Friday south of downtown.
+las_vegas,downtown_lv,Downtown / Fremont East,1200,2,4,3,5,2,2,2,4,5,nightlife|artsy,Old Vegas casinos, cheap rents and a loud bar strip.
+las_vegas,spring_valley,Spring Valley,1300,4,3,2,3,4,4,3,5,15,diverse|family,Chinatown's restaurants and affordable apartments near the Strip.
+las_vegas,green_valley,Green Valley,1500,5,3,1,3,4,5,4,4,25,suburban|family,Parks, trails and a walkable district of restaurants.
+las_vegas,centennial_hills,Centennial Hills,1400,4,2,1,2,5,5,4,3,35,suburban|family,Newer northwest subdivisions with mountain views.
+las_vegas,southwest_lv,Southwest / Mountains Edge,1500,5,2,1,2,5,5,4,3,25,suburban|family,Quiet newer housing with easy freeway access.
+las_vegas,paradise,Paradise / University,1200,3,3,3,4,3,3,2,4,10,student|diverse,UNLV, the airport and apartments nearest the Strip.
+las_vegas,north_lv,North Las Vegas,1200,3,2,2,2,4,4,3,3,25,suburban|family|diverse,The metro's most affordable newer homes.
+new_orleans,garden_district,Garden District,1700,4,5,4,3,4,4,4,5,10,historic|upscale,Antebellum mansions, oak canopies and the St. Charles streetcar.
+new_orleans,marigny,Faubourg Marigny,1500,3,5,4,5,2,2,2,5,5,lgbtq|nightlife|artsy,Frenchmen Street's live music just downriver from the Quarter.
+new_orleans,uptown_nola,Uptown / Carrollton,1500,4,4,4,3,4,5,4,5,20,student|family|historic,Tulane and Loyola with shotgun houses and Magazine Street shops.
+new_orleans,bywater,Bywater,1400,3,4,3,4,3,3,4,5,10,artsy|lgbtq,Brightly painted cottages, Crescent Park and galleries.
+new_orleans,mid_city,Mid-City,1300,3,4,4,3,4,4,5,5,15,diverse|family|foodie,City Park, the bayou and a streetcar down Canal Street.
+new_orleans,french_quarter,French Quarter,1800,3,5,4,5,1,2,2,5,5,historic|nightlife,The oldest neighborhood in the city, loud and endlessly touristed.
+new_orleans,algiers_point,Algiers Point,1200,4,4,3,2,5,4,4,4,15,historic|family,A quiet ferry ride across the river with Victorian cottages.
+new_orleans,lakeview,Lakeview,1600,4,3,2,2,5,5,4,4,20,family|suburban,Rebuilt after Katrina with newer homes and good schools.
+new_orleans,metairie,Metairie,1300,4,2,2,2,4,5,3,5,20,suburban|family,Jefferson Parish's suburbs with lower flood risk and chain shopping.
+new_orleans,treme,Tremé,1200,2,5,4,3,3,3,3,4,5,historic|diverse|artsy,One of the oldest Black neighborhoods in America, home to jazz.
+richmond,the_fan,The Fan,1400,4,5,3,4,3,4,4,5,5,historic|student|foodie,Rowhouses radiating from Monument Avenue beside VCU.
+richmond,carytown,Carytown / Museum District,1500,4,5,3,4,3,4,4,5,10,foodie|artsy|family,Independent shops, a historic theater and the art museum.
+richmond,church_hill,Church Hill,1300,3,4,3,3,4,4,4,5,5,historic|diverse,St. John's Church, river views and rapidly changing blocks.
+richmond,scotts_addition,Scott's Addition,1500,4,4,3,5,3,2,2,5,10,young_professional|nightlife,Old warehouses turned breweries, cideries and apartments.
+richmond,shockoe_bottom,Shockoe Bottom,1300,3,5,4,4,2,2,2,4,5,historic|nightlife,Cobblestone streets by the river with a difficult, important history.
+richmond,northside_rva,Northside (Bellevue),1200,4,4,3,2,4,5,5,4,15,family|historic,Affordable older homes near a big park and the river.
+richmond,manchester_rva,Manchester,1400,3,4,3,3,3,3,3,4,5,artsy|young_professional,South-side warehouses converted to lofts with skyline views.
+richmond,west_end_rva,Short Pump / West End,1500,5,2,1,2,5,5,4,4,30,suburban|family,Shopping, newer houses and the area's top-rated schools.
+richmond,forest_hill,Forest Hill,1300,4,4,2,2,5,5,5,4,15,family|outdoorsy,Next to the James River park system with trails and rapids.
+richmond,jackson_ward,Jackson Ward,1200,3,5,4,3,3,3,2,4,5,historic|diverse|artsy,Once called Black Wall Street, with ornate ironwork porches.
+sacramento,midtown_sac,Midtown,1700,3,5,3,5,3,3,4,5,5,foodie|artsy|lgbtq,Grid of Victorians with the region's best restaurants and bars.
+sacramento,east_sacramento,East Sacramento,1800,5,4,2,2,5,5,5,4,10,family|upscale|historic,The Fabulous Forties' mansions under a heavy tree canopy.
+sacramento,land_park,Land Park,1800,4,4,2,2,5,5,5,4,10,family|outdoorsy,A big park, the zoo and quiet streets south of downtown.
+sacramento,downtown_sac,Downtown / R Street,1800,3,5,4,4,3,2,3,5,5,young_professional|government,The Capitol, the arena and converted warehouse apartments.
+sacramento,curtis_park,Curtis Park,1700,4,4,3,2,5,5,4,4,10,family|historic,Craftsman homes around a neighborhood park with light rail.
+sacramento,davis,Davis,1900,5,5,3,3,4,5,5,4,25,student|outdoorsy|family,A bicycle city built around UC Davis, famously flat and green.
+sacramento,folsom,Folsom,2000,5,3,2,2,5,5,5,4,30,suburban|family|outdoorsy,A lake, bike trails and strong schools east of the city.
+sacramento,natomas,Natomas,1600,4,3,2,2,4,4,3,4,15,suburban|family|diverse,Newer affordable housing near the airport, behind levees.
+sacramento,oak_park,Oak Park,1500,3,4,3,3,3,3,3,4,10,diverse|artsy,Historic Black neighborhood with new cafés and rising prices.
+sacramento,roseville,Roseville,1700,5,3,1,2,5,5,4,4,30,suburban|family,Shopping, newer subdivisions and a commuter train station.
+boise,north_end,North End,1500,5,4,3,3,4,5,5,4,10,historic|outdoorsy|family,Tree-lined streets below the foothills trailheads.
+boise,downtown_boise,Downtown,1600,4,5,3,4,3,2,4,5,5,young_professional|foodie,Basque Block, the greenbelt and a compact walkable core.
+boise,east_end,East End / Harrison Blvd,1600,5,4,2,2,5,5,5,4,10,upscale|family|historic,Grand old homes along a boulevard famous for Christmas lights.
+boise,boise_bench,The Bench,1300,4,3,2,2,4,4,3,4,10,diverse|family,The city's most affordable older homes on a plateau above downtown.
+boise,hyde_park_boise,Hyde Park,1600,5,4,2,3,4,5,5,5,10,historic|family|foodie,A tiny walkable business district inside the North End.
+boise,meridian,Meridian,1400,5,2,1,2,5,5,4,4,25,suburban|family,Fast-growing suburb with new schools and subdivisions.
+boise,eagle,Eagle,1700,5,3,1,2,5,5,5,4,25,suburban|family|upscale,Riverside town with the metro's most expensive homes.
+boise,garden_city,Garden City,1300,3,3,2,3,4,3,4,4,10,artsy|diverse,Riverside warehouses turned studios and breweries.
+boise,southeast_boise,Southeast Boise,1500,5,3,2,2,5,5,5,3,15,family|outdoorsy|student,Boise State nearby with greenbelt access and newer homes.
+boise,nampa,Nampa,1100,4,2,1,2,5,4,3,3,35,suburban|family|diverse,The valley's cheapest housing, a half-hour from downtown.
+asheville,downtown_avl,Downtown,1700,3,5,2,5,2,2,3,5,5,artsy|foodie|nightlife,Art Deco buildings, buskers and a dense restaurant scene.
+asheville,west_asheville,West Asheville,1500,4,4,2,4,3,4,4,5,10,artsy|family|foodie,Haywood Road's bars and shops with cheaper bungalows.
+asheville,montford,Montford,1600,4,4,2,2,4,4,4,4,5,historic|family,Victorian B&Bs and old homes on a ridge beside downtown.
+asheville,river_arts,River Arts District,1500,3,3,2,3,3,2,4,5,5,artsy|outdoorsy,Working studios in old mills along the French Broad River.
+asheville,north_asheville,North Asheville,1700,5,3,2,2,5,5,5,4,10,upscale|family|outdoorsy,Grove Park Inn, the botanical gardens and UNC Asheville.
+asheville,biltmore_village,Biltmore Village,1600,4,4,2,3,4,4,4,4,10,historic|upscale,Tudor shops at the gates of the Biltmore Estate.
+asheville,east_asheville,East Asheville,1400,4,3,2,2,4,5,5,3,10,family|outdoorsy,Quiet homes near the Blue Ridge Parkway and the lake.
+asheville,south_slope,South Slope,1600,3,5,2,5,2,2,2,5,5,nightlife|young_professional,The brewery district just uphill from downtown.
+asheville,oakley_avl,Oakley / Kenilworth,1400,4,3,2,2,5,5,4,3,10,family|suburban,Affordable older homes close to the city with mountain views.
+asheville,black_mountain,Black Mountain,1400,5,4,1,2,5,5,5,4,25,outdoorsy|family|historic,A small mountain town east of the city, hit hard by Helene flooding.
+charleston_sc,downtown_chs,Downtown / South of Broad,2400,4,5,2,4,3,3,3,5,5,historic|upscale,Pastel row houses, the Battery and horse-drawn carriages.
+charleston_sc,wagener_terrace,Wagener Terrace / Hampton Park,2000,4,4,2,3,4,4,5,4,10,family|historic,Quiet streets beside the city's biggest park and The Citadel.
+charleston_sc,west_ashley,West Ashley,1700,4,3,2,2,4,5,4,4,20,suburban|family,Affordable ranch homes with marsh access across the Ashley River.
+charleston_sc,mount_pleasant,Mount Pleasant,2100,5,3,1,3,4,5,4,5,25,suburban|family|beach,Shem Creek restaurants, good schools and quick beach access.
+charleston_sc,james_island,James Island,1900,4,3,2,2,4,5,5,4,20,family|beach|outdoorsy,County park, kayak launches and a short ride to Folly Beach.
+charleston_sc,cannonborough,Cannonborough-Elliotborough,2000,3,5,2,4,3,3,2,5,5,foodie|student|artsy,Small restaurants and shops in a tight grid near the medical center.
+charleston_sc,daniel_island,Daniel Island,2100,5,3,1,2,5,5,5,4,25,suburban|family|upscale,A planned island community with trails and a tennis stadium.
+charleston_sc,north_charleston,North Charleston,1500,3,3,2,2,4,4,3,4,20,diverse|suburban,The metro's cheapest rents near the airport and Boeing plant.
+charleston_sc,folly_beach,Folly Beach,2200,4,4,1,4,3,3,4,4,30,beach|outdoorsy,A surf town with a pier, 20 minutes from downtown.
+charleston_sc,summerville,Summerville,1500,5,3,1,2,5,5,4,3,35,suburban|family|historic,Azalea-filled historic town with newer subdivisions around it.
+savannah,historic_district,Historic District,1700,3,5,3,5,2,3,5,5,5,historic|artsy|nightlife,Twenty-two squares under live oaks, with SCAD buildings throughout.
+savannah,starland,Starland District,1400,3,4,2,4,3,3,3,5,5,artsy|foodie|young_professional,Murals, galleries and new restaurants in old storefronts.
+savannah,ardsley_park,Ardsley Park,1500,4,4,2,2,5,5,5,4,10,family|historic|upscale,1910s homes on wide streets with small parks.
+savannah,thomas_square,Thomas Square,1300,3,4,2,3,4,4,3,4,5,historic|diverse,Victorian houses being restored just south of downtown.
+savannah,tybee_island,Tybee Island,1600,4,3,1,4,4,4,4,4,30,beach|outdoorsy,A small beach town with a lighthouse at the mouth of the river.
+savannah,midtown_sav,Midtown,1300,4,3,2,2,4,5,4,4,15,family|suburban,Affordable postwar homes near the hospitals and the mall.
+savannah,isle_of_hope,Isle of Hope,1600,5,3,1,2,5,5,5,3,20,family|historic|outdoorsy,A tidal-creek village with moss-draped bluff drives.
+savannah,pooler,Pooler,1400,5,2,1,2,5,5,3,3,25,suburban|family,New subdivisions and shopping by the airport.
+savannah,victorian_district,Victorian District,1400,3,5,3,3,3,3,4,4,5,historic|student,Gingerbread houses next to Forsyth Park and SCAD dorms.
+savannah,richmond_hill,Richmond Hill,1400,5,2,1,2,5,5,4,3,30,suburban|family,Quiet bedroom community south of the city with good schools.
+madison,downtown_mad,Downtown / Capitol Square,1600,4,5,5,5,2,2,4,5,5,student|foodie|nightlife,The Capitol, the farmers market and State Street's bars.
+madison,near_east,Near East Side (Willy St),1500,4,5,4,4,3,4,5,5,10,artsy|diverse|foodie,Co-ops, lakeside parks and the city's most progressive blocks.
+madison,monroe_street,Monroe Street / Dudgeon,1700,5,4,3,2,5,5,5,4,10,family|upscale,A shopping street between the arboretum and Lake Wingra.
+madison,tenney_lapham,Tenney-Lapham,1500,4,5,4,3,4,4,5,4,5,young_professional|outdoorsy,Between the two lakes with a beach park and bike paths.
+madison,west_side_mad,Hilldale / West Side,1500,5,4,3,2,5,5,4,4,15,family|suburban,Shopping, hospitals and quiet streets with top schools.
+madison,middleton,Middleton,1600,5,3,2,2,5,5,5,4,20,suburban|family,Its own small downtown and consistently high school ratings.
+madison,atwood,Schenk-Atwood,1500,4,4,3,3,4,4,5,5,10,artsy|family|foodie,A small main street by the lake with a music hall.
+madison,south_madison,South Madison,1200,3,3,3,2,4,4,4,4,10,diverse|family,The city's most affordable area, with a new bus rapid transit line.
+madison,sun_prairie,Sun Prairie,1300,5,2,1,2,5,5,4,3,25,suburban|family,Growing suburb northeast with new schools and subdivisions.
+madison,regent,Regent / Vilas,1700,4,4,4,3,4,4,5,4,5,student|family,Beside campus and the zoo, with Victorian and craftsman homes.
+boulder,downtown_boulder,Downtown / Pearl Street,2300,5,5,4,4,3,3,5,5,5,outdoorsy|upscale|foodie,A pedestrian mall with the Flatirons as a backdrop.
+boulder,chautauqua,Chautauqua / Table Mesa,2200,5,3,3,2,5,5,5,3,10,outdoorsy|family|historic,Trailheads at the door and a historic auditorium under the peaks.
+boulder,north_boulder,North Boulder,2100,5,4,3,2,5,5,5,4,10,family|artsy|outdoorsy,An arts district and newer housing with mountain views.
+boulder,university_hill,University Hill,1800,3,5,4,4,2,2,4,4,5,student|nightlife,CU Boulder's doorstep, loud and the cheapest option in town.
+boulder,gunbarrel,Gunbarrel,1900,5,3,2,2,5,5,4,3,15,suburban|family|tech,Breweries and tech offices in a quieter corner northeast.
+boulder,louisville_co,Louisville,1800,5,4,2,2,5,5,5,4,20,suburban|family,A small historic main street and repeatedly top-ranked schools.
+boulder,lafayette_co,Lafayette,1700,5,3,2,2,5,5,4,4,20,suburban|family|diverse,More affordable than Boulder with its own old downtown.
+boulder,longmont,Longmont,1600,4,3,2,3,4,5,4,4,30,suburban|family|diverse,The area's cheapest housing with a revived main street.
+boulder,martin_acres,Martin Acres,1900,4,4,3,2,4,4,4,3,10,student|family,Small postwar homes, popular with grad students and young families.
+boulder,erie_co,Erie / Superior,1800,5,2,1,2,5,5,5,3,25,suburban|family|outdoorsy,New subdivisions on the plains with wide mountain views.

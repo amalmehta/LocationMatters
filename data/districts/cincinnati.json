@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "metro_id": "cincinnati",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "otr",
+      "name": "Over-the-Rhine",
+      "rent_1br": 1300,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie",
+        "nightlife"
+      ],
+      "blurb": "The country's largest Italianate district, with Findlay Market."
+    },
+    {
+      "id": "hyde_park_cin",
+      "name": "Hyde Park",
+      "rent_1br": 1400,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "family"
+      ],
+      "blurb": "A square lined with shops and some of the city's priciest homes."
+    },
+    {
+      "id": "northside_cin",
+      "name": "Northside",
+      "rent_1br": 900,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "lgbtq",
+        "diverse"
+      ],
+      "blurb": "Independent venues, a Fourth of July parade and cheap old houses."
+    },
+    {
+      "id": "mount_adams",
+      "name": "Mount Adams",
+      "rent_1br": 1300,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "nightlife"
+      ],
+      "blurb": "A hillside village of bars with views over the Ohio River."
+    },
+    {
+      "id": "oakley",
+      "name": "Oakley",
+      "rent_1br": 1200,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "family"
+      ],
+      "blurb": "A square with breweries and new shopping on an old industrial site."
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton",
+      "rent_1br": 900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "diverse",
+        "historic"
+      ],
+      "blurb": "The University of Cincinnati, a gaslight district and old mansions."
+    },
+    {
+      "id": "covington",
+      "name": "Covington",
+      "rent_1br": 1000,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "artsy"
+      ],
+      "blurb": "Across the river in Kentucky, with lower taxes and skyline views."
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira / Mariemont",
+      "rent_1br": 1300,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Planned garden suburbs with strong schools."
+    },
+    {
+      "id": "walnut_hills",
+      "name": "Walnut Hills",
+      "rent_1br": 1000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "diverse"
+      ],
+      "blurb": "Hilltop neighborhood with grand old buildings coming back."
+    },
+    {
+      "id": "west_chester",
+      "name": "West Chester",
+      "rent_1br": 1100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Fast-growing northern suburb between Cincinnati and Dayton."
+    }
+  ]
+}

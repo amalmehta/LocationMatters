@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "metro_id": "denver",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "lodo",
+      "name": "LoDo / Union Station",
+      "rent_1br": 2200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 1,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "Converted warehouses near Coors Field and a hub for trains to the airport."
+    },
+    {
+      "id": "rino",
+      "name": "RiNo (River North)",
+      "rent_1br": 2100,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "Street art, breweries and food halls in the old industrial district."
+    },
+    {
+      "id": "capitol_hill_den",
+      "name": "Capitol Hill",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 2,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "lgbtq",
+        "young_professional",
+        "historic"
+      ],
+      "blurb": "Dense historic apartments near Cheesman Park and Colfax Avenue."
+    },
+    {
+      "id": "highlands",
+      "name": "Highlands (LoHi)",
+      "rent_1br": 2200,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "Pedestrian bridges to downtown with skyline views and patios."
+    },
+    {
+      "id": "wash_park",
+      "name": "Washington Park",
+      "rent_1br": 1900,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "outdoorsy",
+        "upscale"
+      ],
+      "blurb": "Big lakeside park loved by runners, with bungalows and family streets."
+    },
+    {
+      "id": "cherry_creek",
+      "name": "Cherry Creek",
+      "rent_1br": 2400,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "upscale"
+      ],
+      "blurb": "Luxury shopping district with a creek trail to downtown."
+    },
+    {
+      "id": "baker",
+      "name": "Baker / South Broadway",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "young_professional"
+      ],
+      "blurb": "Vintage shops, music venues and Victorian homes on South Broadway."
+    },
+    {
+      "id": "sloans_lake",
+      "name": "Sloan's Lake / West Colfax",
+      "rent_1br": 1900,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "outdoorsy",
+        "family"
+      ],
+      "blurb": "Lakeside paths, paddleboarding and newer townhomes."
+    },
+    {
+      "id": "stapleton",
+      "name": "Central Park (Stapleton)",
+      "rent_1br": 2000,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Planned neighborhood with parks, pools and newer schools near the airport line."
+    },
+    {
+      "id": "golden",
+      "name": "Golden",
+      "rent_1br": 1900,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 4,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "outdoorsy",
+        "student",
+        "family"
+      ],
+      "blurb": "Foothills town with Mines, Coors and trailheads, commuting into Denver."
+    },
+    {
+      "id": "berkeley",
+      "name": "Berkeley / Tennyson",
+      "rent_1br": 1900,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "foodie",
+        "artsy"
+      ],
+      "blurb": "A walkable shopping street beside two lakes in northwest Denver."
+    },
+    {
+      "id": "platt_park",
+      "name": "Platt Park / Old South Pearl",
+      "rent_1br": 1900,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "foodie"
+      ],
+      "blurb": "Sunday farmers market and bungalows near the light rail."
+    },
+    {
+      "id": "five_points",
+      "name": "Five Points",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "diverse",
+        "artsy"
+      ],
+      "blurb": "Denver's historic Black cultural district, once the Harlem of the West."
+    },
+    {
+      "id": "congress_park",
+      "name": "Congress Park",
+      "rent_1br": 1800,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Quiet streets between two big parks and the botanic gardens."
+    },
+    {
+      "id": "university_hills",
+      "name": "University / DU",
+      "rent_1br": 1700,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "student",
+        "family"
+      ],
+      "blurb": "Denver University's area with light rail and quiet blocks."
+    },
+    {
+      "id": "uptown_den",
+      "name": "Uptown / City Park West",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "lgbtq"
+      ],
+      "blurb": "Restaurant row on 17th with hospitals and downtown nearby."
+    },
+    {
+      "id": "green_valley",
+      "name": "Green Valley Ranch",
+      "rent_1br": 1500,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Affordable newer homes near the airport on the A Line."
+    },
+    {
+      "id": "lakewood",
+      "name": "Belmar / Lakewood",
+      "rent_1br": 1600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "A built downtown for the western suburbs with light rail."
+    },
+    {
+      "id": "arvada",
+      "name": "Olde Town Arvada",
+      "rent_1br": 1700,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "suburban"
+      ],
+      "blurb": "Historic square with breweries and a commuter train downtown."
+    },
+    {
+      "id": "littleton",
+      "name": "Littleton",
+      "rent_1br": 1700,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "suburban"
+      ],
+      "blurb": "Main Street, the Platte River trail and highly rated schools."
+    },
+    {
+      "id": "park_hill",
+      "name": "Park Hill",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "diverse",
+        "historic"
+      ],
+      "blurb": "Wide streets, old trees and a long record of integration."
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora (Central)",
+      "rent_1br": 1300,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "family"
+      ],
+      "blurb": "The metro's most affordable rents and its best immigrant food."
+    },
+    {
+      "id": "speer",
+      "name": "Speer / Alamo Placita",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "historic"
+      ],
+      "blurb": "Between downtown and Wash Park with older brick apartments."
+    },
+    {
+      "id": "superior",
+      "name": "Louisville / Superior",
+      "rent_1br": 1900,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Boulder-adjacent towns with trails, schools and quieter prices."
+    }
+  ]
+}

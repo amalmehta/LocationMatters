@@ -1,0 +1,101 @@
+metro_id,id,name,rent_1br,safety,walkability,transit,nightlife,quiet,family,green,dining,commute_min,tags,blurb
+san_francisco,mission,Mission District,3300,2,5,5,5,1,2,3,5,20,artsy|foodie|diverse|young_professional,Sunny microclimate, taquerias, murals and Dolores Park crowds on weekends.
+san_francisco,noe_valley,Noe Valley,3500,4,4,3,2,4,5,3,4,30,family|upscale,Strollers on 24th Street, cafés and a small-town feel inside the city.
+san_francisco,marina,Marina / Cow Hollow,3600,4,5,3,4,3,3,4,4,30,young_professional|upscale|outdoorsy,Waterfront runs by Crissy Field and a lively Chestnut Street bar scene.
+san_francisco,soma,SoMa / Mission Bay,3400,2,4,5,4,2,2,2,4,10,tech|young_professional,New high-rises near tech offices, Oracle Park and Caltrain.
+san_francisco,inner_sunset,Inner Sunset,2800,4,4,4,3,4,4,5,4,35,student|outdoorsy|foodie,Next to Golden Gate Park and UCSF with good cheap eats on Irving Street.
+san_francisco,richmond,Inner / Outer Richmond,2600,4,4,3,2,5,4,5,4,40,family|diverse|foodie|outdoorsy,Foggy and quiet with excellent Asian food and the park and beach nearby.
+san_francisco,castro,Castro,3200,3,5,5,4,3,3,3,4,20,lgbtq|historic,Historic LGBTQ+ heart of the city with the F-line and Muni Metro at the door.
+san_francisco,hayes_valley,Hayes Valley,3500,3,5,5,4,3,2,3,5,15,upscale|artsy|foodie,Boutiques, wine bars and quick access to the symphony and opera.
+san_francisco,nob_hill,Nob Hill / Russian Hill,3300,4,5,4,3,4,3,3,4,15,historic|upscale,Steep streets, cable cars and bay views close to downtown.
+san_francisco,bernal_heights,Bernal Heights,3000,3,4,3,2,4,5,4,3,30,family|artsy|diverse,Village feel on Cortland Avenue with a hilltop off-leash dog park.
+new_york,east_village,East Village,4000,3,5,5,5,1,2,3,5,20,young_professional|artsy|foodie,Dense with bars, restaurants and walk-ups, and always awake.
+new_york,upper_west_side,Upper West Side,3900,4,5,5,3,4,5,5,4,25,family|historic|outdoorsy,Brownstones between Central and Riverside parks with good schools.
+new_york,williamsburg,Williamsburg,3900,3,5,4,5,2,2,3,5,25,artsy|young_professional|foodie,Warehouse conversions, waterfront parks and a big music and dining scene.
+new_york,park_slope,Park Slope,3600,4,5,4,3,4,5,5,4,35,family|historic|outdoorsy,Leafy brownstone blocks next to Prospect Park and known for families.
+new_york,astoria,Astoria,2700,4,5,4,3,3,4,3,5,25,diverse|foodie|young_professional,Great-value Queens neighborhood with Greek food and quick trains into Midtown.
+new_york,harlem,Harlem,2600,3,5,5,3,3,3,4,4,30,historic|diverse|artsy,Rich cultural history with jazz clubs, brownstones and comparatively lower rents.
+new_york,fidi,Financial District,4200,4,5,5,2,3,3,2,3,10,young_professional|tech,Doorman buildings near Wall Street offices and nearly every subway line.
+new_york,chelsea,Chelsea,4400,4,5,5,4,2,2,3,5,15,lgbtq|artsy|upscale,Galleries, the High Line and Chelsea Market in the middle of Manhattan.
+new_york,bushwick,Bushwick,2800,2,5,4,5,2,2,2,4,40,artsy|young_professional|diverse,Street art, DIY venues and lofts at lower rents than Williamsburg.
+new_york,jersey_city,Jersey City (Downtown),3300,4,5,4,3,3,4,3,4,20,young_professional|diverse|tech,Hudson River views, PATH trains into Manhattan and New Jersey taxes instead of New York City's.
+los_angeles,silver_lake,Silver Lake / Echo Park,2600,3,4,2,4,3,3,3,5,30,artsy|lgbtq|young_professional,Creative east side with hills, the reservoir loop and indie cafés.
+los_angeles,santa_monica,Santa Monica,3300,4,5,3,3,3,4,4,4,45,beach|upscale|outdoorsy,Beach city with bike paths, the pier and the Expo line to downtown.
+los_angeles,west_hollywood,West Hollywood,2900,4,5,2,5,2,2,2,5,35,lgbtq|nightlife|upscale,Walkable, lively Sunset Strip and Santa Monica Boulevard with a big LGBTQ+ community.
+los_angeles,downtown_la,Downtown LA,2700,2,5,4,4,1,1,1,5,5,young_professional|artsy|foodie,Loft conversions, Arts District restaurants and the region's most transit.
+los_angeles,koreatown,Koreatown,2100,2,5,4,5,1,2,1,5,15,diverse|foodie|young_professional,Dense, affordable and open late with Korean BBQ and Metro B/D line stops.
+los_angeles,pasadena,Pasadena,2400,4,4,3,3,4,5,4,4,40,family|historic|foodie,Craftsman homes, Old Town, Caltech and mountain views.
+los_angeles,venice,Venice,3200,3,4,2,4,2,2,3,4,50,beach|artsy|outdoorsy,Canals, Abbot Kinney shops and the boardwalk, famously eclectic.
+los_angeles,studio_city,Studio City,2400,4,3,1,3,4,5,3,4,35,family|suburban,Valley living near studios with Ventura Boulevard dining and a car-friendly layout.
+los_angeles,culver_city,Culver City,2800,4,4,3,3,4,4,3,5,35,tech|family|foodie,Tech and media offices, a strong dining scene and the E line.
+los_angeles,long_beach,Long Beach (Belmont Shore),2200,3,4,3,3,4,4,3,4,50,beach|lgbtq|diverse,Relaxed coastal city with its own downtown and lower rents than the Westside.
+seattle,capitol_hill,Capitol Hill,2200,3,5,5,5,2,2,3,5,15,lgbtq|nightlife|young_professional,Seattle's densest nightlife and dining with light rail to downtown and UW.
+seattle,ballard,Ballard,2100,4,4,3,4,3,4,4,5,30,foodie|young_professional|outdoorsy,Breweries, the Sunday market and waterfront parks in an old maritime neighborhood.
+seattle,fremont,Fremont / Wallingford,2100,4,4,3,3,4,4,4,4,25,tech|artsy|family,Quirky, walkable and next to Google and Adobe offices and Gas Works Park.
+seattle,south_lake_union,South Lake Union,2500,3,5,4,3,2,1,3,4,5,tech|young_professional,Amazon's home base with new towers, lake views and a short walk to work.
+seattle,queen_anne,Queen Anne,2200,4,4,3,3,4,4,4,4,15,upscale|historic|family,Hilltop views, Kerry Park and quiet streets near downtown.
+seattle,columbia_city,Columbia City,1800,3,4,4,3,4,4,4,4,25,diverse|family|foodie,Historic main street on the light rail line with a diverse community.
+seattle,university_district,University District,1600,3,5,5,3,2,2,3,4,20,student|foodie,Next to UW with cheap eats, a new light rail station and lots of renters.
+seattle,west_seattle,West Seattle,1900,4,3,2,2,5,5,5,3,35,family|beach|outdoorsy,Alki Beach, skyline views and a small-town feel across the bridge.
+seattle,bellevue,Bellevue (Downtown),2600,5,4,3,3,4,5,4,4,20,tech|upscale|family,Eastside tech hub with Microsoft nearby, top schools and polished towers.
+seattle,greenwood,Greenwood / Phinney Ridge,1900,4,3,2,2,5,5,4,3,30,family|suburban,Quiet residential ridge near Woodland Park Zoo with local shops.
+austin,downtown_austin,Downtown / Rainey,2300,3,5,3,5,1,1,3,5,5,young_professional|nightlife,High-rise living, Rainey Street bars and Lady Bird Lake trails.
+austin,east_austin,East Austin,1800,3,4,2,5,2,2,3,5,15,artsy|foodie|diverse|young_professional,Food trucks, murals and music venues in fast-changing blocks.
+austin,south_congress,South Congress / Bouldin,2000,4,4,2,4,3,3,4,5,15,artsy|foodie|outdoorsy,Iconic SoCo shops and patios with Zilker Park and Barton Springs close by.
+austin,hyde_park,Hyde Park,1500,4,4,2,2,5,4,4,3,15,historic|student|family,Leafy historic bungalows just north of UT with a neighborly feel.
+austin,mueller,Mueller,1900,5,4,2,2,4,5,5,3,20,family|suburban,Planned neighborhood on the old airport with parks, a lake and new homes.
+austin,the_domain,The Domain / North Burnet,1800,4,3,2,4,3,3,2,4,25,tech|young_professional,Apple and other tech campuses beside an outdoor shopping and bar district.
+austin,west_campus,West Campus,1300,3,5,3,4,1,1,2,3,15,student,Dense student housing next to UT at the lowest rents in central Austin.
+austin,zilker,Zilker / Barton Hills,2100,4,3,2,3,4,4,5,3,15,outdoorsy|upscale|family,Greenbelt trails and Barton Springs Pool at the door.
+austin,round_rock,Round Rock,1400,5,2,1,2,5,5,3,2,35,suburban|family|tech,Suburban value near the Dell campus with good schools and a longer commute.
+austin,cherrywood,Cherrywood / French Place,1700,4,3,2,3,4,4,4,4,15,artsy|family,Small bungalows, a local coffee scene and quick access to downtown.
+chicago,lincoln_park,Lincoln Park,2100,4,5,4,4,3,4,5,4,20,young_professional|family|outdoorsy,Lakefront park, the zoo and DePaul students among classic greystones.
+chicago,wicker_park,Wicker Park / Bucktown,2000,3,5,4,5,2,3,3,5,20,artsy|young_professional|foodie,Boutiques, music venues and the 606 elevated trail on the Blue Line.
+chicago,logan_square,Logan Square,1800,3,5,4,4,3,3,4,5,30,artsy|foodie|diverse,Boulevards, craft cocktail bars and a farmers market with rising rents.
+chicago,river_north,River North / Streeterville,2500,4,5,5,4,2,2,2,5,5,young_professional|upscale,Downtown high-rises near the Loop and Magnificent Mile with a big dining scene.
+chicago,lakeview,Lakeview / Wrigleyville,1800,4,5,4,5,2,3,4,4,25,young_professional|lgbtq|nightlife,Northalsted's LGBTQ+ scene, Cubs games and lakefront paths.
+chicago,hyde_park_chi,Hyde Park,1500,3,4,4,2,4,4,5,3,25,student|historic|diverse,University of Chicago area with museums, lakefront parks and Metra to the Loop.
+chicago,andersonville,Andersonville,1600,4,4,3,3,4,4,3,4,35,lgbtq|foodie|family,Swedish-heritage main street with independent shops and a relaxed pace.
+chicago,pilsen,Pilsen,1500,3,4,4,3,3,3,2,4,20,artsy|diverse|foodie,Mexican-American culture, murals and a growing gallery district.
+chicago,west_loop,West Loop / Fulton Market,2500,4,5,4,5,2,2,2,5,10,foodie|tech|young_professional,Restaurant Row next to Google and McDonald's headquarters.
+chicago,evanston,Evanston,1700,4,4,4,2,5,5,4,3,40,family|student|suburban,Lakefront suburb with Northwestern, good schools and the L and Metra to downtown.
+boston,back_bay,Back Bay,3500,4,5,5,4,3,3,4,5,10,historic|upscale|young_professional,Brownstones on Commonwealth Avenue with Newbury Street shopping and the Esplanade.
+boston,south_end,South End,3300,3,5,4,4,3,3,3,5,15,lgbtq|foodie|historic,Victorian row houses, parks and some of Boston's best restaurants.
+boston,jamaica_plain,Jamaica Plain,2600,4,4,4,3,4,4,5,4,25,outdoorsy|artsy|diverse|family,Jamaica Pond and the Arnold Arboretum with a creative, progressive community.
+boston,somerville,Somerville (Davis/Union),2800,4,5,4,4,3,3,3,5,25,young_professional|artsy|foodie|tech,Squares full of bars and restaurants on the Green and Red lines.
+boston,cambridge_central,Cambridge (Central/Kendall),3300,4,5,5,4,2,2,3,5,15,tech|student|young_professional,Biotech and tech campuses next to MIT and Harvard.
+boston,seaport,Seaport,3900,5,4,3,4,3,2,2,4,10,tech|upscale|young_professional,Glassy new waterfront towers near innovation offices and harbor walks.
+boston,brookline,Brookline,2900,5,4,4,2,5,5,4,4,25,family|upscale,Top schools, tree-lined streets and quick Green Line trips into the city.
+boston,north_end,North End,2900,4,5,4,3,2,2,2,5,10,historic|foodie,Boston's Little Italy with narrow historic streets and bakeries.
+boston,allston,Allston / Brighton,2300,3,4,4,4,2,2,3,4,30,student|young_professional,Affordable student-heavy area near BU and BC with a dive-bar music scene.
+boston,dorchester,Dorchester (Savin Hill),2200,3,4,4,2,4,4,3,3,20,diverse|family|beach,Triple-deckers, beaches and Red Line access at lower rents than downtown.
+denver,lodo,LoDo / Union Station,2200,3,5,4,5,2,1,2,5,5,young_professional|nightlife,Converted warehouses near Coors Field and a hub for trains to the airport.
+denver,rino,RiNo (River North),2100,3,4,3,5,2,2,2,5,10,artsy|foodie|young_professional,Street art, breweries and food halls in the old industrial district.
+denver,capitol_hill_den,Capitol Hill,1600,2,5,3,4,2,2,3,4,10,lgbtq|young_professional|historic,Dense historic apartments near Cheesman Park and Colfax Avenue.
+denver,highlands,Highlands (LoHi),2200,4,4,2,4,3,4,3,5,10,upscale|foodie|young_professional,Pedestrian bridges to downtown with skyline views and patios.
+denver,wash_park,Washington Park,1900,5,4,2,2,4,5,5,3,15,family|outdoorsy|upscale,Big lakeside park loved by runners, with bungalows and family streets.
+denver,cherry_creek,Cherry Creek,2400,5,4,2,3,4,4,4,4,15,upscale,Luxury shopping district with a creek trail to downtown.
+denver,baker,Baker / South Broadway,1700,3,4,3,4,3,3,2,4,10,artsy|young_professional,Vintage shops, music venues and Victorian homes on South Broadway.
+denver,sloans_lake,Sloan's Lake / West Colfax,1900,4,3,2,3,4,4,5,3,15,outdoorsy|family,Lakeside paths, paddleboarding and newer townhomes.
+denver,stapleton,Central Park (Stapleton),2000,5,3,2,2,5,5,5,3,25,family|suburban,Planned neighborhood with parks, pools and newer schools near the airport line.
+denver,golden,Golden,1900,5,3,1,2,5,4,5,3,30,outdoorsy|student|family,Foothills town with Mines, Coors and trailheads, commuting into Denver.
+washington_dc,dupont_circle,Dupont Circle,2500,4,5,5,4,3,2,3,5,10,lgbtq|historic|young_professional,Embassy Row, row houses and a busy traffic circle with a Red Line stop.
+washington_dc,logan_circle,Logan Circle / 14th Street,2600,4,5,4,5,2,2,2,5,10,foodie|nightlife|young_professional,DC's restaurant corridor among restored Victorian homes.
+washington_dc,capitol_hill_dc,Capitol Hill,2300,4,5,4,3,4,4,4,4,15,historic|family|government,Row houses, Eastern Market and a short walk to the Capitol.
+washington_dc,columbia_heights,Columbia Heights,2000,3,5,4,4,2,3,3,4,20,diverse|young_professional,Dense and diverse with big-box shopping and Green Line access.
+washington_dc,navy_yard,Navy Yard,2500,4,4,4,4,3,2,4,4,15,young_professional|outdoorsy,New riverfront towers next to Nationals Park and the Anacostia trails.
+washington_dc,georgetown,Georgetown,2700,5,5,2,4,3,3,4,4,20,historic|upscale|student,Cobblestone streets, the C&O Canal and Georgetown University.
+washington_dc,adams_morgan,Adams Morgan,2200,3,5,3,5,1,2,3,4,20,nightlife|diverse|artsy,Late-night bars and global food along 18th Street.
+washington_dc,arlington_clarendon,Arlington (Clarendon/Ballston),2500,5,4,5,4,3,4,3,4,20,young_professional|government|tech,Orange Line corridor with Amazon HQ2 nearby, popular with young professionals.
+washington_dc,alexandria,Old Town Alexandria,2300,5,4,3,3,4,4,4,4,30,historic|family,Colonial-era waterfront town with King Street shops and restaurants.
+washington_dc,silver_spring,Silver Spring,1900,4,4,4,3,4,4,3,4,30,diverse|family,Maryland downtown on the Red Line with a lively arts district and lower rents.
+miami,brickell,Brickell,3000,4,5,4,5,2,2,2,5,5,young_professional|nightlife|upscale,Miami's financial district of towers, rooftop bars and a Metromover.
+miami,wynwood,Wynwood / Edgewater,2700,3,4,3,5,1,1,2,5,10,artsy|nightlife|young_professional,Murals, galleries and breweries next to newer bayfront towers.
+miami,coconut_grove,Coconut Grove,2800,4,4,3,3,4,5,5,4,15,family|outdoorsy|upscale,Leafy bayside village with marinas, parks and a relaxed pace.
+miami,south_beach,South Beach,2600,3,5,3,5,1,1,3,5,25,beach|nightlife|lgbtq,Art Deco hotels, the beach and Ocean Drive nightlife.
+miami,coral_gables,Coral Gables,2700,5,3,2,3,5,5,5,4,20,family|upscale|historic,Mediterranean Revival homes, banyan trees and the University of Miami.
+miami,little_havana,Little Havana,1900,3,4,3,4,2,3,2,5,10,diverse|foodie|historic,Cuban culture on Calle Ocho with cafecito windows and dominoes.
+miami,design_district,Design District / Buena Vista,3000,4,4,2,3,3,3,2,5,15,upscale|artsy,Luxury flagship stores and galleries among quiet older streets.
+miami,north_beach,North Beach,2200,4,3,2,2,4,4,4,3,35,beach|family,Quieter beach living with parks at lower rents than South Beach.
+miami,fort_lauderdale,Fort Lauderdale (Las Olas),2500,4,4,2,4,3,3,3,4,45,beach|lgbtq|young_professional,Canals, Las Olas Boulevard and beaches a Brightline train ride from Miami.
+miami,doral,Doral,2300,4,2,1,2,4,5,3,4,25,family|suburban|diverse,Newer suburb near the airport with Venezuelan food and good schools.

@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "metro_id": "boise",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "north_end",
+      "name": "North End",
+      "rent_1br": 1500,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "outdoorsy",
+        "family"
+      ],
+      "blurb": "Tree-lined streets below the foothills trailheads."
+    },
+    {
+      "id": "downtown_boise",
+      "name": "Downtown",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "foodie"
+      ],
+      "blurb": "Basque Block, the greenbelt and a compact walkable core."
+    },
+    {
+      "id": "east_end",
+      "name": "East End / Harrison Blvd",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "historic"
+      ],
+      "blurb": "Grand old homes along a boulevard famous for Christmas lights."
+    },
+    {
+      "id": "boise_bench",
+      "name": "The Bench",
+      "rent_1br": 1300,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "family"
+      ],
+      "blurb": "The city's most affordable older homes on a plateau above downtown."
+    },
+    {
+      "id": "hyde_park_boise",
+      "name": "Hyde Park",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "family",
+        "foodie"
+      ],
+      "blurb": "A tiny walkable business district inside the North End."
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian",
+      "rent_1br": 1400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Fast-growing suburb with new schools and subdivisions."
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle",
+      "rent_1br": 1700,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "upscale"
+      ],
+      "blurb": "Riverside town with the metro's most expensive homes."
+    },
+    {
+      "id": "garden_city",
+      "name": "Garden City",
+      "rent_1br": 1300,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "diverse"
+      ],
+      "blurb": "Riverside warehouses turned studios and breweries."
+    },
+    {
+      "id": "southeast_boise",
+      "name": "Southeast Boise",
+      "rent_1br": 1500,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "outdoorsy",
+        "student"
+      ],
+      "blurb": "Boise State nearby with greenbelt access and newer homes."
+    },
+    {
+      "id": "nampa",
+      "name": "Nampa",
+      "rent_1br": 1100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 4,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "The valley's cheapest housing, a half-hour from downtown."
+    }
+  ]
+}

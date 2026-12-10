@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "metro_id": "raleigh",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "downtown_raleigh",
+      "name": "Downtown Raleigh",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "government",
+        "foodie"
+      ],
+      "blurb": "State government, Moore Square and a strong restaurant scene."
+    },
+    {
+      "id": "five_points",
+      "name": "Five Points",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Bungalows, a historic theater and quiet shaded streets."
+    },
+    {
+      "id": "north_hills",
+      "name": "North Hills",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "upscale",
+        "family"
+      ],
+      "blurb": "A walkable mixed-use town center inside the beltline."
+    },
+    {
+      "id": "durham_downtown",
+      "name": "Downtown Durham",
+      "rent_1br": 1600,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "tech"
+      ],
+      "blurb": "Tobacco warehouses turned startups, theaters and great food."
+    },
+    {
+      "id": "chapel_hill",
+      "name": "Chapel Hill",
+      "rent_1br": 1700,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "family"
+      ],
+      "blurb": "UNC's college town with a bus system and strong schools."
+    },
+    {
+      "id": "cary",
+      "name": "Cary",
+      "rent_1br": 1600,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "tech"
+      ],
+      "blurb": "Planned, very safe and diverse, next to Research Triangle Park."
+    },
+    {
+      "id": "oakwood",
+      "name": "Historic Oakwood",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "family"
+      ],
+      "blurb": "Victorian houses on the edge of downtown."
+    },
+    {
+      "id": "ninth_street",
+      "name": "Ninth Street / Duke",
+      "rent_1br": 1500,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "foodie"
+      ],
+      "blurb": "Duke's doorstep with bookshops, cafés and forest trails."
+    },
+    {
+      "id": "brier_creek",
+      "name": "Brier Creek",
+      "rent_1br": 1500,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "New apartments and shopping near the airport and RTP."
+    },
+    {
+      "id": "wake_forest",
+      "name": "Wake Forest",
+      "rent_1br": 1400,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Small historic downtown north of the city with newer subdivisions."
+    }
+  ]
+}

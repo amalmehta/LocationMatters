@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "metro_id": "las_vegas",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "summerlin",
+      "name": "Summerlin",
+      "rent_1br": 1600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 3,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Master-planned west side against Red Rock Canyon."
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "rent_1br": 1500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Consistently ranked among the safest big suburbs in the country."
+    },
+    {
+      "id": "arts_district_lv",
+      "name": "Arts District",
+      "rent_1br": 1400,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "nightlife",
+        "lgbtq"
+      ],
+      "blurb": "Antique shops, breweries and First Friday south of downtown."
+    },
+    {
+      "id": "downtown_lv",
+      "name": "Downtown / Fremont East",
+      "rent_1br": 1200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 2,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "nightlife",
+        "artsy"
+      ],
+      "blurb": "Old Vegas casinos, cheap rents and a loud bar strip."
+    },
+    {
+      "id": "spring_valley",
+      "name": "Spring Valley",
+      "rent_1br": 1300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "family"
+      ],
+      "blurb": "Chinatown's restaurants and affordable apartments near the Strip."
+    },
+    {
+      "id": "green_valley",
+      "name": "Green Valley",
+      "rent_1br": 1500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Parks, trails and a walkable district of restaurants."
+    },
+    {
+      "id": "centennial_hills",
+      "name": "Centennial Hills",
+      "rent_1br": 1400,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Newer northwest subdivisions with mountain views."
+    },
+    {
+      "id": "southwest_lv",
+      "name": "Southwest / Mountains Edge",
+      "rent_1br": 1500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Quiet newer housing with easy freeway access."
+    },
+    {
+      "id": "paradise",
+      "name": "Paradise / University",
+      "rent_1br": 1200,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "diverse"
+      ],
+      "blurb": "UNLV, the airport and apartments nearest the Strip."
+    },
+    {
+      "id": "north_lv",
+      "name": "North Las Vegas",
+      "rent_1br": 1200,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "The metro's most affordable newer homes."
+    }
+  ]
+}

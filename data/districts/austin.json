@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "metro_id": "austin",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "downtown_austin",
+      "name": "Downtown / Rainey",
+      "rent_1br": 2300,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 1,
+        "family": 1,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "High-rise living, Rainey Street bars and Lady Bird Lake trails."
+    },
+    {
+      "id": "east_austin",
+      "name": "East Austin",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "diverse",
+        "young_professional"
+      ],
+      "blurb": "Food trucks, murals and music venues in fast-changing blocks."
+    },
+    {
+      "id": "south_congress",
+      "name": "South Congress / Bouldin",
+      "rent_1br": 2000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "outdoorsy"
+      ],
+      "blurb": "Iconic SoCo shops and patios with Zilker Park and Barton Springs close by."
+    },
+    {
+      "id": "hyde_park",
+      "name": "Hyde Park",
+      "rent_1br": 1500,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 4,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "historic",
+        "student",
+        "family"
+      ],
+      "blurb": "Leafy historic bungalows just north of UT with a neighborly feel."
+    },
+    {
+      "id": "mueller",
+      "name": "Mueller",
+      "rent_1br": 1900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Planned neighborhood on the old airport with parks, a lake and new homes."
+    },
+    {
+      "id": "the_domain",
+      "name": "The Domain / North Burnet",
+      "rent_1br": 1800,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "young_professional"
+      ],
+      "blurb": "Apple and other tech campuses beside an outdoor shopping and bar district."
+    },
+    {
+      "id": "west_campus",
+      "name": "West Campus",
+      "rent_1br": 1300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 1,
+        "family": 1,
+        "green": 2,
+        "dining": 3
+      },
+      "tags": [
+        "student"
+      ],
+      "blurb": "Dense student housing next to UT at the lowest rents in central Austin."
+    },
+    {
+      "id": "zilker",
+      "name": "Zilker / Barton Hills",
+      "rent_1br": 2100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "outdoorsy",
+        "upscale",
+        "family"
+      ],
+      "blurb": "Greenbelt trails and Barton Springs Pool at the door."
+    },
+    {
+      "id": "round_rock",
+      "name": "Round Rock",
+      "rent_1br": 1400,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 3,
+        "dining": 2
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "tech"
+      ],
+      "blurb": "Suburban value near the Dell campus with good schools and a longer commute."
+    },
+    {
+      "id": "cherrywood",
+      "name": "Cherrywood / French Place",
+      "rent_1br": 1700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "family"
+      ],
+      "blurb": "Small bungalows, a local coffee scene and quick access to downtown."
+    },
+    {
+      "id": "clarksville",
+      "name": "Clarksville / Old West Austin",
+      "rent_1br": 2300,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "upscale",
+        "foodie"
+      ],
+      "blurb": "Historic freedmen's town beside Shoal Creek, now very central."
+    },
+    {
+      "id": "brentwood",
+      "name": "Brentwood / Crestview",
+      "rent_1br": 1700,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Postwar bungalows with a growing strip of local restaurants."
+    },
+    {
+      "id": "travis_heights",
+      "name": "Travis Heights",
+      "rent_1br": 2100,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "outdoorsy",
+        "family"
+      ],
+      "blurb": "Hilly streets above Lady Bird Lake, next to South Congress."
+    },
+    {
+      "id": "east_riverside",
+      "name": "East Riverside",
+      "rent_1br": 1500,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "student",
+        "diverse"
+      ],
+      "blurb": "Big apartment complexes near the lake with the lowest central rents."
+    },
+    {
+      "id": "allandale",
+      "name": "Allandale",
+      "rent_1br": 1800,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Quiet midcentury homes with good schools and easy shopping."
+    },
+    {
+      "id": "south_lamar",
+      "name": "South Lamar",
+      "rent_1br": 1900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "foodie"
+      ],
+      "blurb": "Apartments and food trucks along a busy restaurant corridor."
+    },
+    {
+      "id": "tarrytown",
+      "name": "Tarrytown",
+      "rent_1br": 2400,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family"
+      ],
+      "blurb": "Mature trees near Lake Austin with the city's priciest central homes."
+    },
+    {
+      "id": "north_loop",
+      "name": "North Loop",
+      "rent_1br": 1700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie"
+      ],
+      "blurb": "Vintage stores and small restaurants in a quiet grid."
+    },
+    {
+      "id": "manor",
+      "name": "Manor / East Travis",
+      "rent_1br": 1300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 3,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 4,
+        "green": 3,
+        "dining": 2
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "New affordable subdivisions east of the city near the Tesla plant."
+    },
+    {
+      "id": "bee_cave",
+      "name": "Bee Cave / Lakeway",
+      "rent_1br": 1900,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Hill Country living by Lake Travis with top schools."
+    },
+    {
+      "id": "pflugerville",
+      "name": "Pflugerville",
+      "rent_1br": 1400,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Affordable newer homes with a lake and a short hop to the Domain."
+    },
+    {
+      "id": "govalle",
+      "name": "Govalle / Holly",
+      "rent_1br": 1800,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "diverse"
+      ],
+      "blurb": "Riverside parks and warehouse bars just east of downtown."
+    },
+    {
+      "id": "crestview_north",
+      "name": "Wooten / North Shoal Creek",
+      "rent_1br": 1500,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Older apartments and houses near the Domain at lower prices."
+    },
+    {
+      "id": "barton_creek",
+      "name": "Barton Creek",
+      "rent_1br": 2300,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "upscale",
+        "outdoorsy",
+        "family"
+      ],
+      "blurb": "Greenbelt trailheads and large homes in the western hills."
+    }
+  ]
+}

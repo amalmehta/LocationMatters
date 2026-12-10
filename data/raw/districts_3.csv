@@ -1,0 +1,71 @@
+metro_id,id,name,rent_1br,safety,walkability,transit,nightlife,quiet,family,green,dining,commute_min,tags,blurb
+san_francisco,potrero_hill,Potrero Hill,3200,4,4,3,3,4,4,4,4,15,family|young_professional,Sunny hilltop streets with skyline views and quick freeway access.
+san_francisco,dogpatch,Dogpatch,3300,3,4,4,3,3,3,3,5,15,artsy|young_professional|foodie,Old shipyard blocks turned lofts, galleries and waterfront parks.
+san_francisco,glen_park,Glen Park,3000,5,4,4,2,5,5,5,4,25,family|outdoorsy,A village center around a BART stop with a canyon park behind it.
+san_francisco,outer_sunset,Outer Sunset,2600,4,4,3,2,5,4,5,4,45,beach|family|outdoorsy,Foggy surf blocks by Ocean Beach with a quiet, slow pace.
+san_francisco,haight,Haight-Ashbury,3000,3,5,4,3,3,3,5,4,25,historic|artsy|student,Victorians, record shops and the park at the end of the street.
+san_francisco,north_beach_sf,North Beach,3200,4,5,4,5,2,2,3,5,15,historic|foodie|nightlife,Italian cafés, City Lights and the city's oldest bar scene.
+san_francisco,soma_west,Hayes Valley West / Alamo Square,3300,3,5,5,3,3,3,4,4,20,historic|artsy,Painted Ladies, a hilltop park and Divisadero's restaurants.
+san_francisco,excelsior,Excelsior,2500,3,4,3,2,4,5,3,4,35,diverse|family,Affordable by SF standards with Filipino and Latino main streets.
+san_francisco,west_portal,West Portal,2900,5,4,4,2,5,5,4,4,30,family|suburban,A small-town shopping street above the Muni tunnel.
+san_francisco,soma_east,Rincon Hill / East Cut,3500,4,5,5,3,3,2,3,4,5,young_professional|tech|upscale,Bay Bridge towers, Salesforce Park and a short walk to the office.
+san_francisco,presidio_heights,Presidio Heights / Laurel,3600,5,4,3,2,5,5,5,4,25,upscale|family|outdoorsy,Quiet mansions at the edge of the Presidio's forest trails.
+san_francisco,tenderloin,Civic Center / Tenderloin,2300,1,5,5,4,2,1,2,5,10,diverse|artsy,The cheapest central rents, excellent food, and real street problems.
+san_francisco,visitacion,Portola / Visitacion Valley,2400,3,3,3,2,4,4,3,3,35,diverse|family,Sunny southeastern slopes with nurseries and new rail service.
+san_francisco,sunset_inner,Parkside,2600,4,4,3,2,5,5,4,4,40,family|beach|outdoorsy,Rows of pastel houses between the park and the zoo.
+new_york,long_island_city,Long Island City,3600,4,5,5,3,3,3,4,4,15,young_professional|tech|artsy,Waterfront towers one subway stop from Midtown, with MoMA PS1.
+new_york,greenpoint,Greenpoint,3500,4,5,4,4,3,3,3,5,30,artsy|foodie|diverse,Polish bakeries, new waterfront parks and a ferry to Manhattan.
+new_york,west_village,West Village,4600,5,5,5,4,3,3,3,5,15,historic|upscale|lgbtq,Crooked streets, townhouses and the city's most photographed blocks.
+new_york,crown_heights,Crown Heights,2800,3,5,5,4,3,3,4,5,35,diverse|artsy|historic,Brownstones, the Brooklyn Museum and the Botanic Garden.
+new_york,bed_stuy,Bedford-Stuyvesant,2900,3,5,5,4,3,4,3,5,35,historic|diverse|artsy,Rows of landmarked brownstones and a strong Black cultural history.
+new_york,sunset_park,Sunset Park,2500,3,5,4,3,4,4,4,5,40,diverse|foodie|family,Chinatown and Little Latin America with harbor views from the park.
+new_york,forest_hills,Forest Hills,2600,5,4,5,2,4,5,4,4,35,family|historic|suburban,Tudor houses, express trains and good schools in Queens.
+new_york,jackson_heights,Jackson Heights,2300,4,5,5,3,3,5,3,5,30,diverse|foodie|family,Garden apartments and arguably the most diverse food in America.
+new_york,upper_east_side,Upper East Side,3700,5,5,5,2,4,5,4,4,25,upscale|family|historic,Museum Mile, prewar buildings and the Second Avenue subway.
+new_york,hoboken,Hoboken,3400,4,5,4,4,3,4,3,5,20,young_professional|nightlife,Mile-square city with PATH trains and a waterfront promenade.
+new_york,ridgewood,Ridgewood,2700,4,5,4,4,3,3,2,5,35,artsy|diverse,Queens side of Bushwick with knitting-mill lofts and cheaper rents.
+new_york,inwood,Inwood,2300,3,4,5,2,4,4,5,4,45,diverse|outdoorsy,Manhattan's northern tip, with the island's last natural forest.
+new_york,dumbo,DUMBO / Brooklyn Heights,4300,5,5,5,3,3,4,4,5,15,upscale|historic|tech,Cobblestones, bridge views and the Brooklyn Heights Promenade.
+new_york,south_bronx,Mott Haven,2300,2,4,5,3,3,3,2,4,25,artsy|diverse,Cheapest rents close to Manhattan, with a growing arts scene.
+los_angeles,highland_park,Highland Park,2300,3,4,3,4,3,3,3,5,20,artsy|diverse|foodie,Figueroa's shops and cafés on the Gold Line, changing fast.
+los_angeles,los_feliz,Los Feliz,2800,4,4,2,4,3,4,5,5,25,upscale|artsy,Hillside homes below Griffith Park with a walkable village.
+los_angeles,sawtelle,Sawtelle / West LA,2700,4,4,2,3,4,4,3,5,25,foodie|diverse|young_professional,Japantown restaurants and quick access to the Westside tech offices.
+los_angeles,eagle_rock,Eagle Rock,2400,4,3,2,3,4,5,4,4,25,family|artsy,Occidental College, craftsman homes and a growing dining strip.
+los_angeles,manhattan_beach,Manhattan Beach,3500,5,4,2,3,4,5,4,4,45,beach|upscale|family,The Strand, volleyball courts and top-rated schools.
+los_angeles,atwater_village,Atwater Village,2400,4,4,2,3,4,4,4,5,25,family|foodie,Small walkable strip by the river bike path and Griffith Park.
+los_angeles,mid_wilshire,Mid-Wilshire / Miracle Mile,2300,4,4,3,3,4,4,3,4,20,historic|diverse,Art Deco apartments by the museums and the new subway line.
+los_angeles,el_segundo,El Segundo,2700,5,3,2,2,4,5,4,4,30,beach|family|tech,Aerospace and media offices beside a quiet small-town grid.
+los_angeles,burbank,Burbank,2300,4,3,2,2,4,5,4,4,30,family|suburban,Studio lots, a walkable downtown and its own small airport.
+los_angeles,glendale,Glendale,2400,4,3,2,3,4,5,4,5,30,family|diverse|suburban,Large Armenian community, big shopping and mountain views.
+los_angeles,echo_park_lake,Chinatown / Lincoln Heights,2000,3,4,4,3,3,3,2,5,10,diverse|artsy,Cheap rents near downtown with galleries moving into old storefronts.
+los_angeles,marina_del_rey,Marina del Rey,2900,4,4,2,3,4,3,3,4,35,beach|young_professional,Boat slips, bike paths and the airport ten minutes away.
+los_angeles,palms,Palms,2200,3,4,3,3,3,3,2,4,25,young_professional|diverse,Dense, cheaper apartments on the E Line between the Westside and Culver.
+los_angeles,san_pedro,San Pedro,2000,3,4,2,3,4,4,4,4,45,beach|diverse|historic,Working port town with cliffs, a waterfront and lower prices.
+seattle,wallingford,Green Lake,2000,4,4,3,2,4,5,5,4,25,family|outdoorsy,A lake loop full of runners with family streets around it.
+seattle,beacon_hill,Beacon Hill,1800,4,4,5,2,4,4,4,5,15,diverse|family|foodie,Light rail, city views and some of Seattle's best cheap food.
+seattle,madison_park,Madison Park / Madrona,2300,5,4,2,2,5,5,5,4,20,upscale|family|beach,Lakeside beaches and quiet streets east of Capitol Hill.
+seattle,belltown,Belltown,2200,3,5,5,5,2,2,2,5,5,young_professional|nightlife,Downtown apartments by the waterfront with the densest bar scene.
+seattle,ravenna,Ravenna / Roosevelt,1900,4,4,4,2,4,5,5,4,20,family|student,Quiet north-end streets with a new light rail station.
+seattle,georgetown,Georgetown,1700,3,4,3,4,3,2,2,4,15,artsy|nightlife,Industrial south-end district of studios, breweries and airplane noise.
+seattle,magnolia,Magnolia,2100,5,3,2,2,5,5,5,3,25,family|outdoorsy|upscale,Quiet peninsula next to Discovery Park's trails and bluffs.
+seattle,mount_baker,Mount Baker,1900,4,3,4,2,5,5,5,3,20,family|diverse,Lake Washington views, big old homes and light rail.
+seattle,kirkland,Kirkland,2400,5,4,2,3,4,5,5,5,25,family|upscale|outdoorsy,Lakefront downtown on the Eastside with beaches and tech offices.
+seattle,redmond,Redmond,2300,5,3,3,2,4,5,4,4,30,tech|family|suburban,Microsoft's campus, the Sammamish trail and new light rail.
+seattle,white_center,White Center / Delridge,1500,3,3,3,3,4,4,4,4,25,diverse|foodie,The area's most affordable rents with Cambodian and Mexican food.
+seattle,first_hill,First Hill,1900,3,5,5,3,3,2,2,4,10,young_professional|student,Hospitals, Seattle University and a streetcar to downtown.
+seattle,phinney_ballard,Crown Hill / Loyal Heights,1800,4,3,2,2,5,5,4,3,30,family|suburban,Affordable north-end bungalows near Ballard's restaurants.
+seattle,issaquah,Issaquah,2100,5,3,1,2,5,5,5,3,35,outdoorsy|family|suburban,Trailheads up three mountains with a small historic downtown.
+austin,clarksville,Clarksville / Old West Austin,2300,4,4,2,3,4,4,4,5,10,historic|upscale|foodie,Historic freedmen's town beside Shoal Creek, now very central.
+austin,brentwood,Brentwood / Crestview,1700,4,3,2,2,4,5,4,4,20,family|suburban,Postwar bungalows with a growing strip of local restaurants.
+austin,travis_heights,Travis Heights,2100,4,4,2,4,4,4,5,5,10,historic|outdoorsy|family,Hilly streets above Lady Bird Lake, next to South Congress.
+austin,east_riverside,East Riverside,1500,3,3,2,3,3,3,3,3,15,student|diverse,Big apartment complexes near the lake with the lowest central rents.
+austin,allandale,Allandale,1800,4,3,2,2,5,5,4,4,20,family|suburban,Quiet midcentury homes with good schools and easy shopping.
+austin,south_lamar,South Lamar,1900,4,3,2,4,3,3,4,5,10,young_professional|foodie,Apartments and food trucks along a busy restaurant corridor.
+austin,tarrytown,Tarrytown,2400,5,3,2,2,5,5,5,4,15,upscale|family,Mature trees near Lake Austin with the city's priciest central homes.
+austin,north_loop,North Loop,1700,4,4,2,3,4,4,3,5,15,artsy|foodie,Vintage stores and small restaurants in a quiet grid.
+austin,manor,Manor / East Travis,1300,3,2,1,2,5,4,3,2,30,suburban|family,New affordable subdivisions east of the city near the Tesla plant.
+austin,bee_cave,Bee Cave / Lakeway,1900,5,2,1,2,5,5,5,3,35,suburban|family|outdoorsy,Hill Country living by Lake Travis with top schools.
+austin,pflugerville,Pflugerville,1400,4,2,1,2,5,5,4,3,30,suburban|family|diverse,Affordable newer homes with a lake and a short hop to the Domain.
+austin,govalle,Govalle / Holly,1800,3,4,2,4,3,3,4,5,10,artsy|diverse,Riverside parks and warehouse bars just east of downtown.
+austin,crestview_north,Wooten / North Shoal Creek,1500,4,3,2,2,4,4,3,4,20,suburban|family|diverse,Older apartments and houses near the Domain at lower prices.
+austin,barton_creek,Barton Creek,2300,5,2,1,2,5,5,5,3,20,upscale|outdoorsy|family,Greenbelt trailheads and large homes in the western hills.

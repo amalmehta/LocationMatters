@@ -1,0 +1,9 @@
+{
+  "name": "location-matters",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node data/build_metros.mjs && node data/build_districts.mjs && node data/bundle.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,71 @@
+metro_id,id,name,rent_1br,safety,walkability,transit,nightlife,quiet,family,green,dining,commute_min,tags,blurb
+chicago,ukrainian_village,Ukrainian Village / East Village,1900,4,5,4,4,3,4,3,5,20,historic|foodie|young_professional,Greystones and old cathedrals with a quieter bar scene than Wicker Park.
+chicago,old_town,Old Town,2100,4,5,5,4,3,3,4,4,10,historic|upscale,Victorian streets, Second City and a quick ride to the Loop.
+chicago,roscoe_village,Roscoe Village,1800,5,4,3,3,4,5,4,4,25,family|suburban,Small-town main street on the North Side, popular with young families.
+chicago,bridgeport,Bridgeport,1400,3,4,4,3,4,4,3,4,20,diverse|artsy,Old Irish and Chinese South Side neighborhood with new galleries.
+chicago,rogers_park,Rogers Park,1300,3,5,5,3,4,4,5,4,40,diverse|student|beach,Lakefront beaches, Loyola University and the city's cheapest rents.
+chicago,south_loop,South Loop,2000,4,5,5,3,3,3,4,4,5,young_professional|student,Museum campus, lakefront and new high-rises beside the Loop.
+chicago,avondale,Avondale,1600,4,4,4,3,4,4,2,4,25,diverse|family,Quiet two-flats just past Logan Square at lower prices.
+chicago,uptown_chi,Uptown,1500,3,5,5,4,3,3,4,5,30,diverse|artsy|lgbtq,Jazz-era theaters, a lakefront park and very mixed blocks.
+chicago,irving_park,Irving Park / Portage Park,1500,4,4,4,2,4,5,4,4,30,family|diverse,Bungalow belt with big yards and reliable Blue Line access.
+chicago,oak_park,Oak Park,1700,4,4,4,2,4,5,4,4,30,family|historic|suburban,Frank Lloyd Wright houses, good schools and two L lines.
+chicago,beverly,Beverly,1300,4,3,3,2,5,5,4,3,40,family|historic,Hilly far South Side streets of large homes with a Metra line.
+chicago,lincoln_square,Lincoln Square,1800,5,5,4,3,4,5,4,5,30,family|foodie|historic,German heritage square with a pedestrian street and a concert hall.
+chicago,humboldt_park,Humboldt Park,1500,3,4,4,3,3,4,5,5,25,diverse|artsy,Puerto Rican culture along Division with a big park at the center.
+chicago,streeterville,Streeterville / Gold Coast,2600,5,5,5,3,3,3,4,4,5,upscale|historic,Lakefront towers, Oak Street beach and the Magnificent Mile.
+boston,beacon_hill,Beacon Hill,3600,5,5,5,2,4,3,3,4,10,historic|upscale,Gaslit brick streets below the State House, the city's oldest look.
+boston,fenway,Fenway / Kenmore,3000,4,5,5,5,2,2,4,5,10,student|nightlife,Ballpark, colleges and the Emerald Necklace parks.
+boston,charlestown,Charlestown,3100,4,4,3,3,4,4,3,4,15,historic|family,Bunker Hill, the Navy Yard and steep rows of colonial houses.
+boston,east_boston,East Boston,2500,3,4,4,3,3,4,3,5,15,diverse|foodie|beach,Harbor views, Latin American food and the shortest hop to the airport.
+boston,cambridge_porter,Cambridge (Porter/North),3100,4,5,5,3,3,4,3,5,20,student|family|foodie,Quieter Cambridge streets near Harvard with a red line stop.
+boston,arlington,Arlington,2700,5,4,3,2,5,5,4,4,30,family|suburban,Bike path, strong schools and a steady commuter bus to Harvard.
+boston,medford,Medford / Tufts,2600,4,4,4,3,4,4,4,4,25,student|family|diverse,Tufts campus, the Mystic River and the new Green Line extension.
+boston,quincy,Quincy,2400,4,4,4,3,4,5,4,4,30,family|diverse|beach,Red Line access, beaches and the lowest prices near the city.
+boston,watertown,Watertown,2600,5,4,3,2,5,5,4,4,30,family|diverse,Armenian community, riverside paths and a quiet grid.
+boston,roslindale,Roslindale,2400,4,4,4,2,4,5,5,4,25,family|diverse|outdoorsy,Village square with a commuter rail stop and the arboretum nearby.
+boston,newton,Newton,3200,5,3,3,2,5,5,4,4,30,family|upscale|suburban,Thirteen villages, top schools and the priciest suburban housing.
+boston,south_boston,South Boston,3000,4,5,4,5,2,3,3,4,15,young_professional|nightlife|beach,Beaches, a dense bar scene and a quick bus to downtown.
+boston,mission_hill,Mission Hill,2400,3,4,5,3,3,2,4,4,15,student|diverse,Hospitals and colleges with the cheapest rents close to the center.
+boston,lexington,Lexington,3100,5,3,2,2,5,5,5,3,35,family|historic|suburban,Revolutionary history, top-ranked schools and big lots.
+denver,berkeley,Berkeley / Tennyson,1900,4,4,2,4,4,4,4,5,15,family|foodie|artsy,A walkable shopping street beside two lakes in northwest Denver.
+denver,platt_park,Platt Park / Old South Pearl,1900,5,4,3,3,4,5,4,5,15,family|foodie,Sunday farmers market and bungalows near the light rail.
+denver,five_points,Five Points,1700,3,4,4,4,3,3,2,4,5,historic|diverse|artsy,Denver's historic Black cultural district, once the Harlem of the West.
+denver,congress_park,Congress Park,1800,4,4,3,3,4,4,5,4,10,family|historic,Quiet streets between two big parks and the botanic gardens.
+denver,university_hills,University / DU,1700,5,3,3,2,5,5,4,3,20,student|family,Denver University's area with light rail and quiet blocks.
+denver,uptown_den,Uptown / City Park West,1700,3,5,4,4,3,3,4,5,5,young_professional|lgbtq,Restaurant row on 17th with hospitals and downtown nearby.
+denver,green_valley,Green Valley Ranch,1500,4,2,2,2,5,5,3,3,35,suburban|family|diverse,Affordable newer homes near the airport on the A Line.
+denver,lakewood,Belmar / Lakewood,1600,4,3,3,3,4,5,4,4,25,suburban|family,A built downtown for the western suburbs with light rail.
+denver,arvada,Olde Town Arvada,1700,5,4,3,3,4,5,4,4,25,family|historic|suburban,Historic square with breweries and a commuter train downtown.
+denver,littleton,Littleton,1700,5,4,3,2,5,5,5,4,30,family|historic|suburban,Main Street, the Platte River trail and highly rated schools.
+denver,park_hill,Park Hill,1800,4,3,3,2,5,5,5,3,15,family|diverse|historic,Wide streets, old trees and a long record of integration.
+denver,aurora,Aurora (Central),1300,3,3,3,2,4,4,3,5,25,diverse|family,The metro's most affordable rents and its best immigrant food.
+denver,speer,Speer / Alamo Placita,1700,4,5,4,4,3,3,4,5,5,young_professional|historic,Between downtown and Wash Park with older brick apartments.
+denver,superior,Louisville / Superior,1900,5,3,1,2,5,5,5,3,35,suburban|family|outdoorsy,Boulder-adjacent towns with trails, schools and quieter prices.
+washington_dc,shaw,Shaw / U Street,2500,3,5,5,5,2,3,2,5,10,nightlife|historic|diverse,Go-go and jazz history with the city's busiest nightlife strip.
+washington_dc,petworth,Petworth,2000,3,4,5,3,4,4,3,4,20,diverse|family,Rowhouses on the Green Line with steadily more restaurants.
+washington_dc,h_street,H Street / Atlas District,2200,3,5,3,5,2,3,2,5,15,nightlife|artsy|young_professional,A streetcar corridor of bars, theaters and new apartments.
+washington_dc,bloomingdale,Bloomingdale,2200,3,4,4,3,4,4,3,4,15,historic|family,Quiet Victorian rows near a reservoir park and Howard University.
+washington_dc,tenleytown,Tenleytown / AU Park,2300,5,4,5,2,5,5,4,4,20,family|student|upscale,Upper Northwest calm with the Red Line and American University.
+washington_dc,brookland,Brookland,2000,4,4,5,2,4,5,4,4,20,family|student|diverse,Catholic University, arts walks and detached houses with yards.
+washington_dc,mount_pleasant,Mount Pleasant,2200,3,5,4,3,4,4,5,5,20,diverse|historic|family,Latino main street beside Rock Creek Park's woods.
+washington_dc,noma,NoMa / Union Market,2400,4,5,5,4,2,2,2,5,10,young_professional|foodie,Food halls and new buildings beside Union Station.
+washington_dc,bethesda,Bethesda,2500,5,4,5,3,4,5,4,5,25,family|upscale|suburban,Maryland downtown on the Red Line with top schools.
+washington_dc,arlington_south,Arlington (Pentagon City/Crystal City),2400,5,4,5,3,4,4,3,4,15,government|tech|young_professional,Amazon HQ2, Metro at the door and the airport minutes away.
+washington_dc,falls_church,Falls Church,2200,5,3,4,2,5,5,4,4,30,family|suburban|diverse,Small city with its own schools, consistently ranked near the top.
+washington_dc,anacostia,Anacostia / Congress Heights,1600,2,4,4,2,4,4,4,3,20,historic|diverse,The city's lowest rents, riverfront parks and major redevelopment.
+washington_dc,glover_park,Glover Park,2200,5,4,3,3,4,4,5,4,20,family|student,Quiet streets above Georgetown with a short main strip.
+washington_dc,reston,Reston,2000,5,3,4,2,5,5,5,4,35,suburban|family|tech,Planned town with lakes, trails and a Silver Line station.
+miami,midtown_miami,Midtown Miami,2800,4,5,3,4,3,3,2,5,10,young_professional|foodie,Walkable grid of towers between Wynwood and the Design District.
+miami,upper_east_side_mia,Upper East Side (MiMo),2300,3,4,3,3,4,4,4,5,15,historic|artsy|diverse,Midcentury motels turned restaurants along Biscayne Boulevard.
+miami,key_biscayne,Key Biscayne,3500,5,3,2,2,5,5,5,4,25,beach|upscale|family,An island village with two parks, beaches and top schools.
+miami,downtown_miami,Downtown / Brickell Key,2700,3,5,4,4,2,2,2,4,5,young_professional|diverse,Metromover loop, bayfront park and the densest housing in Florida.
+miami,allapattah,Allapattah,1700,2,3,3,2,3,3,2,4,10,diverse|artsy,Produce markets and new museums at some of the lowest central rents.
+miami,surfside,Surfside / Bal Harbour,2900,5,4,2,2,5,5,4,4,30,beach|family|upscale,Quiet beach blocks north of Miami Beach with a small town feel.
+miami,pinecrest,Pinecrest,3000,5,2,1,2,5,5,5,4,30,family|upscale|suburban,Large shaded lots, gardens and the area's strongest schools.
+miami,kendall,Kendall,2100,4,2,2,2,4,5,4,4,35,suburban|family|diverse,Sprawling affordable suburb with malls and good schools.
+miami,hollywood_fl,Hollywood,2100,3,4,2,4,3,4,4,4,35,beach|diverse,Beach boardwalk and a walkable downtown between Miami and Lauderdale.
+miami,aventura,Aventura,2600,5,3,2,2,4,5,3,4,30,upscale|family|diverse,High-rises around a huge mall with a new Brightline station.
+miami,miami_shores,Miami Shores,2400,4,3,2,2,5,5,5,4,20,family|historic,Village with old trees, a golf course and strong community feel.
+miami,sweetwater,Sweetwater / West Miami,1800,3,2,2,2,4,4,2,4,20,diverse|family|student,Close to FIU with Cuban and Nicaraguan food and cheaper rents.
+miami,edgewater,Edgewater,2700,3,4,3,3,3,3,3,4,10,young_professional|upscale,Bayfront towers with parks, just north of downtown.
+miami,homestead,Homestead,1600,3,2,1,2,5,4,4,3,50,suburban|family|diverse,Farmland edge of the metro with the lowest prices and long commutes.

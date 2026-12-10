@@ -1,0 +1,33 @@
+{
+  "name": "location-matters-desktop",
+  "productName": "Location Matters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find the US metro, then the neighborhood, that fits your work and life.",
+  "main": "main.js",
+  "scripts": {
+    "sync": "node sync-renderer.mjs",
+    "start": "npm run sync && electron .",
+    "dist": "npm run sync && electron-builder --mac --dir",
+    "dmg": "npm run sync && electron-builder --mac"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.74.0"
+  },
+  "devDependencies": {
+    "electron": "^44.5.1",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.locationmatters.app",
+    "productName": "Location Matters",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "key.html", "renderer/**/*"],
+    "mac": {
+      "category": "public.app-category.lifestyle",
+      "target": ["dmg", "zip"],
+      "icon": "icon.icns",
+      "identity": null
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "metro_id": "st_louis",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "the_hill",
+      "name": "The Hill",
+      "rent_1br": 1100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie",
+        "family"
+      ],
+      "blurb": "Italian-American neighborhood with the city's best red sauce."
+    },
+    {
+      "id": "central_west_end",
+      "name": "Central West End",
+      "rent_1br": 1400,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "historic",
+        "foodie"
+      ],
+      "blurb": "Gilded-age homes, Forest Park and the medical campus."
+    },
+    {
+      "id": "soulard",
+      "name": "Soulard",
+      "rent_1br": 1100,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "nightlife"
+      ],
+      "blurb": "The oldest farmers market in the country and Mardi Gras crowds."
+    },
+    {
+      "id": "tower_grove",
+      "name": "Tower Grove South",
+      "rent_1br": 1000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "outdoorsy"
+      ],
+      "blurb": "Brick homes around a Victorian park with South Grand's restaurants."
+    },
+    {
+      "id": "clayton",
+      "name": "Clayton",
+      "rent_1br": 1600,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "suburban"
+      ],
+      "blurb": "The county's business district with excellent schools."
+    },
+    {
+      "id": "lafayette_square",
+      "name": "Lafayette Square",
+      "rent_1br": 1300,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "family"
+      ],
+      "blurb": "Victorian houses around the city's oldest park."
+    },
+    {
+      "id": "university_city",
+      "name": "University City (Loop)",
+      "rent_1br": 1100,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "student",
+        "diverse",
+        "artsy"
+      ],
+      "blurb": "The Delmar Loop's music venues beside Washington University."
+    },
+    {
+      "id": "maplewood",
+      "name": "Maplewood",
+      "rent_1br": 1000,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "foodie"
+      ],
+      "blurb": "A small main street of breweries and restaurants."
+    },
+    {
+      "id": "kirkwood",
+      "name": "Kirkwood",
+      "rent_1br": 1300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Train station downtown, big trees and strong schools."
+    },
+    {
+      "id": "downtown_stl",
+      "name": "Downtown / Washington Ave",
+      "rent_1br": 1000,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 2,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "artsy"
+      ],
+      "blurb": "Loft conversions in old warehouses by the Arch."
+    }
+  ]
+}

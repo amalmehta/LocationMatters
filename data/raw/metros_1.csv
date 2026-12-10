@@ -1,0 +1,51 @@
+id,name,state,region,lat,lon,pop_m,col_index,rent_1br,home_k,income_k,unemp_pct,tech,finance,healthcare,education,government,manufacturing,hospitality,energy,jan_high_f,jul_high_f,precip_in,snow_in,sunny_days,walkability,transit,outdoor,culture,food,nightlife,airport,state_tax,lean,coastal,hazards
+new_york,New York,NY,Northeast,40.71,-74.01,19.5,187,3800,690,98,4.5,4,5,4,4,3,2,4,1,39,85,47,29,234,5,5,3,5,5,5,5,high,-2,1,flood|hurricane|heat
+los_angeles,Los Angeles,CA,West,34.05,-118.24,12.8,173,2600,950,92,5.0,4,4,4,4,3,3,5,2,68,84,15,0,284,3,3,5,5,5,5,5,high,-2,1,earthquake|wildfire|drought|heat
+chicago,Chicago,IL,Midwest,41.88,-87.63,9.3,113,1900,330,86,4.8,4,5,4,4,3,3,4,1,32,84,38,37,189,5,5,3,5,5,5,5,mid,-2,0,cold|flood|heat
+dallas,Dallas–Fort Worth,TX,South,32.78,-96.80,8.1,103,1500,390,87,3.9,4,5,4,3,3,3,3,3,57,96,37,1,234,2,2,2,4,4,4,5,none,0,0,tornado|heat|hail
+houston,Houston,TX,South,29.76,-95.37,7.3,97,1300,320,80,4.4,3,3,5,3,3,4,3,5,63,94,50,0,204,2,2,2,4,5,4,5,none,0,1,hurricane|flood|heat
+washington_dc,Washington DC,DC,Northeast,38.91,-77.04,6.3,152,2400,560,118,3.4,5,3,4,4,5,1,4,1,44,89,41,14,203,4,5,3,5,5,4,5,high,-2,0,heat|flood
+philadelphia,Philadelphia,PA,Northeast,39.95,-75.17,6.2,106,1800,330,88,4.1,3,4,5,5,3,2,3,1,41,87,47,22,205,5,4,3,5,5,4,4,low,-2,0,flood|heat
+atlanta,Atlanta,GA,Southeast,33.75,-84.39,6.3,105,1700,390,86,3.4,4,4,4,4,3,2,4,1,53,90,50,2,217,2,3,3,4,4,5,5,mid,-1,0,heat|tornado
+miami,Miami,FL,Southeast,25.76,-80.19,6.2,123,2400,580,73,2.8,3,4,4,3,2,1,5,1,76,91,62,0,249,3,3,4,4,5,5,5,none,0,1,hurricane|flood|heat
+phoenix,Phoenix,AZ,Southwest,33.45,-112.07,5.1,105,1400,450,82,3.6,3,4,4,3,3,3,4,2,67,106,8,0,299,2,2,4,3,4,3,5,low,0,0,heat|drought|wildfire
+boston,Boston,MA,Northeast,42.36,-71.06,4.9,148,2900,690,112,3.5,5,5,5,5,3,2,3,1,37,82,44,49,200,5,5,4,5,5,4,5,mid,-2,1,cold|flood|hurricane
+riverside,Riverside–San Bernardino,CA,West,33.95,-117.40,4.7,125,1900,560,85,5.0,2,2,4,3,3,3,3,1,67,96,11,0,280,1,1,4,2,3,2,3,high,0,0,earthquake|wildfire|heat|drought
+san_francisco,San Francisco,CA,West,37.77,-122.42,4.6,190,3000,1250,133,4.0,5,5,4,4,3,2,4,1,58,68,23,0,259,5,5,5,5,5,4,5,high,-2,1,earthquake|wildfire
+detroit,Detroit,MI,Midwest,42.33,-83.05,4.3,92,1100,250,72,4.6,3,3,4,3,3,5,3,1,32,83,33,43,183,2,2,3,4,4,3,4,low,-1,0,cold|flood
+seattle,Seattle,WA,West,47.61,-122.33,4.0,150,2200,780,116,4.3,5,3,4,4,3,3,4,1,48,76,39,6,152,4,4,5,5,5,4,5,none,-2,1,earthquake|wildfire|rain
+minneapolis,Minneapolis–St. Paul,MN,Midwest,44.98,-93.27,3.7,105,1500,370,98,2.9,4,5,5,4,3,4,3,1,24,83,31,54,198,4,4,4,5,4,4,5,high,-1,0,cold|tornado
+tampa,Tampa Bay,FL,Southeast,27.95,-82.46,3.3,103,1700,400,70,3.3,3,4,4,3,3,2,4,1,71,90,47,0,244,2,2,4,3,4,4,4,none,1,1,hurricane|flood|heat
+san_diego,San Diego,CA,West,32.72,-117.16,3.3,160,2500,920,98,4.3,4,3,4,4,5,3,5,1,66,76,10,0,266,3,3,5,4,5,4,4,high,-1,1,earthquake|wildfire|drought
+denver,Denver,CO,Mountain,39.74,-104.99,3.0,112,1800,580,98,3.8,4,4,4,4,4,2,4,3,47,89,15,57,245,3,3,5,4,4,4,5,low,-2,0,wildfire|hail|drought
+baltimore,Baltimore,MD,Northeast,39.29,-76.61,2.8,105,1500,370,94,3.2,3,3,5,5,5,2,3,1,42,88,43,20,213,4,3,3,4,4,4,4,mid,-2,1,flood|heat|hurricane
+st_louis,St. Louis,MO,Midwest,38.63,-90.20,2.8,90,1100,250,78,3.5,3,4,5,4,3,3,3,1,40,89,42,17,203,3,2,3,4,4,3,4,mid,0,0,tornado|flood|heat
+orlando,Orlando,FL,Southeast,28.54,-81.38,2.8,101,1700,400,72,3.3,3,3,4,4,3,2,5,1,72,92,51,0,233,2,2,4,3,4,4,5,none,0,0,hurricane|heat|flood
+charlotte,Charlotte,NC,Southeast,35.23,-80.84,2.8,98,1500,390,80,3.6,3,5,4,3,3,3,3,2,52,90,43,4,218,2,2,3,3,4,3,5,low,0,0,heat|hurricane
+san_antonio,San Antonio,TX,South,29.42,-98.49,2.7,92,1200,300,70,3.8,3,4,4,3,5,2,4,2,63,95,32,0,220,2,2,3,3,4,3,3,none,0,0,heat|flood|drought
+portland_or,Portland,OR,West,45.52,-122.68,2.5,115,1600,530,90,4.0,4,3,4,3,3,3,3,1,47,82,43,4,144,4,4,5,4,5,4,4,high,-2,0,earthquake|wildfire|rain
+austin,Austin,TX,South,30.27,-97.74,2.5,105,1600,500,98,3.5,5,3,3,5,4,2,4,1,62,97,35,0,228,3,2,4,5,5,5,4,none,-1,0,heat|flood|drought
+sacramento,Sacramento,CA,West,38.58,-121.49,2.4,120,1700,560,90,4.8,2,3,4,4,5,2,3,1,54,93,19,0,265,3,2,4,3,4,3,3,high,-1,0,wildfire|flood|heat
+pittsburgh,Pittsburgh,PA,Northeast,40.44,-80.00,2.4,92,1200,220,72,3.6,4,4,5,5,3,3,3,3,36,83,38,43,163,4,3,4,4,4,4,4,low,0,0,flood|cold
+las_vegas,Las Vegas,NV,Southwest,36.17,-115.14,2.3,104,1400,440,72,5.4,2,2,3,3,3,1,5,1,58,104,4,0,294,2,2,4,4,5,5,5,none,0,0,heat|drought
+cincinnati,Cincinnati,OH,Midwest,39.10,-84.51,2.3,90,1100,270,80,3.5,3,4,4,3,3,4,3,1,40,86,42,21,184,3,2,3,4,4,3,4,low,1,0,flood|tornado
+kansas_city,Kansas City,MO,Midwest,39.10,-94.58,2.2,91,1100,290,82,3.1,3,4,4,3,4,3,3,1,39,90,40,18,215,2,2,3,4,4,3,4,mid,0,0,tornado|heat|cold
+columbus,Columbus,OH,Midwest,39.96,-83.00,2.2,92,1100,300,82,3.6,4,4,4,5,5,3,3,1,37,85,40,25,178,3,2,3,4,4,4,4,low,-1,0,tornado|cold
+indianapolis,Indianapolis,IN,Midwest,39.77,-86.16,2.1,89,1100,270,80,3.3,3,3,5,3,4,4,3,1,36,85,42,26,187,2,2,2,3,3,3,4,low,1,0,tornado|cold
+cleveland,Cleveland,OH,Midwest,41.50,-81.69,2.1,88,1000,210,68,4.1,3,3,5,4,3,4,3,1,34,82,39,54,166,3,3,3,4,4,3,4,low,-1,0,cold|lake_snow
+nashville,Nashville,TN,Southeast,36.16,-86.78,2.1,104,1600,440,84,2.9,3,3,5,4,4,3,5,1,48,89,48,6,208,2,2,3,5,4,5,4,none,1,0,tornado|flood|heat
+san_jose,San Jose,CA,West,37.34,-121.89,2.0,210,2800,1450,150,3.9,5,3,4,4,3,4,3,1,60,82,15,0,257,2,3,4,3,4,3,4,high,-2,0,earthquake|wildfire|drought
+virginia_beach,Virginia Beach–Norfolk,VA,Southeast,36.85,-75.98,1.8,98,1400,330,78,3.0,2,3,4,3,5,3,4,1,50,88,47,6,212,2,2,4,3,4,3,3,mid,0,1,hurricane|flood
+jacksonville,Jacksonville,FL,Southeast,30.33,-81.66,1.7,95,1400,350,74,3.3,3,4,4,3,4,2,4,1,65,92,52,0,221,1,2,4,3,3,3,3,none,1,1,hurricane|flood|heat
+providence,Providence,RI,Northeast,41.82,-71.41,1.7,110,1600,420,82,3.9,2,3,5,5,3,3,3,1,37,83,48,34,202,4,3,4,4,5,4,3,mid,-2,1,hurricane|cold|flood
+raleigh,Raleigh,NC,Southeast,35.78,-78.64,1.5,100,1500,440,96,3.2,5,3,4,5,4,2,3,1,51,90,46,6,213,2,2,4,3,4,3,4,low,-1,0,hurricane|heat
+milwaukee,Milwaukee,WI,Midwest,43.04,-87.91,1.6,92,1100,280,74,3.3,3,3,5,4,3,5,3,1,29,80,35,47,188,3,3,3,4,4,4,3,mid,-1,0,cold|lake_snow
+oklahoma_city,Oklahoma City,OK,South,35.47,-97.52,1.4,85,950,230,70,3.3,2,3,4,3,5,3,3,5,49,94,36,8,234,1,1,2,3,3,3,3,mid,2,0,tornado|hail|heat
+louisville,Louisville,KY,South,38.25,-85.76,1.4,88,1000,250,70,4.0,2,3,5,3,3,4,4,2,43,88,46,13,190,2,2,3,4,4,4,3,low,1,0,tornado|flood|heat
+memphis,Memphis,TN,South,35.15,-90.05,1.3,85,1000,230,62,4.5,2,3,5,3,3,3,4,1,50,93,54,4,211,2,1,2,4,4,4,3,none,0,0,tornado|earthquake|heat
+richmond,Richmond,VA,Southeast,37.54,-77.44,1.3,97,1400,360,82,3.1,3,5,4,4,5,2,3,1,48,90,44,10,213,3,2,4,4,4,4,3,mid,-1,0,heat|hurricane
+salt_lake_city,Salt Lake City,UT,Mountain,40.76,-111.89,1.3,108,1400,560,94,2.8,4,4,4,4,4,3,4,2,38,94,16,52,222,3,3,5,3,3,3,5,low,0,0,earthquake|wildfire|air_quality
+birmingham,Birmingham,AL,Southeast,33.52,-86.80,1.2,87,1100,260,70,2.6,2,4,5,4,3,4,3,1,54,91,53,1,210,2,1,3,3,4,3,3,mid,2,0,tornado|heat
+hartford,Hartford,CT,Northeast,41.77,-72.67,1.2,110,1400,340,92,4.0,2,5,5,4,4,4,3,1,34,85,46,45,190,3,2,3,3,3,3,3,high,-1,0,cold|flood|hurricane
+buffalo,Buffalo,NY,Northeast,42.89,-78.88,1.2,90,1100,230,70,4.0,2,3,5,4,4,4,3,1,31,80,40,95,160,3,2,3,4,4,4,3,high,-1,0,cold|lake_snow
+new_orleans,New Orleans,LA,South,29.95,-90.07,1.3,93,1400,280,62,4.2,2,2,4,4,3,3,5,4,63,91,63,0,212,4,3,3,5,5,5,4,low,-1,1,hurricane|flood|heat

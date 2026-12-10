@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "metro_id": "savannah",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "historic_district",
+      "name": "Historic District",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "artsy",
+        "nightlife"
+      ],
+      "blurb": "Twenty-two squares under live oaks, with SCAD buildings throughout."
+    },
+    {
+      "id": "starland",
+      "name": "Starland District",
+      "rent_1br": 1400,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "Murals, galleries and new restaurants in old storefronts."
+    },
+    {
+      "id": "ardsley_park",
+      "name": "Ardsley Park",
+      "rent_1br": 1500,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "upscale"
+      ],
+      "blurb": "1910s homes on wide streets with small parks."
+    },
+    {
+      "id": "thomas_square",
+      "name": "Thomas Square",
+      "rent_1br": 1300,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "diverse"
+      ],
+      "blurb": "Victorian houses being restored just south of downtown."
+    },
+    {
+      "id": "tybee_island",
+      "name": "Tybee Island",
+      "rent_1br": 1600,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "outdoorsy"
+      ],
+      "blurb": "A small beach town with a lighthouse at the mouth of the river."
+    },
+    {
+      "id": "midtown_sav",
+      "name": "Midtown",
+      "rent_1br": 1300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Affordable postwar homes near the hospitals and the mall."
+    },
+    {
+      "id": "isle_of_hope",
+      "name": "Isle of Hope",
+      "rent_1br": 1600,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "historic",
+        "outdoorsy"
+      ],
+      "blurb": "A tidal-creek village with moss-draped bluff drives."
+    },
+    {
+      "id": "pooler",
+      "name": "Pooler",
+      "rent_1br": 1400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "New subdivisions and shopping by the airport."
+    },
+    {
+      "id": "victorian_district",
+      "name": "Victorian District",
+      "rent_1br": 1400,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "student"
+      ],
+      "blurb": "Gingerbread houses next to Forsyth Park and SCAD dorms."
+    },
+    {
+      "id": "richmond_hill",
+      "name": "Richmond Hill",
+      "rent_1br": 1400,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Quiet bedroom community south of the city with good schools."
+    }
+  ]
+}

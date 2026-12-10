@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "metro_id": "charlotte",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "noda",
+      "name": "NoDa",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "Arts district with music venues, breweries and a light rail stop."
+    },
+    {
+      "id": "south_end",
+      "name": "South End",
+      "rent_1br": 1800,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife",
+        "foodie"
+      ],
+      "blurb": "New apartments along the rail trail with patios everywhere."
+    },
+    {
+      "id": "dilworth",
+      "name": "Dilworth",
+      "rent_1br": 1900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "upscale"
+      ],
+      "blurb": "Tree-lined streets of bungalows beside Freedom Park."
+    },
+    {
+      "id": "plaza_midwood",
+      "name": "Plaza Midwood",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "diverse",
+        "foodie"
+      ],
+      "blurb": "Vintage stores, dive bars and a mix of old and new residents."
+    },
+    {
+      "id": "uptown_clt",
+      "name": "Uptown",
+      "rent_1br": 1900,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "upscale"
+      ],
+      "blurb": "Banking towers, arenas and high-rise apartments."
+    },
+    {
+      "id": "myers_park",
+      "name": "Myers Park",
+      "rent_1br": 2100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "historic"
+      ],
+      "blurb": "Grand homes under old willow oaks with top schools."
+    },
+    {
+      "id": "ballantyne",
+      "name": "Ballantyne",
+      "rent_1br": 1700,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Corporate campuses and new subdivisions in the far south."
+    },
+    {
+      "id": "university_city_clt",
+      "name": "University City",
+      "rent_1br": 1400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "student",
+        "diverse"
+      ],
+      "blurb": "UNC Charlotte, big apartment complexes and a light rail line."
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie",
+        "family"
+      ],
+      "blurb": "Small walkable neighborhood by the hospitals with good restaurants."
+    },
+    {
+      "id": "matthews",
+      "name": "Matthews",
+      "rent_1br": 1500,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Small-town center southeast of the city with a Saturday market."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "metro_id": "houston",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "montrose",
+      "name": "Montrose",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "lgbtq",
+        "artsy",
+        "foodie"
+      ],
+      "blurb": "Houston's most walkable, most eclectic neighborhood with the Menil museums."
+    },
+    {
+      "id": "heights",
+      "name": "The Heights",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "family",
+        "foodie"
+      ],
+      "blurb": "Victorian bungalows, a hike-and-bike trail and White Oak bars."
+    },
+    {
+      "id": "midtown_hou",
+      "name": "Midtown",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "Light rail, dense apartments and the city's biggest bar cluster."
+    },
+    {
+      "id": "rice_village",
+      "name": "Rice Village / West U",
+      "rent_1br": 2000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "student",
+        "upscale"
+      ],
+      "blurb": "Shops by Rice University with excellent schools next door."
+    },
+    {
+      "id": "museum_district",
+      "name": "Museum District",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "student",
+        "family"
+      ],
+      "blurb": "Nineteen museums, Hermann Park and the medical center."
+    },
+    {
+      "id": "eado",
+      "name": "EaDo",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "nightlife",
+        "diverse"
+      ],
+      "blurb": "Warehouse murals, soccer and baseball stadiums east of downtown."
+    },
+    {
+      "id": "garden_oaks",
+      "name": "Garden Oaks / Oak Forest",
+      "rent_1br": 1700,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Mid-century ranch homes on big lots inside the loop."
+    },
+    {
+      "id": "sugar_land",
+      "name": "Sugar Land",
+      "rent_1br": 1600,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Master-planned and very diverse, with highly rated schools."
+    },
+    {
+      "id": "energy_corridor",
+      "name": "Energy Corridor",
+      "rent_1br": 1500,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Oil and gas campuses beside Terry Hershey Park trails."
+    },
+    {
+      "id": "third_ward",
+      "name": "Third Ward",
+      "rent_1br": 1300,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 2,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "diverse",
+        "student"
+      ],
+      "blurb": "Historic Black neighborhood near TSU and UH, with Project Row Houses."
+    }
+  ]
+}

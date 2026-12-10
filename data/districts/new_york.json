@@ -1,0 +1,530 @@
+{
+  "version": 1,
+  "metro_id": "new_york",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "east_village",
+      "name": "East Village",
+      "rent_1br": 4000,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 5,
+        "quiet": 1,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "artsy",
+        "foodie"
+      ],
+      "blurb": "Dense with bars, restaurants and walk-ups, and always awake."
+    },
+    {
+      "id": "upper_west_side",
+      "name": "Upper West Side",
+      "rent_1br": 3900,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "outdoorsy"
+      ],
+      "blurb": "Brownstones between Central and Riverside parks with good schools."
+    },
+    {
+      "id": "williamsburg",
+      "name": "Williamsburg",
+      "rent_1br": 3900,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "young_professional",
+        "foodie"
+      ],
+      "blurb": "Warehouse conversions, waterfront parks and a big music and dining scene."
+    },
+    {
+      "id": "park_slope",
+      "name": "Park Slope",
+      "rent_1br": 3600,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "outdoorsy"
+      ],
+      "blurb": "Leafy brownstone blocks next to Prospect Park and known for families."
+    },
+    {
+      "id": "astoria",
+      "name": "Astoria",
+      "rent_1br": 2700,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "Great-value Queens neighborhood with Greek food and quick trains into Midtown."
+    },
+    {
+      "id": "harlem",
+      "name": "Harlem",
+      "rent_1br": 2600,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "diverse",
+        "artsy"
+      ],
+      "blurb": "Rich cultural history with jazz clubs, brownstones and comparatively lower rents."
+    },
+    {
+      "id": "fidi",
+      "name": "Financial District",
+      "rent_1br": 4200,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 3
+      },
+      "tags": [
+        "young_professional",
+        "tech"
+      ],
+      "blurb": "Doorman buildings near Wall Street offices and nearly every subway line."
+    },
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "rent_1br": 4400,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "lgbtq",
+        "artsy",
+        "upscale"
+      ],
+      "blurb": "Galleries, the High Line and Chelsea Market in the middle of Manhattan."
+    },
+    {
+      "id": "bushwick",
+      "name": "Bushwick",
+      "rent_1br": 2800,
+      "commute_min": 40,
+      "ratings": {
+        "safety": 2,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "young_professional",
+        "diverse"
+      ],
+      "blurb": "Street art, DIY venues and lofts at lower rents than Williamsburg."
+    },
+    {
+      "id": "jersey_city",
+      "name": "Jersey City (Downtown)",
+      "rent_1br": 3300,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "diverse",
+        "tech"
+      ],
+      "blurb": "Hudson River views, PATH trains into Manhattan and New Jersey taxes instead of New York City's."
+    },
+    {
+      "id": "long_island_city",
+      "name": "Long Island City",
+      "rent_1br": 3600,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "tech",
+        "artsy"
+      ],
+      "blurb": "Waterfront towers one subway stop from Midtown, with MoMA PS1."
+    },
+    {
+      "id": "greenpoint",
+      "name": "Greenpoint",
+      "rent_1br": 3500,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "diverse"
+      ],
+      "blurb": "Polish bakeries, new waterfront parks and a ferry to Manhattan."
+    },
+    {
+      "id": "west_village",
+      "name": "West Village",
+      "rent_1br": 4600,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "upscale",
+        "lgbtq"
+      ],
+      "blurb": "Crooked streets, townhouses and the city's most photographed blocks."
+    },
+    {
+      "id": "crown_heights",
+      "name": "Crown Heights",
+      "rent_1br": 2800,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "artsy",
+        "historic"
+      ],
+      "blurb": "Brownstones, the Brooklyn Museum and the Botanic Garden."
+    },
+    {
+      "id": "bed_stuy",
+      "name": "Bedford-Stuyvesant",
+      "rent_1br": 2900,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "diverse",
+        "artsy"
+      ],
+      "blurb": "Rows of landmarked brownstones and a strong Black cultural history."
+    },
+    {
+      "id": "sunset_park",
+      "name": "Sunset Park",
+      "rent_1br": 2500,
+      "commute_min": 40,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "family"
+      ],
+      "blurb": "Chinatown and Little Latin America with harbor views from the park."
+    },
+    {
+      "id": "forest_hills",
+      "name": "Forest Hills",
+      "rent_1br": 2600,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "suburban"
+      ],
+      "blurb": "Tudor houses, express trains and good schools in Queens."
+    },
+    {
+      "id": "jackson_heights",
+      "name": "Jackson Heights",
+      "rent_1br": 2300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 5,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "family"
+      ],
+      "blurb": "Garden apartments and arguably the most diverse food in America."
+    },
+    {
+      "id": "upper_east_side",
+      "name": "Upper East Side",
+      "rent_1br": 3700,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "historic"
+      ],
+      "blurb": "Museum Mile, prewar buildings and the Second Avenue subway."
+    },
+    {
+      "id": "hoboken",
+      "name": "Hoboken",
+      "rent_1br": 3400,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "Mile-square city with PATH trains and a waterfront promenade."
+    },
+    {
+      "id": "ridgewood",
+      "name": "Ridgewood",
+      "rent_1br": 2700,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "diverse"
+      ],
+      "blurb": "Queens side of Bushwick with knitting-mill lofts and cheaper rents."
+    },
+    {
+      "id": "inwood",
+      "name": "Inwood",
+      "rent_1br": 2300,
+      "commute_min": 45,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "outdoorsy"
+      ],
+      "blurb": "Manhattan's northern tip, with the island's last natural forest."
+    },
+    {
+      "id": "dumbo",
+      "name": "DUMBO / Brooklyn Heights",
+      "rent_1br": 4300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "historic",
+        "tech"
+      ],
+      "blurb": "Cobblestones, bridge views and the Brooklyn Heights Promenade."
+    },
+    {
+      "id": "south_bronx",
+      "name": "Mott Haven",
+      "rent_1br": 2300,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 2,
+        "walkability": 4,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "diverse"
+      ],
+      "blurb": "Cheapest rents close to Manhattan, with a growing arts scene."
+    }
+  ]
+}

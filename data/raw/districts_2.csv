@@ -1,0 +1,151 @@
+metro_id,id,name,rent_1br,safety,walkability,transit,nightlife,quiet,family,green,dining,commute_min,tags,blurb
+philadelphia,center_city,Center City / Rittenhouse,2100,4,5,5,4,2,3,3,5,5,young_professional|upscale|foodie,Rittenhouse Square park ringed by restaurants with everything walkable.
+philadelphia,fishtown,Fishtown,1700,3,5,4,5,2,3,2,5,15,artsy|nightlife|young_professional,Former working-class riverside blocks now full of music venues and chefs.
+philadelphia,old_city,Old City,2000,4,5,5,4,2,2,3,4,10,historic|artsy,Cobblestones, Independence Hall and First Friday gallery nights.
+philadelphia,graduate_hospital,Graduate Hospital,1900,4,5,4,3,3,4,3,4,10,family|young_professional,Quiet rowhouse blocks a short walk from Center City and Penn.
+philadelphia,university_city,University City,1700,3,5,5,3,3,3,4,4,10,student|diverse,Penn and Drexel campuses with cheap eats and heavy transit.
+philadelphia,northern_liberties,Northern Liberties,1800,3,5,4,4,3,3,3,4,15,young_professional|artsy,Converted factories, beer gardens and a walkable main drag.
+philadelphia,south_philly,South Philly (Passyunk),1600,3,5,4,4,3,4,2,5,20,foodie|diverse|historic,Italian Market, BYOBs and tight rowhouse streets.
+philadelphia,manayunk,Manayunk,1600,4,4,3,4,3,3,4,4,30,young_professional|outdoorsy,Hilly canal town with a bar-lined Main Street and river trail.
+philadelphia,chestnut_hill,Chestnut Hill,2000,5,4,3,2,5,5,5,4,40,family|historic|upscale,Stone houses, Wissahickon trails and a village main street.
+philadelphia,mount_airy,Mount Airy,1500,4,4,4,2,4,5,5,3,35,diverse|family|outdoorsy,Famously integrated neighborhood with big old homes near the woods.
+atlanta,midtown_atl,Midtown,1900,3,5,4,5,2,3,5,5,5,young_professional|lgbtq|artsy,High-rises beside Piedmont Park, the arts center and the BeltLine.
+atlanta,old_fourth_ward,Old Fourth Ward,1800,3,5,4,5,2,3,4,5,10,artsy|diverse|foodie,Ponce City Market and the BeltLine's busiest stretch.
+atlanta,virginia_highland,Virginia-Highland,1800,4,4,2,4,3,4,4,5,15,family|young_professional|foodie,Bungalows and a walkable village of bars and brunch spots.
+atlanta,inman_park,Inman Park,1900,4,4,3,4,3,4,4,5,10,historic|foodie,Victorian homes, Krog Street Market and festival weekends.
+atlanta,buckhead,Buckhead,1800,4,3,3,4,3,4,3,4,20,upscale|nightlife,Luxury towers, shopping and Atlanta's banking offices.
+atlanta,decatur,Decatur,1700,4,4,4,3,4,5,4,5,25,family|foodie|student,Its own walkable downtown, strong schools and a MARTA stop.
+atlanta,west_midtown,West Midtown,1800,3,4,2,4,3,3,2,5,10,foodie|artsy|tech,Warehouse district of restaurants, galleries and Georgia Tech spillover.
+atlanta,grant_park,Grant Park,1600,3,4,3,3,4,4,5,4,15,family|historic,Victorian homes around the city's oldest park and the zoo.
+atlanta,east_atlanta,East Atlanta Village,1500,3,4,2,5,3,3,3,4,20,artsy|nightlife|diverse,Dive bars, music venues and cheaper bungalows.
+atlanta,sandy_springs,Sandy Springs,1700,5,2,2,2,4,5,4,3,30,suburban|family,Office parks, good schools and easy access to I-285.
+nashville,the_gulch,The Gulch,2200,4,5,2,5,2,2,2,5,5,young_professional|nightlife|upscale,Walkable new-build district of rooftop bars and boutiques.
+nashville,east_nashville,East Nashville,1700,3,4,2,5,3,4,3,5,10,artsy|foodie|lgbtq,Songwriters, bungalows and the city's most independent restaurants.
+nashville,twelve_south,12 South,1900,4,4,2,4,3,4,4,5,10,young_professional|foodie,Short, very walkable strip of shops and coffee with leafy side streets.
+nashville,germantown,Germantown,2100,4,5,3,4,3,3,4,5,5,historic|foodie|upscale,Victorian streets just north of downtown with top restaurants.
+nashville,sylvan_park,Sylvan Park,1700,4,3,2,3,4,5,4,4,15,family|outdoorsy,Quiet grid of cottages beside Centennial and McCabe parks.
+nashville,hillsboro_village,Hillsboro Village,1800,4,4,2,3,3,4,3,4,10,student|foodie,Vanderbilt and Belmont students, bookstores and old theaters.
+nashville,wedgewood_houston,Wedgewood-Houston,1700,3,4,2,4,3,2,2,4,10,artsy|nightlife,Galleries and breweries in former factory buildings.
+nashville,green_hills,Green Hills,2000,5,2,1,2,4,5,3,4,20,upscale|family|suburban,Shopping, the Bluebird Cafe and sought-after schools.
+nashville,donelson,Donelson,1400,4,2,2,2,4,5,4,3,25,suburban|family,Affordable ranch homes near the airport with a commuter rail stop.
+nashville,franklin,Franklin,1800,5,3,1,3,5,5,4,4,40,suburban|family|historic,Preserved Main Street and top schools, a long drive from downtown.
+portland_or,pearl_district,Pearl District,1900,4,5,5,4,3,2,3,5,5,upscale|artsy|young_professional,Converted warehouses, galleries and streetcars at the edge of downtown.
+portland_or,hawthorne,Hawthorne / Belmont,1600,4,5,4,4,3,4,4,5,15,artsy|foodie|diverse,Vintage shops, food carts and bungalows on the southeast side.
+portland_or,alberta_arts,Alberta Arts,1600,3,4,3,4,3,4,4,5,15,artsy|diverse|foodie,Murals, galleries and Last Thursday street fairs.
+portland_or,nob_hill_pdx,Nob Hill (NW 23rd),1800,4,5,4,4,3,3,4,5,10,upscale|historic|foodie,Victorian houses and a shopping street at the foot of Forest Park.
+portland_or,sellwood,Sellwood-Moreland,1700,4,4,3,2,4,5,5,4,20,family|outdoorsy,Antique shops, riverfront parks and quiet streets.
+portland_or,division_clinton,Division / Clinton,1700,4,5,4,4,3,4,3,5,15,foodie|young_professional,One of the city's densest restaurant corridors with new apartments.
+portland_or,st_johns,St. Johns,1500,3,4,3,3,4,4,5,4,30,outdoorsy|diverse,Village feel across the St. Johns Bridge with big parks nearby.
+portland_or,laurelhurst,Laurelhurst,1900,5,4,3,2,5,5,5,4,20,family|upscale|historic,Grand old homes around a park with a duck pond.
+portland_or,buckman,Buckman / Central Eastside,1600,3,5,5,5,2,2,2,5,10,artsy|nightlife|young_professional,Industrial blocks turned distilleries, studios and music venues.
+portland_or,beaverton,Beaverton,1500,4,2,3,2,4,5,4,4,30,suburban|family|tech,Nike's home turf with light rail, good schools and diverse food.
+san_diego,north_park,North Park,2100,3,5,3,5,2,3,3,5,15,artsy|nightlife|lgbtq,Craft breweries, old theaters and the most walkable strip in the city.
+san_diego,la_jolla,La Jolla,3000,5,4,2,3,4,5,5,5,25,beach|upscale|outdoorsy,Cliffs, coves, sea lions and the most expensive coastline in San Diego.
+san_diego,pacific_beach,Pacific Beach,2500,3,4,2,5,2,2,3,4,25,beach|nightlife|young_professional,Boardwalk, surf and the city's busiest beach bar scene.
+san_diego,hillcrest,Hillcrest,2200,4,5,3,5,2,3,3,5,10,lgbtq|foodie|young_professional,San Diego's LGBTQ+ center, walkable and full of restaurants.
+san_diego,little_italy,Little Italy,2700,4,5,4,4,3,2,3,5,5,foodie|upscale|young_professional,Saturday market, waterfront walks and new high-rises.
+san_diego,ocean_beach,Ocean Beach,2300,3,4,2,4,3,3,3,4,25,beach|artsy,Bohemian beach town with a long pier and a Wednesday farmers market.
+san_diego,south_park,South Park,2200,4,4,2,3,4,5,4,4,15,family|foodie,Quiet craftsman blocks next to Balboa Park with a small shopping street.
+san_diego,point_loma,Point Loma,2400,4,3,2,2,4,5,5,4,20,beach|family|outdoorsy,Harbor views, Cabrillo National Monument and sailing.
+san_diego,chula_vista,Chula Vista,2000,4,2,2,2,4,5,4,4,30,suburban|family|diverse,Affordable family suburb near the bay and the border.
+san_diego,carlsbad,Carlsbad,2600,5,3,1,2,5,5,5,4,45,beach|family|suburban,Beach town up the coast with lagoons, good schools and biotech jobs.
+phoenix,downtown_phoenix,Downtown Phoenix,1500,2,4,4,4,2,2,2,4,5,young_professional|student|artsy,Sports arenas, ASU's downtown campus and light rail.
+phoenix,arcadia,Arcadia,2000,5,3,1,3,4,5,4,5,20,upscale|family|foodie,Citrus-lined lots under Camelback Mountain with the best restaurants.
+phoenix,tempe,Tempe,1600,3,4,4,5,2,3,4,4,20,student|nightlife|tech,ASU's main campus, Mill Avenue bars and a town lake.
+phoenix,scottsdale_old,Old Town Scottsdale,2000,4,4,2,5,2,3,3,5,25,nightlife|upscale,Resorts, galleries and the metro's biggest nightlife district.
+phoenix,roosevelt_row,Roosevelt Row,1600,2,4,4,5,2,2,2,5,5,artsy|nightlife,Murals, First Friday art walks and converted bungalow bars.
+phoenix,chandler,Chandler,1600,5,2,1,3,4,5,3,4,35,suburban|family|tech,Intel and chip plants nearby with new schools and master-planned blocks.
+phoenix,gilbert,Gilbert,1600,5,2,1,2,5,5,4,4,40,suburban|family,Farm-to-table Heritage District and some of the metro's top schools.
+phoenix,ahwatukee,Ahwatukee,1500,5,2,1,2,5,5,5,3,30,suburban|family|outdoorsy,Quiet foothills community backed by South Mountain trails.
+phoenix,north_central,North Central Phoenix,1700,4,3,2,2,4,5,4,4,15,family|upscale,Mature trees and the Murphy Bridle Path along Central Avenue.
+phoenix,mesa,Mesa,1300,4,2,3,2,4,5,3,3,35,suburban|family|diverse,The metro's most affordable large suburb, on the light rail line.
+dallas,uptown_dallas,Uptown,2000,4,5,3,5,2,2,3,5,5,young_professional|nightlife,Walkable apartment district with the McKinney Avenue trolley.
+dallas,bishop_arts,Bishop Arts / Oak Cliff,1700,3,4,2,4,3,3,3,5,15,artsy|foodie|diverse,Independent shops and restaurants in a historic district south of downtown.
+dallas,deep_ellum,Deep Ellum,1600,2,4,3,5,1,2,2,4,5,artsy|nightlife,Live music since the 1920s, murals and late-night venues.
+dallas,lower_greenville,Lower Greenville,1700,3,4,2,5,3,3,3,5,15,nightlife|young_professional,Bar-lined avenue with bungalows on the side streets.
+dallas,knox_henderson,Knox-Henderson,1900,4,4,2,4,3,3,3,5,10,upscale|foodie|young_professional,Boutiques and patios between Highland Park and East Dallas.
+dallas,lakewood,Lakewood,1800,4,3,2,2,4,5,5,4,15,family|outdoorsy,Big homes around White Rock Lake with trails and an arboretum.
+dallas,plano,Plano,1600,5,2,2,3,4,5,4,4,35,suburban|family|tech,Corporate campuses, top-rated schools and Legacy West shopping.
+dallas,frisco,Frisco,1700,5,2,1,3,5,5,4,4,45,suburban|family,Fast-growing north suburb with sports complexes and new schools.
+dallas,design_district_dal,Design District,1900,3,4,2,3,3,2,2,4,5,artsy|upscale,Showrooms and galleries turning into loft apartments by the Trinity.
+dallas,richardson,Richardson,1400,4,2,3,2,4,5,3,4,25,suburban|family|diverse,Telecom corridor with a DART line and excellent Asian food.
+houston,montrose,Montrose,1700,3,4,2,5,2,3,3,5,10,lgbtq|artsy|foodie,Houston's most walkable, most eclectic neighborhood with the Menil museums.
+houston,heights,The Heights,1800,4,4,2,4,3,4,4,5,15,historic|family|foodie,Victorian bungalows, a hike-and-bike trail and White Oak bars.
+houston,midtown_hou,Midtown,1600,3,4,3,5,2,2,3,4,5,young_professional|nightlife,Light rail, dense apartments and the city's biggest bar cluster.
+houston,rice_village,Rice Village / West U,2000,5,4,2,3,4,5,4,5,10,family|student|upscale,Shops by Rice University with excellent schools next door.
+houston,museum_district,Museum District,1700,4,4,3,2,4,4,5,4,10,historic|student|family,Nineteen museums, Hermann Park and the medical center.
+houston,eado,EaDo,1600,3,4,3,4,2,2,2,4,5,artsy|nightlife|diverse,Warehouse murals, soccer and baseball stadiums east of downtown.
+houston,garden_oaks,Garden Oaks / Oak Forest,1700,4,2,1,2,4,5,4,3,20,family|suburban,Mid-century ranch homes on big lots inside the loop.
+houston,sugar_land,Sugar Land,1600,5,2,1,2,5,5,4,4,35,suburban|family|diverse,Master-planned and very diverse, with highly rated schools.
+houston,energy_corridor,Energy Corridor,1500,4,2,1,2,4,4,4,3,30,suburban|family,Oil and gas campuses beside Terry Hershey Park trails.
+houston,third_ward,Third Ward,1300,2,3,3,3,3,3,2,4,10,historic|diverse|student,Historic Black neighborhood near TSU and UH, with Project Row Houses.
+minneapolis,uptown_mpls,Uptown,1400,3,5,4,5,2,3,5,5,10,young_professional|nightlife|outdoorsy,Lakes, bike paths and the densest bar and shop strip in the city.
+minneapolis,north_loop,North Loop,1800,4,5,4,4,3,2,3,5,5,upscale|foodie|young_professional,Warehouse lofts, boutiques and Target Field.
+minneapolis,linden_hills,Linden Hills,1700,5,4,3,2,5,5,5,4,20,family|upscale|outdoorsy,Small shops between Lake Harriet and Bde Maka Ska.
+minneapolis,northeast_mpls,Northeast (Arts District),1400,3,4,3,5,3,3,3,5,10,artsy|nightlife|foodie,Breweries and studios in old industrial buildings.
+minneapolis,st_paul_grand,St. Paul (Grand/Summit),1400,4,4,3,3,4,4,4,4,20,historic|family|student,Victorian mansions on Summit Avenue and a walkable Grand Avenue.
+minneapolis,seward,Seward / Longfellow,1300,4,4,4,2,4,4,5,4,15,diverse|family|outdoorsy,Co-ops, river bluff trails and a long-standing progressive community.
+minneapolis,loring_park,Loring Park,1400,3,5,5,4,3,2,4,4,5,lgbtq|artsy,Walking distance to downtown, the sculpture garden and theaters.
+minneapolis,edina,Edina,1700,5,3,2,2,5,5,4,4,25,suburban|upscale|family,Top-ranked schools, big lots and the original enclosed mall.
+minneapolis,st_louis_park,St. Louis Park,1500,4,3,3,3,4,5,4,4,20,suburban|family,First-ring suburb with light rail and a walkable town center.
+minneapolis,dinkytown,Dinkytown / Marcy-Holmes,1200,3,5,5,4,2,2,3,4,10,student|diverse,University of Minnesota's doorstep, cheap and lively.
+charlotte,noda,NoDa,1600,3,4,3,5,3,3,3,5,10,artsy|nightlife|young_professional,Arts district with music venues, breweries and a light rail stop.
+charlotte,south_end,South End,1800,4,5,4,5,2,3,3,5,5,young_professional|nightlife|foodie,New apartments along the rail trail with patios everywhere.
+charlotte,dilworth,Dilworth,1900,4,4,3,3,4,5,4,4,10,family|historic|upscale,Tree-lined streets of bungalows beside Freedom Park.
+charlotte,plaza_midwood,Plaza Midwood,1600,3,4,2,5,3,4,3,5,10,artsy|diverse|foodie,Vintage stores, dive bars and a mix of old and new residents.
+charlotte,uptown_clt,Uptown,1900,4,5,4,4,2,2,3,4,5,young_professional|upscale,Banking towers, arenas and high-rise apartments.
+charlotte,myers_park,Myers Park,2100,5,3,2,2,5,5,5,4,15,upscale|family|historic,Grand homes under old willow oaks with top schools.
+charlotte,ballantyne,Ballantyne,1700,5,2,1,2,5,5,4,4,30,suburban|family,Corporate campuses and new subdivisions in the far south.
+charlotte,university_city_clt,University City,1400,3,3,3,3,3,4,4,3,25,student|diverse,UNC Charlotte, big apartment complexes and a light rail line.
+charlotte,elizabeth,Elizabeth,1700,4,4,3,3,4,4,4,5,5,historic|foodie|family,Small walkable neighborhood by the hospitals with good restaurants.
+charlotte,matthews,Matthews,1500,5,3,1,2,5,5,4,3,30,suburban|family|historic,Small-town center southeast of the city with a Saturday market.
+raleigh,downtown_raleigh,Downtown Raleigh,1600,4,5,3,4,2,3,3,5,5,young_professional|government|foodie,State government, Moore Square and a strong restaurant scene.
+raleigh,five_points,Five Points,1700,4,4,2,3,4,5,4,4,10,family|historic,Bungalows, a historic theater and quiet shaded streets.
+raleigh,north_hills,North Hills,1800,5,4,2,3,4,5,3,4,15,suburban|upscale|family,A walkable mixed-use town center inside the beltline.
+raleigh,durham_downtown,Downtown Durham,1600,3,5,3,4,2,3,3,5,20,artsy|foodie|tech,Tobacco warehouses turned startups, theaters and great food.
+raleigh,chapel_hill,Chapel Hill,1700,4,4,4,3,4,5,5,4,30,student|family,UNC's college town with a bus system and strong schools.
+raleigh,cary,Cary,1600,5,2,2,2,5,5,4,4,20,suburban|family|tech,Planned, very safe and diverse, next to Research Triangle Park.
+raleigh,oakwood,Historic Oakwood,1700,4,4,3,2,4,4,4,4,5,historic|family,Victorian houses on the edge of downtown.
+raleigh,ninth_street,Ninth Street / Duke,1500,4,4,3,3,3,4,5,4,20,student|foodie,Duke's doorstep with bookshops, cafés and forest trails.
+raleigh,brier_creek,Brier Creek,1500,4,2,1,2,4,4,3,3,20,suburban|family,New apartments and shopping near the airport and RTP.
+raleigh,wake_forest,Wake Forest,1400,5,3,1,2,5,5,4,3,35,suburban|family|historic,Small historic downtown north of the city with newer subdivisions.
+pittsburgh,lawrenceville,Lawrenceville,1400,3,5,4,5,3,3,3,5,10,artsy|foodie|young_professional,Butler Street's galleries, bars and restaurants in old rowhouses.
+pittsburgh,shadyside,Shadyside,1500,4,5,4,4,3,4,4,5,10,upscale|student|foodie,Walkable Walnut Street shopping near the universities.
+pittsburgh,squirrel_hill,Squirrel Hill,1300,4,5,4,3,4,5,5,5,15,family|diverse|student,Historic Jewish community, Frick Park and two business districts.
+pittsburgh,south_side,South Side Flats,1300,3,5,4,5,2,2,3,4,10,nightlife|young_professional,East Carson Street's long run of bars and a riverfront trail.
+pittsburgh,strip_district,Strip District,1600,3,5,3,4,2,2,2,5,5,foodie|tech|historic,Produce markets, Italian delis and robotics offices.
+pittsburgh,mount_washington,Mount Washington,1200,4,4,3,2,4,4,4,4,15,historic|family,Incline railways and the city's famous skyline overlook.
+pittsburgh,north_shore,North Shore / Mexican War Streets,1300,3,5,4,3,3,3,4,4,10,historic|artsy,Stadiums, the Warhol museum and restored brick rowhouses.
+pittsburgh,oakland_pgh,Oakland,1200,3,5,5,4,2,2,4,4,10,student|diverse,Pitt and Carnegie Mellon, museums and the city's busiest buses.
+pittsburgh,regent_square,Regent Square,1300,5,4,3,2,5,5,5,4,20,family|outdoorsy,Quiet streets at the edge of Frick Park with a small main street.
+pittsburgh,mount_lebanon,Mount Lebanon,1400,5,4,4,2,5,5,4,4,25,suburban|family,Streetcar suburb with top schools and a light rail line downtown.
+salt_lake_city,sugar_house,Sugar House,1400,4,4,3,4,3,4,5,4,15,young_professional|outdoorsy|family,Walkable shops beside a big park and the S-Line streetcar.
+salt_lake_city,the_avenues,The Avenues,1400,4,4,3,2,4,4,4,4,10,historic|family,Victorian homes climbing the hillside above downtown.
+salt_lake_city,downtown_slc,Downtown,1500,3,5,5,4,2,2,3,5,5,young_professional|government,Temple Square, new apartments and the TRAX hub.
+salt_lake_city,ninth_and_ninth,9th and 9th,1500,4,4,3,3,4,4,4,5,10,artsy|lgbtq|foodie,Small walkable district of indie shops and restaurants.
+salt_lake_city,marmalade,Marmalade / Capitol Hill,1400,4,4,4,2,4,3,4,4,5,historic|young_professional,Steep streets below the state capitol with new infill housing.
+salt_lake_city,millcreek,Millcreek,1400,5,3,2,2,5,5,5,3,20,family|outdoorsy|suburban,Canyon access and quiet streets just south of the city.
+salt_lake_city,park_city,Park City,2400,5,4,1,4,4,4,5,5,40,outdoorsy|upscale,Ski town with two major resorts and the Sundance festival.
+salt_lake_city,south_salt_lake,South Salt Lake,1200,3,3,4,3,3,3,2,4,10,diverse|artsy,Industrial blocks turning into breweries and cheaper apartments.
+salt_lake_city,holladay,Holladay,1500,5,3,2,2,5,5,4,4,20,suburban|family|upscale,Established tree-lined suburb with a small revived village center.
+salt_lake_city,university_slc,University / Foothill,1500,4,4,4,2,4,4,5,3,10,student|outdoorsy,University of Utah, the hospital complex and trailheads out the back door.
+san_jose,downtown_sj,Downtown San Jose,2500,3,5,5,4,2,2,3,4,5,young_professional|tech|diverse,Light rail hub, SJSU and the most walkable part of the South Bay.
+san_jose,willow_glen,Willow Glen,2700,5,4,2,3,4,5,4,5,15,family|upscale,Tree-lined streets and a classic small-town shopping avenue.
+san_jose,santana_row,Santana Row / Valley Fair,3000,4,4,2,4,3,3,2,5,10,upscale|foodie|young_professional,European-style shopping street with restaurants and condos.
+san_jose,japantown_sj,Japantown,2500,4,4,3,3,4,4,3,5,5,historic|diverse|foodie,One of three remaining US Japantowns, small and walkable.
+san_jose,rose_garden,Rose Garden,2700,5,4,2,2,5,5,5,4,10,family|historic,Spanish-style homes around a municipal rose garden.
+san_jose,mountain_view,Mountain View,3200,5,4,3,3,4,5,4,5,20,tech|family|upscale,Google's home city with Castro Street dining and Caltrain.
+san_jose,sunnyvale,Sunnyvale,3000,5,3,3,2,4,5,4,4,20,tech|family|diverse,Apple and LinkedIn offices, good schools and quiet streets.
+san_jose,palo_alto,Palo Alto,3400,5,4,3,2,4,5,5,5,25,tech|upscale|student,Stanford, venture capital row and the priciest housing in the valley.
+san_jose,campbell,Campbell,2800,5,4,2,4,4,5,4,5,15,family|suburban|foodie,Walkable downtown with a weekly farmers market and light rail.
+san_jose,almaden,Almaden Valley,3000,5,2,1,2,5,5,5,3,25,suburban|family|outdoorsy,Quiet hillside subdivisions with top schools and trails.
+tampa,hyde_park_tampa,Hyde Park,2000,4,5,3,4,3,4,4,5,5,historic|upscale|foodie,Bungalows, Bayshore Boulevard and a walkable shopping village.
+tampa,seminole_heights,Seminole Heights,1500,3,4,2,4,3,4,3,5,10,artsy|foodie|diverse,Craftsman homes and the city's most independent restaurant scene.
+tampa,ybor_city,Ybor City,1400,2,5,3,5,1,2,2,4,10,historic|nightlife|diverse,Cigar-factory district with a streetcar and loud weekend nights.
+tampa,channelside,Channel District,1900,4,5,4,4,2,2,2,4,5,young_professional|upscale,New waterfront towers beside the aquarium and Water Street.
+tampa,south_tampa,South Tampa (Palma Ceia),2100,5,3,2,3,4,5,4,5,10,family|upscale,Quiet streets, top schools and easy access to the bay.
+tampa,st_pete_downtown,Downtown St. Petersburg,2000,4,5,3,5,3,3,4,5,35,artsy|foodie|lgbtq,Museums, murals and a walkable waterfront across the bay.
+tampa,westshore,Westshore,1800,4,3,2,3,3,4,3,4,10,young_professional|suburban,Office towers and apartments beside the airport.
+tampa,temple_terrace,Temple Terrace,1400,4,2,2,2,4,4,4,3,20,family|student|suburban,Affordable homes near USF and the river.
+tampa,riverview,Riverview,1600,4,2,1,2,5,5,3,3,30,suburban|family,Fast-growing southeast suburb of new subdivisions.
+tampa,dunedin,Dunedin,1700,5,4,1,4,4,4,5,5,40,beach|outdoorsy|family,Small coastal town with breweries, a trail and ferries to the beach.

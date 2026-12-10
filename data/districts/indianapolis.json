@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "metro_id": "indianapolis",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "broad_ripple",
+      "name": "Broad Ripple",
+      "rent_1br": 1100,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "nightlife",
+        "artsy",
+        "outdoorsy"
+      ],
+      "blurb": "Canal towpath and the city's busiest bar village."
+    },
+    {
+      "id": "fountain_square",
+      "name": "Fountain Square",
+      "rent_1br": 1000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "diverse"
+      ],
+      "blurb": "Duckpin bowling, murals and a cultural trail to downtown."
+    },
+    {
+      "id": "mass_ave",
+      "name": "Mass Ave",
+      "rent_1br": 1300,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "young_professional"
+      ],
+      "blurb": "Theaters and restaurants along a diagonal downtown street."
+    },
+    {
+      "id": "irvington",
+      "name": "Irvington",
+      "rent_1br": 900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "family"
+      ],
+      "blurb": "A planned 19th-century suburb with winding streets and old homes."
+    },
+    {
+      "id": "carmel",
+      "name": "Carmel",
+      "rent_1br": 1300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Roundabouts, an arts district and nationally ranked schools."
+    },
+    {
+      "id": "meridian_kessler",
+      "name": "Meridian-Kessler",
+      "rent_1br": 1100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "upscale"
+      ],
+      "blurb": "Large old homes on wide, shaded streets."
+    },
+    {
+      "id": "fletcher_place",
+      "name": "Fletcher Place / Holy Rosary",
+      "rent_1br": 1200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie"
+      ],
+      "blurb": "Small walkable blocks beside downtown with popular restaurants."
+    },
+    {
+      "id": "speedway",
+      "name": "Speedway",
+      "rent_1br": 900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "The town around the Motor Speedway, with a revived main street."
+    },
+    {
+      "id": "zionsville",
+      "name": "Zionsville",
+      "rent_1br": 1300,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Brick-paved village street and the metro's wealthiest schools."
+    },
+    {
+      "id": "garfield_park",
+      "name": "Garfield Park",
+      "rent_1br": 850,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "diverse"
+      ],
+      "blurb": "Affordable homes beside a conservatory and sunken gardens."
+    }
+  ]
+}

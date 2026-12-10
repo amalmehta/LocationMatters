@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "metro_id": "miami",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "brickell",
+      "name": "Brickell",
+      "rent_1br": 3000,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife",
+        "upscale"
+      ],
+      "blurb": "Miami's financial district of towers, rooftop bars and a Metromover."
+    },
+    {
+      "id": "wynwood",
+      "name": "Wynwood / Edgewater",
+      "rent_1br": 2700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 1,
+        "family": 1,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "Murals, galleries and breweries next to newer bayfront towers."
+    },
+    {
+      "id": "coconut_grove",
+      "name": "Coconut Grove",
+      "rent_1br": 2800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "outdoorsy",
+        "upscale"
+      ],
+      "blurb": "Leafy bayside village with marinas, parks and a relaxed pace."
+    },
+    {
+      "id": "south_beach",
+      "name": "South Beach",
+      "rent_1br": 2600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 1,
+        "family": 1,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "beach",
+        "nightlife",
+        "lgbtq"
+      ],
+      "blurb": "Art Deco hotels, the beach and Ocean Drive nightlife."
+    },
+    {
+      "id": "coral_gables",
+      "name": "Coral Gables",
+      "rent_1br": 2700,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "upscale",
+        "historic"
+      ],
+      "blurb": "Mediterranean Revival homes, banyan trees and the University of Miami."
+    },
+    {
+      "id": "little_havana",
+      "name": "Little Havana",
+      "rent_1br": 1900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "historic"
+      ],
+      "blurb": "Cuban culture on Calle Ocho with cafecito windows and dominoes."
+    },
+    {
+      "id": "design_district",
+      "name": "Design District / Buena Vista",
+      "rent_1br": 3000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "artsy"
+      ],
+      "blurb": "Luxury flagship stores and galleries among quiet older streets."
+    },
+    {
+      "id": "north_beach",
+      "name": "North Beach",
+      "rent_1br": 2200,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "beach",
+        "family"
+      ],
+      "blurb": "Quieter beach living with parks at lower rents than South Beach."
+    },
+    {
+      "id": "fort_lauderdale",
+      "name": "Fort Lauderdale (Las Olas)",
+      "rent_1br": 2500,
+      "commute_min": 45,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "lgbtq",
+        "young_professional"
+      ],
+      "blurb": "Canals, Las Olas Boulevard and beaches a Brightline train ride from Miami."
+    },
+    {
+      "id": "doral",
+      "name": "Doral",
+      "rent_1br": 2300,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban",
+        "diverse"
+      ],
+      "blurb": "Newer suburb near the airport with Venezuelan food and good schools."
+    },
+    {
+      "id": "midtown_miami",
+      "name": "Midtown Miami",
+      "rent_1br": 2800,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "foodie"
+      ],
+      "blurb": "Walkable grid of towers between Wynwood and the Design District."
+    },
+    {
+      "id": "upper_east_side_mia",
+      "name": "Upper East Side (MiMo)",
+      "rent_1br": 2300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "artsy",
+        "diverse"
+      ],
+      "blurb": "Midcentury motels turned restaurants along Biscayne Boulevard."
+    },
+    {
+      "id": "key_biscayne",
+      "name": "Key Biscayne",
+      "rent_1br": 3500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "upscale",
+        "family"
+      ],
+      "blurb": "An island village with two parks, beaches and top schools."
+    },
+    {
+      "id": "downtown_miami",
+      "name": "Downtown / Brickell Key",
+      "rent_1br": 2700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "diverse"
+      ],
+      "blurb": "Metromover loop, bayfront park and the densest housing in Florida."
+    },
+    {
+      "id": "allapattah",
+      "name": "Allapattah",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 2,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "artsy"
+      ],
+      "blurb": "Produce markets and new museums at some of the lowest central rents."
+    },
+    {
+      "id": "surfside",
+      "name": "Surfside / Bal Harbour",
+      "rent_1br": 2900,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "family",
+        "upscale"
+      ],
+      "blurb": "Quiet beach blocks north of Miami Beach with a small town feel."
+    },
+    {
+      "id": "pinecrest",
+      "name": "Pinecrest",
+      "rent_1br": 3000,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "upscale",
+        "suburban"
+      ],
+      "blurb": "Large shaded lots, gardens and the area's strongest schools."
+    },
+    {
+      "id": "kendall",
+      "name": "Kendall",
+      "rent_1br": 2100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Sprawling affordable suburb with malls and good schools."
+    },
+    {
+      "id": "hollywood_fl",
+      "name": "Hollywood",
+      "rent_1br": 2100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "diverse"
+      ],
+      "blurb": "Beach boardwalk and a walkable downtown between Miami and Lauderdale."
+    },
+    {
+      "id": "aventura",
+      "name": "Aventura",
+      "rent_1br": 2600,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "diverse"
+      ],
+      "blurb": "High-rises around a huge mall with a new Brightline station."
+    },
+    {
+      "id": "miami_shores",
+      "name": "Miami Shores",
+      "rent_1br": 2400,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Village with old trees, a golf course and strong community feel."
+    },
+    {
+      "id": "sweetwater",
+      "name": "Sweetwater / West Miami",
+      "rent_1br": 1800,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "student"
+      ],
+      "blurb": "Close to FIU with Cuban and Nicaraguan food and cheaper rents."
+    },
+    {
+      "id": "edgewater",
+      "name": "Edgewater",
+      "rent_1br": 2700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "upscale"
+      ],
+      "blurb": "Bayfront towers with parks, just north of downtown."
+    },
+    {
+      "id": "homestead",
+      "name": "Homestead",
+      "rent_1br": 1600,
+      "commute_min": 50,
+      "ratings": {
+        "safety": 3,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 4,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Farmland edge of the metro with the lowest prices and long commutes."
+    }
+  ]
+}

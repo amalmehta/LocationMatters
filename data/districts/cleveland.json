@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "metro_id": "cleveland",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "ohio_city",
+      "name": "Ohio City",
+      "rent_1br": 1200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "The West Side Market and the city's densest brewery scene."
+    },
+    {
+      "id": "tremont",
+      "name": "Tremont",
+      "rent_1br": 1200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "historic",
+        "foodie"
+      ],
+      "blurb": "Church steeples, galleries and restaurants on a hill above the flats."
+    },
+    {
+      "id": "university_circle",
+      "name": "University Circle",
+      "rent_1br": 1100,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 3,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "artsy"
+      ],
+      "blurb": "Museums, the orchestra and the Cleveland Clinic in one square mile."
+    },
+    {
+      "id": "lakewood_oh",
+      "name": "Lakewood",
+      "rent_1br": 1000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "lgbtq"
+      ],
+      "blurb": "Dense, walkable first-ring suburb on the lake with cheap rents."
+    },
+    {
+      "id": "shaker_heights",
+      "name": "Shaker Heights",
+      "rent_1br": 1100,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic",
+        "diverse"
+      ],
+      "blurb": "A planned streetcar suburb with rapid transit and strong schools."
+    },
+    {
+      "id": "detroit_shoreway",
+      "name": "Detroit Shoreway / Gordon Square",
+      "rent_1br": 1000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "lgbtq"
+      ],
+      "blurb": "A theater district with lakefront access and new housing."
+    },
+    {
+      "id": "downtown_cle",
+      "name": "Downtown / Warehouse District",
+      "rent_1br": 1200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "historic"
+      ],
+      "blurb": "Converted warehouses, stadiums and the lakefront."
+    },
+    {
+      "id": "rocky_river",
+      "name": "Rocky River",
+      "rent_1br": 1200,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "upscale"
+      ],
+      "blurb": "Lakefront suburb with a reservation park and good schools."
+    },
+    {
+      "id": "little_italy_cle",
+      "name": "Little Italy",
+      "rent_1br": 1100,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie",
+        "student"
+      ],
+      "blurb": "Murray Hill's restaurants and galleries beside Case Western."
+    },
+    {
+      "id": "cleveland_heights",
+      "name": "Cleveland Heights",
+      "rent_1br": 900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "artsy"
+      ],
+      "blurb": "Affordable century homes, an arthouse cinema and parks."
+    }
+  ]
+}

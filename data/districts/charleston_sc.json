@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "metro_id": "charleston_sc",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "downtown_chs",
+      "name": "Downtown / South of Broad",
+      "rent_1br": 2400,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "upscale"
+      ],
+      "blurb": "Pastel row houses, the Battery and horse-drawn carriages."
+    },
+    {
+      "id": "wagener_terrace",
+      "name": "Wagener Terrace / Hampton Park",
+      "rent_1br": 2000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Quiet streets beside the city's biggest park and The Citadel."
+    },
+    {
+      "id": "west_ashley",
+      "name": "West Ashley",
+      "rent_1br": 1700,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Affordable ranch homes with marsh access across the Ashley River."
+    },
+    {
+      "id": "mount_pleasant",
+      "name": "Mount Pleasant",
+      "rent_1br": 2100,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "beach"
+      ],
+      "blurb": "Shem Creek restaurants, good schools and quick beach access."
+    },
+    {
+      "id": "james_island",
+      "name": "James Island",
+      "rent_1br": 1900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "beach",
+        "outdoorsy"
+      ],
+      "blurb": "County park, kayak launches and a short ride to Folly Beach."
+    },
+    {
+      "id": "cannonborough",
+      "name": "Cannonborough-Elliotborough",
+      "rent_1br": 2000,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "foodie",
+        "student",
+        "artsy"
+      ],
+      "blurb": "Small restaurants and shops in a tight grid near the medical center."
+    },
+    {
+      "id": "daniel_island",
+      "name": "Daniel Island",
+      "rent_1br": 2100,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "upscale"
+      ],
+      "blurb": "A planned island community with trails and a tennis stadium."
+    },
+    {
+      "id": "north_charleston",
+      "name": "North Charleston",
+      "rent_1br": 1500,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "suburban"
+      ],
+      "blurb": "The metro's cheapest rents near the airport and Boeing plant."
+    },
+    {
+      "id": "folly_beach",
+      "name": "Folly Beach",
+      "rent_1br": 2200,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 1,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "outdoorsy"
+      ],
+      "blurb": "A surf town with a pier, 20 minutes from downtown."
+    },
+    {
+      "id": "summerville",
+      "name": "Summerville",
+      "rent_1br": 1500,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "historic"
+      ],
+      "blurb": "Azalea-filled historic town with newer subdivisions around it."
+    }
+  ]
+}

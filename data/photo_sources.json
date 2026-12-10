@@ -1,0 +1,369 @@
+{
+  "_note": "Wikipedia article whose lead image represents each district. Use \"file\" to pin a specific Commons file instead.",
+  "san_francisco/mission": {
+    "article": "Mission District, San Francisco",
+    "file": "Center bikeway on Valencia Street, August 2024.jpg"
+  },
+  "san_francisco/noe_valley": {
+    "article": "Noe Valley, San Francisco"
+  },
+  "san_francisco/marina": {
+    "article": "Marina District, San Francisco"
+  },
+  "san_francisco/soma": {
+    "article": "South of Market, San Francisco"
+  },
+  "san_francisco/inner_sunset": {
+    "article": "Sunset District, San Francisco"
+  },
+  "san_francisco/richmond": {
+    "article": "Richmond District, San Francisco"
+  },
+  "san_francisco/castro": {
+    "article": "Castro District, San Francisco"
+  },
+  "san_francisco/hayes_valley": {
+    "article": "Hayes Valley, San Francisco"
+  },
+  "san_francisco/nob_hill": {
+    "article": "Nob Hill, San Francisco"
+  },
+  "san_francisco/bernal_heights": {
+    "article": "Bernal Heights, San Francisco"
+  },
+  "new_york/east_village": {
+    "article": "East Village, Manhattan"
+  },
+  "new_york/upper_west_side": {
+    "article": "Upper West Side"
+  },
+  "new_york/williamsburg": {
+    "article": "Williamsburg, Brooklyn"
+  },
+  "new_york/park_slope": {
+    "article": "Park Slope"
+  },
+  "new_york/astoria": {
+    "article": "Astoria, Queens"
+  },
+  "new_york/harlem": {
+    "article": "Harlem"
+  },
+  "new_york/fidi": {
+    "article": "Financial District, Manhattan"
+  },
+  "new_york/chelsea": {
+    "article": "Chelsea, Manhattan"
+  },
+  "new_york/bushwick": {
+    "article": "Bushwick, Brooklyn"
+  },
+  "new_york/jersey_city": {
+    "article": "Downtown Jersey City"
+  },
+  "los_angeles/silver_lake": {
+    "article": "Silver Lake, Los Angeles"
+  },
+  "los_angeles/santa_monica": {
+    "article": "Santa Monica, California"
+  },
+  "los_angeles/west_hollywood": {
+    "article": "West Hollywood, California"
+  },
+  "los_angeles/downtown_la": {
+    "article": "Downtown Los Angeles"
+  },
+  "los_angeles/koreatown": {
+    "article": "Koreatown, Los Angeles",
+    "file": "Wilshire Boulevard at Normandie, Los Angeles.jpg"
+  },
+  "los_angeles/pasadena": {
+    "article": "Pasadena, California"
+  },
+  "los_angeles/venice": {
+    "article": "Venice, Los Angeles"
+  },
+  "los_angeles/studio_city": {
+    "article": "Studio City, Los Angeles"
+  },
+  "los_angeles/culver_city": {
+    "article": "Culver City, California"
+  },
+  "los_angeles/long_beach": {
+    "article": "Belmont Shore, Long Beach, California"
+  },
+  "seattle/capitol_hill": {
+    "article": "Capitol Hill, Seattle"
+  },
+  "seattle/ballard": {
+    "article": "Ballard, Seattle"
+  },
+  "seattle/fremont": {
+    "article": "Fremont, Seattle"
+  },
+  "seattle/south_lake_union": {
+    "article": "South Lake Union, Seattle"
+  },
+  "seattle/queen_anne": {
+    "article": "Queen Anne, Seattle"
+  },
+  "seattle/columbia_city": {
+    "article": "Columbia City, Seattle"
+  },
+  "seattle/university_district": {
+    "article": "University District, Seattle"
+  },
+  "seattle/west_seattle": {
+    "article": "West Seattle, Seattle"
+  },
+  "seattle/bellevue": {
+    "article": "Bellevue, Washington"
+  },
+  "seattle/greenwood": {
+    "article": "Greenwood, Seattle",
+    "file": "Seattle - Greenwood at the corner of 85th.jpg"
+  },
+  "austin/downtown_austin": {
+    "article": "Downtown Austin"
+  },
+  "austin/east_austin": {
+    "article": "East Austin, Texas",
+    "file": "North Side 600 Block East 6th Street Austin Texas 2022.jpg"
+  },
+  "austin/south_congress": {
+    "article": "South Congress"
+  },
+  "austin/hyde_park": {
+    "article": "Hyde Park, Austin, Texas"
+  },
+  "austin/mueller": {
+    "article": "Mueller, Austin, Texas",
+    "file": "Mueller lake park and hangar 2014.jpg"
+  },
+  "austin/the_domain": {
+    "article": "The Domain (Austin, Texas)"
+  },
+  "austin/west_campus": {
+    "article": "West Campus, Austin, Texas"
+  },
+  "austin/zilker": {
+    "article": "Zilker Park"
+  },
+  "austin/round_rock": {
+    "article": "Round Rock, Texas",
+    "file": "Old Post Office Building Round Rock Texas 2021.jpg"
+  },
+  "austin/cherrywood": {
+    "article": "Cherrywood, Austin, Texas",
+    "file": "Cherrywood, Austin, TX 78722, USA - panoramio.jpg"
+  },
+  "chicago/lincoln_park": {
+    "article": "Lincoln Park, Chicago",
+    "file": "Chicago Skyline from Lincoln Park - panoramio.jpg"
+  },
+  "chicago/wicker_park": {
+    "article": "Wicker Park, Chicago"
+  },
+  "chicago/logan_square": {
+    "article": "Logan Square, Chicago"
+  },
+  "chicago/river_north": {
+    "article": "River North, Chicago"
+  },
+  "chicago/lakeview": {
+    "article": "Lake View, Chicago"
+  },
+  "chicago/hyde_park_chi": {
+    "article": "Hyde Park, Chicago"
+  },
+  "chicago/andersonville": {
+    "article": "Andersonville, Chicago",
+    "file": "Andersonville, Chicago.JPG"
+  },
+  "chicago/pilsen": {
+    "article": "Pilsen, Chicago"
+  },
+  "chicago/west_loop": {
+    "article": "West Loop, Chicago",
+    "file": "Fulton Market, West Loop (47090474824).jpg"
+  },
+  "chicago/evanston": {
+    "article": "Evanston, Illinois"
+  },
+  "boston/back_bay": {
+    "article": "Back Bay, Boston"
+  },
+  "boston/south_end": {
+    "article": "South End, Boston"
+  },
+  "boston/jamaica_plain": {
+    "article": "Jamaica Plain"
+  },
+  "boston/somerville": {
+    "article": "Davis Square"
+  },
+  "boston/cambridge_central": {
+    "article": "Kendall Square",
+    "file": "Kendall Square neighborhood, Cambridge, Massachusetts.jpg"
+  },
+  "boston/seaport": {
+    "article": "Seaport District",
+    "file": "Northern Ave Rotary Seaport Boston Feb 2025.jpg"
+  },
+  "boston/brookline": {
+    "article": "Brookline, Massachusetts"
+  },
+  "boston/north_end": {
+    "article": "North End, Boston"
+  },
+  "boston/allston": {
+    "article": "Allston"
+  },
+  "boston/dorchester": {
+    "article": "Savin Hill"
+  },
+  "denver/lodo": {
+    "article": "Lower Downtown, Denver",
+    "file": "Larimer Square, Denver 1.jpg"
+  },
+  "denver/rino": {
+    "article": "River North Art District",
+    "file": "The murals of RiNo Distict, Denver, CO.jpg"
+  },
+  "denver/capitol_hill_den": {
+    "article": "Capitol Hill, Denver"
+  },
+  "denver/highlands": {
+    "article": "Highland, Denver"
+  },
+  "denver/wash_park": {
+    "article": "Washington Park (Denver)",
+    "file": "Washington Park Denver.JPG"
+  },
+  "denver/cherry_creek": {
+    "article": "Cherry Creek, Denver"
+  },
+  "denver/baker": {
+    "article": "Baker, Denver"
+  },
+  "denver/sloans_lake": {
+    "article": "Sloan Lake, Denver"
+  },
+  "denver/stapleton": {
+    "article": "Central Park, Denver"
+  },
+  "denver/golden": {
+    "article": "Golden, Colorado"
+  },
+  "washington_dc/dupont_circle": {
+    "article": "Dupont Circle"
+  },
+  "washington_dc/logan_circle": {
+    "article": "Logan Circle (Washington, D.C.)"
+  },
+  "washington_dc/capitol_hill_dc": {
+    "article": "Capitol Hill"
+  },
+  "washington_dc/columbia_heights": {
+    "article": "Columbia Heights (Washington, D.C.)"
+  },
+  "washington_dc/navy_yard": {
+    "article": "Navy Yard (Washington, D.C.)"
+  },
+  "washington_dc/georgetown": {
+    "article": "Georgetown (Washington, D.C.)"
+  },
+  "washington_dc/adams_morgan": {
+    "article": "Adams Morgan"
+  },
+  "washington_dc/arlington_clarendon": {
+    "article": "Clarendon, Arlington, Virginia"
+  },
+  "washington_dc/alexandria": {
+    "article": "Old Town Alexandria"
+  },
+  "washington_dc/silver_spring": {
+    "article": "Silver Spring, Maryland"
+  },
+  "miami/brickell": {
+    "article": "Brickell",
+    "file": "Brickell skyline 2012.jpg"
+  },
+  "miami/wynwood": {
+    "article": "Wynwood",
+    "file": "Wynwood Walls Miami Florida October 2013.jpg"
+  },
+  "miami/coconut_grove": {
+    "article": "Coconut Grove"
+  },
+  "miami/south_beach": {
+    "article": "South Beach"
+  },
+  "miami/coral_gables": {
+    "article": "Coral Gables, Florida"
+  },
+  "miami/little_havana": {
+    "article": "Little Havana"
+  },
+  "miami/design_district": {
+    "article": "Miami Design District",
+    "file": "MRKT Miami Design District, December 2022.jpg"
+  },
+  "miami/north_beach": {
+    "article": "North Beach (Miami Beach)"
+  },
+  "miami/fort_lauderdale": {
+    "article": "Las Olas Boulevard"
+  },
+  "miami/doral": {
+    "article": "Doral, Florida"
+  },
+  "dallas/knox_henderson": {
+    "file": "Planet Bardot 3119 Knox Street, Dallas, Texas, 75205 - panoramio.jpg"
+  },
+  "minneapolis/seward": {
+    "file": "Minneapolis neighborhood Seward (52207924981).jpg"
+  },
+  "phoenix/scottsdale_old": {
+    "file": "Downtown Scottsdale.jpg"
+  },
+  "phoenix/north_central": {
+    "file": "Murphy's Bridle Path, Central Avenue, Phoenix - panoramio.jpg"
+  },
+  "portland_or/division_clinton": {
+    "file": "Atlas Pizza on Division Street, Portland, Oregon (2026) - 2.jpg"
+  },
+  "raleigh/durham_downtown": {
+    "file": "Durham downtown North Carolina Mutual Life Insurance Company Building.jpg"
+  },
+  "raleigh/ninth_street": {
+    "file": "West Campus path at Duke University in July 2025.jpg"
+  },
+  "san_francisco/soma_west": {
+    "file": "Alamo Square, San Francisco.jpg"
+  },
+  "tampa/westshore": {
+    "file": "Aerial view of Westshore, Tampa, Florida.jpg"
+  },
+  "new_york/inwood": {
+    "file": "Isham St Seaman Av td (2019-04-27) 02 - Inwood Greenmarket.jpg"
+  },
+  "minneapolis/north_loop": {
+    "file": "Washington Avenue North & 3rd Avenue North, Warehouse District North Loop (28081484116).jpg"
+  },
+  "portland_or/laurelhurst": {
+    "file": "Laurelhurst Park, Portland - Oregon, May 30, 2012.JPG"
+  },
+  "boston/east_boston": {
+    "file": "2017 Piers Park, Donald McKay Memorial, and houses on Brigham and Webster Streets. East Boston from Boston Harbor.jpg"
+  },
+  "atlanta/east_atlanta": {
+    "file": "East Atlanta Bank Building, East Atlanta GA.jpg"
+  },
+  "atlanta/virginia_highland": {
+    "file": "View of the crowd at the 2016 Virginia-Highland Summerfest.jpg"
+  },
+  "austin/crestview_north": {
+    "file": "Former Sonic drive-in for sale (54026437020).jpg"
+  }
+}

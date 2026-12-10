@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Mac app build output (rebuilt by `npm run dist` / `npm run dmg` in desktop/)
+desktop/dist/
+# Copy of app/ made by desktop/sync-renderer.mjs before every desktop run
+desktop/renderer/
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+.claude/
+
+# OS and editor clutter
+.DS_Store
+*.log
+.vscode/
+.idea/

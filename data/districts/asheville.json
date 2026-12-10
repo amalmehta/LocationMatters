@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "metro_id": "asheville",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "downtown_avl",
+      "name": "Downtown",
+      "rent_1br": 1700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "nightlife"
+      ],
+      "blurb": "Art Deco buildings, buskers and a dense restaurant scene."
+    },
+    {
+      "id": "west_asheville",
+      "name": "West Asheville",
+      "rent_1br": 1500,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "family",
+        "foodie"
+      ],
+      "blurb": "Haywood Road's bars and shops with cheaper bungalows."
+    },
+    {
+      "id": "montford",
+      "name": "Montford",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "family"
+      ],
+      "blurb": "Victorian B&Bs and old homes on a ridge beside downtown."
+    },
+    {
+      "id": "river_arts",
+      "name": "River Arts District",
+      "rent_1br": 1500,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 2,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "outdoorsy"
+      ],
+      "blurb": "Working studios in old mills along the French Broad River."
+    },
+    {
+      "id": "north_asheville",
+      "name": "North Asheville",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Grove Park Inn, the botanical gardens and UNC Asheville."
+    },
+    {
+      "id": "biltmore_village",
+      "name": "Biltmore Village",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "upscale"
+      ],
+      "blurb": "Tudor shops at the gates of the Biltmore Estate."
+    },
+    {
+      "id": "east_asheville",
+      "name": "East Asheville",
+      "rent_1br": 1400,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Quiet homes near the Blue Ridge Parkway and the lake."
+    },
+    {
+      "id": "south_slope",
+      "name": "South Slope",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "The brewery district just uphill from downtown."
+    },
+    {
+      "id": "oakley_avl",
+      "name": "Oakley / Kenilworth",
+      "rent_1br": 1400,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Affordable older homes close to the city with mountain views."
+    },
+    {
+      "id": "black_mountain",
+      "name": "Black Mountain",
+      "rent_1br": 1400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "outdoorsy",
+        "family",
+        "historic"
+      ],
+      "blurb": "A small mountain town east of the city, hit hard by Helene flooding."
+    }
+  ]
+}

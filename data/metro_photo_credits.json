@@ -1,0 +1,354 @@
+{
+  "asheville": {
+    "file": "File:Asheville, North Carolina.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asheville,_North_Carolina.jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Asheville, NC"
+  },
+  "atlanta": {
+    "file": "File:A2ATL20250614-0721 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg",
+    "artist": "AtlChampion",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Atlanta, GA"
+  },
+  "austin": {
+    "file": "File:Skyline of Austin, Texas (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Austin, TX"
+  },
+  "baltimore": {
+    "file": "File:Fell's Point Aerial 2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fell%27s_Point_Aerial_2022.jpg",
+    "artist": "Matthew Binebrink",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Baltimore, MD"
+  },
+  "boise": {
+    "file": "File:Abies lasiocarpa 0775.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Abies_lasiocarpa_0775.JPG",
+    "artist": "Walter Siegmund (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "Boise, ID"
+  },
+  "boston": {
+    "file": "File:ISH WC Boston4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ISH_WC_Boston4.jpg",
+    "artist": "Ian Howard",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source_article": "Boston, MA"
+  },
+  "boulder": {
+    "file": "File:Boulder, Colorado, ca. 1900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boulder,_Colorado,_ca._1900.jpg",
+    "artist": "Detroit Publishing Co.",
+    "license": "Public domain",
+    "license_url": "",
+    "source_article": "Boulder, CO"
+  },
+  "charleston_sc": {
+    "file": "File:Arthur Ravenel Bridge (from water).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Ravenel_Bridge_(from_water).jpg",
+    "artist": "bbatsell",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source_article": "Charleston, SC"
+  },
+  "charlotte": {
+    "file": "File:Uptown Charlotte 2018 taking by DJI Phantom 4 pro.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Uptown_Charlotte_2018_taking_by_DJI_Phantom_4_pro.jpg",
+    "artist": "Precisionviews",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Charlotte, NC"
+  },
+  "chicago": {
+    "file": "File:Art Institute of Chicago (51575570710).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Art_Institute_of_Chicago_(51575570710).jpg",
+    "artist": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "Chicago, IL"
+  },
+  "cincinnati": {
+    "file": "File:Downtown Cincinnati viewed from Devou Park (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Cincinnati_viewed_from_Devou_Park_(cropped).jpg",
+    "artist": "EEJCC",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Cincinnati, OH"
+  },
+  "cleveland": {
+    "file": "File:Cleveland skyline from Lakewood Park, January 2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cleveland_skyline_from_Lakewood_Park,_January_2026.jpg",
+    "artist": "Erik Drost",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Cleveland, OH"
+  },
+  "columbus": {
+    "file": "File:Birds eye view of Columbus, Ohio LOC 84690606.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Birds_eye_view_of_Columbus,_Ohio_LOC_84690606.jpg",
+    "artist": "Bailey, H. H. (Howard Heston); Bailey, O. H. (Oakley Hoopes); Fowler &amp; Bailey; Strobridge &amp; Co. Lith; Bailey, H.",
+    "license": "Public domain",
+    "license_url": "",
+    "source_article": "Columbus, OH"
+  },
+  "dallas": {
+    "file": "File:Dallas Texas skyline from Reunion Tower September 2025 (cropped).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Dallas_Texas_skyline_from_Reunion_Tower_September_2025_(cropped).png",
+    "artist": "IcedCowboyCoffee",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_article": "Dallas, TX"
+  },
+  "denver": {
+    "file": "File:Denver, Colorado skyline (cropped 3x5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Denver, CO"
+  },
+  "detroit": {
+    "file": "File:Detroit Skyline from Windsor 2025-09-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Detroit_Skyline_from_Windsor_2025-09-01.jpg",
+    "artist": "TheWxResearcher",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_article": "Detroit, MI"
+  },
+  "houston": {
+    "file": "File:Texas medical center.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Texas_medical_center.jpg",
+    "artist": "Katie Haugland Brown",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "Houston, TX"
+  },
+  "indianapolis": {
+    "file": "File:Indianapolis-1872529 1920 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indianapolis-1872529_1920_(cropped).jpg",
+    "artist": "Carol M. Highsmith",
+    "license": "Public domain",
+    "license_url": "",
+    "source_article": "Indianapolis, IN"
+  },
+  "kansas_city": {
+    "file": "File:Kansas City - Downtown - panoramio (15).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kansas_City_-_Downtown_-_panoramio_(15).jpg",
+    "artist": "Stephen Edmonds",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "Kansas City, MO"
+  },
+  "las_vegas": {
+    "file": "File:Las Vegas from above (40064746644).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas_from_above_(40064746644).jpg",
+    "artist": "Mike McBey",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "Las Vegas, NV"
+  },
+  "los_angeles": {
+    "file": "File:Hollywood sign (8485145044).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+    "artist": "Gnaphron",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_article": "Los Angeles, CA"
+  },
+  "madison": {
+    "file": "File:Brittingham Boats on Monona Bay (53914683139).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brittingham_Boats_on_Monona_Bay_(53914683139).jpg",
+    "artist": "Chris Rycroft from Madison, Wisconsin, United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "Madison, WI"
+  },
+  "miami": {
+    "file": "File:Villa Vizcaya 20110228.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Vizcaya_20110228.jpg",
+    "artist": "Averette",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_article": "Miami, FL"
+  },
+  "milwaukee": {
+    "file": "File:Milwaukee Skyline w New NW Mutual Building 2025 by Isaac Rowlett.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_Skyline_w_New_NW_Mutual_Building_2025_by_Isaac_Rowlett.jpg",
+    "artist": "Bfkenney",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Milwaukee, WI"
+  },
+  "minneapolis": {
+    "file": "File:Minneapolis Skyline looking south.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Skyline_looking_south.jpg",
+    "artist": "BpA9543",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Minneapolis, MN"
+  },
+  "nashville": {
+    "file": "File:Nashville, Tennessee (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nashville,_Tennessee_(cropped).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Nashville, TN"
+  },
+  "new_orleans": {
+    "file": "File:BethIsraelCarondeletFrontA.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:BethIsraelCarondeletFrontA.JPG",
+    "artist": "Infrogmation of New Orleans",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_article": "New Orleans, LA"
+  },
+  "new_york": {
+    "file": "File:View of Empire State Building from Rockefeller Center New York City dllu (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "artist": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "New York, NY"
+  },
+  "orlando": {
+    "file": "File:Orlando, Florida (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Orlando,_Florida_(cropped).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Orlando, FL"
+  },
+  "philadelphia": {
+    "file": "File:Philadelphia skyline 20240528 (cropped 2-1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_skyline_20240528_(cropped_2-1).jpg",
+    "artist": "颐园居",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Philadelphia, PA"
+  },
+  "phoenix": {
+    "file": "File:2013, Hole in the Rock, Papago Park - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2013,_Hole_in_the_Rock,_Papago_Park_-_panoramio.jpg",
+    "artist": "Chris English",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "Phoenix, AZ"
+  },
+  "pittsburgh": {
+    "file": "File:Allegheny General Hospital 2017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Allegheny_General_Hospital_2017.jpg",
+    "artist": "Allegheny Health Network",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Pittsburgh, PA"
+  },
+  "portland_or": {
+    "file": "File:Portland Oregon Aerial, June 2025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portland_Oregon_Aerial,_June_2025.jpg",
+    "artist": "Spicypepper999",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_article": "Portland, OR"
+  },
+  "raleigh": {
+    "file": "File:Raleigh Skyline.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Skyline.jpg",
+    "artist": "Abhiram Juvvadi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Raleigh, NC"
+  },
+  "richmond": {
+    "file": "File:A downtown view of Richmond, VA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_downtown_view_of_Richmond,_VA.jpg",
+    "artist": "Bruce Emmerling",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "Richmond, VA"
+  },
+  "sacramento": {
+    "file": "File:Sacramento, CA skyline (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacramento,_CA_skyline_(cropped).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Sacramento, CA"
+  },
+  "salt_lake_city": {
+    "file": "File:SLC Skyline 2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SLC_Skyline_2024.jpg",
+    "artist": "Invictus323",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_article": "Salt Lake City, UT"
+  },
+  "san_diego": {
+    "file": "File:La Jolla Shores view (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Jolla_Shores_view_(cropped).jpg",
+    "artist": "Dirk Hansen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "San Diego, CA"
+  },
+  "san_francisco": {
+    "file": "File:2019 San Francisco Carnaval Grand Parade 431 (49490263633) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_San_Francisco_Carnaval_Grand_Parade_431_(49490263633)_(cropped).jpg",
+    "artist": "Carnaval.com Studios from The Inner Mission San Francisco, Earth",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "San Francisco, CA"
+  },
+  "san_jose": {
+    "file": "File:Almaden Lake Park 1.4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Almaden_Lake_Park_1.4.jpg",
+    "artist": "Don DeBold",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_article": "San Jose, CA"
+  },
+  "savannah": {
+    "file": "File:2008.06.02.184103 Student Center Savannah GA USA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2008.06.02.184103_Student_Center_Savannah_GA_USA.jpg",
+    "artist": "Hermann Luyken",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "Savannah, GA"
+  },
+  "seattle": {
+    "file": "File:Seattle Center as night falls.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg",
+    "artist": "Jeffery Hayes",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_article": "Seattle, WA"
+  },
+  "st_louis": {
+    "file": "File:Busch Pano 2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Busch_Pano_2022.jpg",
+    "artist": "Lightmetro",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_article": "St. Louis, MO"
+  },
+  "tampa": {
+    "file": "File:1757 Celi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1757_Celi.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "source_article": "Tampa Bay, FL"
+  }
+}

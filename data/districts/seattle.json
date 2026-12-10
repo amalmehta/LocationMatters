@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "metro_id": "seattle",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "capitol_hill",
+      "name": "Capitol Hill",
+      "rent_1br": 2200,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "lgbtq",
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "Seattle's densest nightlife and dining with light rail to downtown and UW."
+    },
+    {
+      "id": "ballard",
+      "name": "Ballard",
+      "rent_1br": 2100,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "foodie",
+        "young_professional",
+        "outdoorsy"
+      ],
+      "blurb": "Breweries, the Sunday market and waterfront parks in an old maritime neighborhood."
+    },
+    {
+      "id": "fremont",
+      "name": "Fremont / Wallingford",
+      "rent_1br": 2100,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "artsy",
+        "family"
+      ],
+      "blurb": "Quirky, walkable and next to Google and Adobe offices and Gas Works Park."
+    },
+    {
+      "id": "south_lake_union",
+      "name": "South Lake Union",
+      "rent_1br": 2500,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 2,
+        "family": 1,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "young_professional"
+      ],
+      "blurb": "Amazon's home base with new towers, lake views and a short walk to work."
+    },
+    {
+      "id": "queen_anne",
+      "name": "Queen Anne",
+      "rent_1br": 2200,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "historic",
+        "family"
+      ],
+      "blurb": "Hilltop views, Kerry Park and quiet streets near downtown."
+    },
+    {
+      "id": "columbia_city",
+      "name": "Columbia City",
+      "rent_1br": 1800,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "foodie"
+      ],
+      "blurb": "Historic main street on the light rail line with a diverse community."
+    },
+    {
+      "id": "university_district",
+      "name": "University District",
+      "rent_1br": 1600,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "foodie"
+      ],
+      "blurb": "Next to UW with cheap eats, a new light rail station and lots of renters."
+    },
+    {
+      "id": "west_seattle",
+      "name": "West Seattle",
+      "rent_1br": 1900,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "beach",
+        "outdoorsy"
+      ],
+      "blurb": "Alki Beach, skyline views and a small-town feel across the bridge."
+    },
+    {
+      "id": "bellevue",
+      "name": "Bellevue (Downtown)",
+      "rent_1br": 2600,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "upscale",
+        "family"
+      ],
+      "blurb": "Eastside tech hub with Microsoft nearby, top schools and polished towers."
+    },
+    {
+      "id": "greenwood",
+      "name": "Greenwood / Phinney Ridge",
+      "rent_1br": 1900,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Quiet residential ridge near Woodland Park Zoo with local shops."
+    },
+    {
+      "id": "wallingford",
+      "name": "Green Lake",
+      "rent_1br": 2000,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "A lake loop full of runners with family streets around it."
+    },
+    {
+      "id": "beacon_hill",
+      "name": "Beacon Hill",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "foodie"
+      ],
+      "blurb": "Light rail, city views and some of Seattle's best cheap food."
+    },
+    {
+      "id": "madison_park",
+      "name": "Madison Park / Madrona",
+      "rent_1br": 2300,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "beach"
+      ],
+      "blurb": "Lakeside beaches and quiet streets east of Capitol Hill."
+    },
+    {
+      "id": "belltown",
+      "name": "Belltown",
+      "rent_1br": 2200,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "Downtown apartments by the waterfront with the densest bar scene."
+    },
+    {
+      "id": "ravenna",
+      "name": "Ravenna / Roosevelt",
+      "rent_1br": 1900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "student"
+      ],
+      "blurb": "Quiet north-end streets with a new light rail station."
+    },
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "rent_1br": 1700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "nightlife"
+      ],
+      "blurb": "Industrial south-end district of studios, breweries and airplane noise."
+    },
+    {
+      "id": "magnolia",
+      "name": "Magnolia",
+      "rent_1br": 2100,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "outdoorsy",
+        "upscale"
+      ],
+      "blurb": "Quiet peninsula next to Discovery Park's trails and bluffs."
+    },
+    {
+      "id": "mount_baker",
+      "name": "Mount Baker",
+      "rent_1br": 1900,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "diverse"
+      ],
+      "blurb": "Lake Washington views, big old homes and light rail."
+    },
+    {
+      "id": "kirkland",
+      "name": "Kirkland",
+      "rent_1br": 2400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "upscale",
+        "outdoorsy"
+      ],
+      "blurb": "Lakefront downtown on the Eastside with beaches and tech offices."
+    },
+    {
+      "id": "redmond",
+      "name": "Redmond",
+      "rent_1br": 2300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "family",
+        "suburban"
+      ],
+      "blurb": "Microsoft's campus, the Sammamish trail and new light rail."
+    },
+    {
+      "id": "white_center",
+      "name": "White Center / Delridge",
+      "rent_1br": 1500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "diverse",
+        "foodie"
+      ],
+      "blurb": "The area's most affordable rents with Cambodian and Mexican food."
+    },
+    {
+      "id": "first_hill",
+      "name": "First Hill",
+      "rent_1br": 1900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "student"
+      ],
+      "blurb": "Hospitals, Seattle University and a streetcar to downtown."
+    },
+    {
+      "id": "phinney_ballard",
+      "name": "Crown Hill / Loyal Heights",
+      "rent_1br": 1800,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Affordable north-end bungalows near Ballard's restaurants."
+    },
+    {
+      "id": "issaquah",
+      "name": "Issaquah",
+      "rent_1br": 2100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "outdoorsy",
+        "family",
+        "suburban"
+      ],
+      "blurb": "Trailheads up three mountains with a small historic downtown."
+    }
+  ]
+}

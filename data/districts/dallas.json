@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "metro_id": "dallas",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "uptown_dallas",
+      "name": "Uptown",
+      "rent_1br": 2000,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "nightlife"
+      ],
+      "blurb": "Walkable apartment district with the McKinney Avenue trolley."
+    },
+    {
+      "id": "bishop_arts",
+      "name": "Bishop Arts / Oak Cliff",
+      "rent_1br": 1700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "foodie",
+        "diverse"
+      ],
+      "blurb": "Independent shops and restaurants in a historic district south of downtown."
+    },
+    {
+      "id": "deep_ellum",
+      "name": "Deep Ellum",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 2,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 1,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "nightlife"
+      ],
+      "blurb": "Live music since the 1920s, murals and late-night venues."
+    },
+    {
+      "id": "lower_greenville",
+      "name": "Lower Greenville",
+      "rent_1br": 1700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "Bar-lined avenue with bungalows on the side streets."
+    },
+    {
+      "id": "knox_henderson",
+      "name": "Knox-Henderson",
+      "rent_1br": 1900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "Boutiques and patios between Highland Park and East Dallas."
+    },
+    {
+      "id": "lakewood",
+      "name": "Lakewood",
+      "rent_1br": 1800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Big homes around White Rock Lake with trails and an arboretum."
+    },
+    {
+      "id": "plano",
+      "name": "Plano",
+      "rent_1br": 1600,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "tech"
+      ],
+      "blurb": "Corporate campuses, top-rated schools and Legacy West shopping."
+    },
+    {
+      "id": "frisco",
+      "name": "Frisco",
+      "rent_1br": 1700,
+      "commute_min": 45,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 3,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Fast-growing north suburb with sports complexes and new schools."
+    },
+    {
+      "id": "design_district_dal",
+      "name": "Design District",
+      "rent_1br": 1900,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "artsy",
+        "upscale"
+      ],
+      "blurb": "Showrooms and galleries turning into loft apartments by the Trinity."
+    },
+    {
+      "id": "richardson",
+      "name": "Richardson",
+      "rent_1br": 1400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Telecom corridor with a DART line and excellent Asian food."
+    }
+  ]
+}

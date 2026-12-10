@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "metro_id": "orlando",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "thornton_park",
+      "name": "Thornton Park",
+      "rent_1br": 1800,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "foodie"
+      ],
+      "blurb": "Brick streets beside Lake Eola and downtown."
+    },
+    {
+      "id": "winter_park",
+      "name": "Winter Park",
+      "rent_1br": 2000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "family",
+        "historic"
+      ],
+      "blurb": "Park Avenue shopping, museums and chain-of-lakes boat tours."
+    },
+    {
+      "id": "college_park",
+      "name": "College Park",
+      "rent_1br": 1700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Streets named for colleges with a small walkable strip."
+    },
+    {
+      "id": "mills_fifty",
+      "name": "Mills 50",
+      "rent_1br": 1600,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "diverse",
+        "foodie"
+      ],
+      "blurb": "Murals and the city's Vietnamese business district."
+    },
+    {
+      "id": "baldwin_park",
+      "name": "Baldwin Park",
+      "rent_1br": 2000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "A new urbanist community built on an old naval base."
+    },
+    {
+      "id": "lake_nona",
+      "name": "Lake Nona",
+      "rent_1br": 1900,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "tech"
+      ],
+      "blurb": "Medical city, tech campuses and brand-new subdivisions."
+    },
+    {
+      "id": "audubon_park",
+      "name": "Audubon Park",
+      "rent_1br": 1600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "foodie"
+      ],
+      "blurb": "A garden district with a weekly market and local restaurants."
+    },
+    {
+      "id": "altamonte",
+      "name": "Altamonte Springs / Maitland",
+      "rent_1br": 1600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family"
+      ],
+      "blurb": "Affordable apartments with SunRail stops and lakes."
+    },
+    {
+      "id": "downtown_orl",
+      "name": "Downtown Orlando",
+      "rent_1br": 1800,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "High-rises, Church Street bars and the sports arena."
+    },
+    {
+      "id": "kissimmee",
+      "name": "Kissimmee",
+      "rent_1br": 1500,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 3,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Close to the theme parks with the metro's lowest rents."
+    }
+  ]
+}

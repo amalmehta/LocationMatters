@@ -1,0 +1,8187 @@
+{
+  "version": 1,
+  "generated": "2026-09-16",
+  "notes": "Approximate values; see data/SOURCES.md. Ratings are 1-5. political_lean: -2 strong D .. +2 strong R.",
+  "metros": [
+    {
+      "id": "new_york",
+      "name": "New York",
+      "state": "NY",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.71,
+        "lon": -74.01,
+        "coastal": true
+      },
+      "population_m": 19.5,
+      "cost": {
+        "col_index": 187,
+        "rent_1br": 3800,
+        "median_home_k": 690,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 4,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 39,
+        "jul_high_f": 85,
+        "precip_in": 47,
+        "snow_in": 29,
+        "sunny_days": 234
+      },
+      "lifestyle": {
+        "walkability": 5,
+        "transit": 5,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "flood",
+        "hurricane",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "los_angeles",
+      "name": "Los Angeles",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 34.05,
+        "lon": -118.24,
+        "coastal": true
+      },
+      "population_m": 12.8,
+      "cost": {
+        "col_index": 173,
+        "rent_1br": 2600,
+        "median_home_k": 950,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 92,
+        "unemployment_pct": 5,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 68,
+        "jul_high_f": 84,
+        "precip_in": 15,
+        "snow_in": 0,
+        "sunny_days": 284
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 5,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "drought",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "state": "IL",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.88,
+        "lon": -87.63,
+        "coastal": false
+      },
+      "population_m": 9.3,
+      "cost": {
+        "col_index": 113,
+        "rent_1br": 1900,
+        "median_home_k": 330,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 4.8,
+        "industries": {
+          "tech": 4,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 84,
+        "precip_in": 38,
+        "snow_in": 37,
+        "sunny_days": 189
+      },
+      "lifestyle": {
+        "walkability": 5,
+        "transit": 5,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "dallas",
+      "name": "Dallas–Fort Worth",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 32.78,
+        "lon": -96.8,
+        "coastal": false
+      },
+      "population_m": 8.1,
+      "cost": {
+        "col_index": 103,
+        "rent_1br": 1500,
+        "median_home_k": 390,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 87,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 4,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 3
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 96,
+        "precip_in": 37,
+        "snow_in": 1,
+        "sunny_days": 234
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 2,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "heat",
+        "hail"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "houston",
+      "name": "Houston",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 29.76,
+        "lon": -95.37,
+        "coastal": true
+      },
+      "population_m": 7.3,
+      "cost": {
+        "col_index": 97,
+        "rent_1br": 1300,
+        "median_home_k": 320,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 4.4,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 63,
+        "jul_high_f": 94,
+        "precip_in": 50,
+        "snow_in": 0,
+        "sunny_days": 204
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 2,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "washington_dc",
+      "name": "Washington DC",
+      "state": "DC",
+      "region": "Northeast",
+      "location": {
+        "lat": 38.91,
+        "lon": -77.04,
+        "coastal": false
+      },
+      "population_m": 6.3,
+      "cost": {
+        "col_index": 152,
+        "rent_1br": 2400,
+        "median_home_k": 560,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 118,
+        "unemployment_pct": 3.4,
+        "industries": {
+          "tech": 5,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 1,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 44,
+        "jul_high_f": 89,
+        "precip_in": 41,
+        "snow_in": 14,
+        "sunny_days": 203
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 5,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "heat",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "state": "GA",
+      "region": "Southeast",
+      "location": {
+        "lat": 33.75,
+        "lon": -84.39,
+        "coastal": false
+      },
+      "population_m": 6.3,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1700,
+        "median_home_k": 390,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 3.4,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 53,
+        "jul_high_f": 90,
+        "precip_in": 50,
+        "snow_in": 2,
+        "sunny_days": 217
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 3,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 39.95,
+        "lon": -75.17,
+        "coastal": false
+      },
+      "population_m": 6.2,
+      "cost": {
+        "col_index": 106,
+        "rent_1br": 1800,
+        "median_home_k": 330,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 88,
+        "unemployment_pct": 4.1,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 41,
+        "jul_high_f": 87,
+        "precip_in": 47,
+        "snow_in": 22,
+        "sunny_days": 205
+      },
+      "lifestyle": {
+        "walkability": 5,
+        "transit": 4,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "miami",
+      "name": "Miami",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 25.76,
+        "lon": -80.19,
+        "coastal": true
+      },
+      "population_m": 6.2,
+      "cost": {
+        "col_index": 123,
+        "rent_1br": 2400,
+        "median_home_k": 580,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 73,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 2,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 76,
+        "jul_high_f": 91,
+        "precip_in": 62,
+        "snow_in": 0,
+        "sunny_days": 249
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "state": "AZ",
+      "region": "Southwest",
+      "location": {
+        "lat": 33.45,
+        "lon": -112.07,
+        "coastal": false
+      },
+      "population_m": 5.1,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1400,
+        "median_home_k": 450,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 67,
+        "jul_high_f": 106,
+        "precip_in": 8,
+        "snow_in": 0,
+        "sunny_days": 299
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "drought",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "state": "MA",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.36,
+        "lon": -71.06,
+        "coastal": true
+      },
+      "population_m": 4.9,
+      "cost": {
+        "col_index": 148,
+        "rent_1br": 2900,
+        "median_home_k": 690,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 112,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 5,
+          "finance": 5,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 82,
+        "precip_in": 44,
+        "snow_in": 49,
+        "sunny_days": 200
+      },
+      "lifestyle": {
+        "walkability": 5,
+        "transit": 5,
+        "outdoor": 4,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold",
+        "flood",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside–San Bernardino",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 33.95,
+        "lon": -117.4,
+        "coastal": false
+      },
+      "population_m": 4.7,
+      "cost": {
+        "col_index": 125,
+        "rent_1br": 1900,
+        "median_home_k": 560,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 85,
+        "unemployment_pct": 5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 67,
+        "jul_high_f": 96,
+        "precip_in": 11,
+        "snow_in": 0,
+        "sunny_days": 280
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "heat",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "san_francisco",
+      "name": "San Francisco",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 37.77,
+        "lon": -122.42,
+        "coastal": true
+      },
+      "population_m": 4.6,
+      "cost": {
+        "col_index": 190,
+        "rent_1br": 3000,
+        "median_home_k": 1250,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 133,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 5,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 68,
+        "precip_in": 23,
+        "snow_in": 0,
+        "sunny_days": 259
+      },
+      "lifestyle": {
+        "walkability": 5,
+        "transit": 5,
+        "outdoor": 5,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "earthquake",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "detroit",
+      "name": "Detroit",
+      "state": "MI",
+      "region": "Midwest",
+      "location": {
+        "lat": 42.33,
+        "lon": -83.05,
+        "coastal": false
+      },
+      "population_m": 4.3,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 250,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 4.6,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 83,
+        "precip_in": 33,
+        "snow_in": 43,
+        "sunny_days": 183
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "seattle",
+      "name": "Seattle",
+      "state": "WA",
+      "region": "West",
+      "location": {
+        "lat": 47.61,
+        "lon": -122.33,
+        "coastal": true
+      },
+      "population_m": 4,
+      "cost": {
+        "col_index": 150,
+        "rent_1br": 2200,
+        "median_home_k": 780,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 116,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 5,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 76,
+        "precip_in": 39,
+        "snow_in": 6,
+        "sunny_days": 152
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 4,
+        "outdoor": 5,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "rain"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "minneapolis",
+      "name": "Minneapolis–St. Paul",
+      "state": "MN",
+      "region": "Midwest",
+      "location": {
+        "lat": 44.98,
+        "lon": -93.27,
+        "coastal": false
+      },
+      "population_m": 3.7,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1500,
+        "median_home_k": 370,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 2.9,
+        "industries": {
+          "tech": 4,
+          "finance": 5,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 24,
+        "jul_high_f": 83,
+        "precip_in": 31,
+        "snow_in": 54,
+        "sunny_days": 198
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 4,
+        "outdoor": 4,
+        "culture": 5,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "tampa",
+      "name": "Tampa Bay",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 27.95,
+        "lon": -82.46,
+        "coastal": true
+      },
+      "population_m": 3.3,
+      "cost": {
+        "col_index": 103,
+        "rent_1br": 1700,
+        "median_home_k": 400,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 71,
+        "jul_high_f": 90,
+        "precip_in": 47,
+        "snow_in": 0,
+        "sunny_days": 244
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "san_diego",
+      "name": "San Diego",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 32.72,
+        "lon": -117.16,
+        "coastal": true
+      },
+      "population_m": 3.3,
+      "cost": {
+        "col_index": 160,
+        "rent_1br": 2500,
+        "median_home_k": 920,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 4,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 66,
+        "jul_high_f": 76,
+        "precip_in": 10,
+        "snow_in": 0,
+        "sunny_days": 266
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "denver",
+      "name": "Denver",
+      "state": "CO",
+      "region": "Mountain",
+      "location": {
+        "lat": 39.74,
+        "lon": -104.99,
+        "coastal": false
+      },
+      "population_m": 3,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1800,
+        "median_home_k": 580,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 3
+        }
+      },
+      "climate": {
+        "jan_high_f": 47,
+        "jul_high_f": 89,
+        "precip_in": 15,
+        "snow_in": 57,
+        "sunny_days": 245
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": -2,
+      "hazards": [
+        "wildfire",
+        "hail",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "baltimore",
+      "name": "Baltimore",
+      "state": "MD",
+      "region": "Northeast",
+      "location": {
+        "lat": 39.29,
+        "lon": -76.61,
+        "coastal": true
+      },
+      "population_m": 2.8,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1500,
+        "median_home_k": 370,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 94,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 42,
+        "jul_high_f": 88,
+        "precip_in": 43,
+        "snow_in": 20,
+        "sunny_days": 213
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "flood",
+        "heat",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "st_louis",
+      "name": "St. Louis",
+      "state": "MO",
+      "region": "Midwest",
+      "location": {
+        "lat": 38.63,
+        "lon": -90.2,
+        "coastal": false
+      },
+      "population_m": 2.8,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 250,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 78,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 40,
+        "jul_high_f": 89,
+        "precip_in": 42,
+        "snow_in": 17,
+        "sunny_days": 203
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "orlando",
+      "name": "Orlando",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 28.54,
+        "lon": -81.38,
+        "coastal": false
+      },
+      "population_m": 2.8,
+      "cost": {
+        "col_index": 101,
+        "rent_1br": 1700,
+        "median_home_k": 400,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 72,
+        "jul_high_f": 92,
+        "precip_in": 51,
+        "snow_in": 0,
+        "sunny_days": 233
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "heat",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.23,
+        "lon": -80.84,
+        "coastal": false
+      },
+      "population_m": 2.8,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1500,
+        "median_home_k": 390,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 3,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 52,
+        "jul_high_f": 90,
+        "precip_in": 43,
+        "snow_in": 4,
+        "sunny_days": 218
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "san_antonio",
+      "name": "San Antonio",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 29.42,
+        "lon": -98.49,
+        "coastal": false
+      },
+      "population_m": 2.7,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1200,
+        "median_home_k": 300,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 63,
+        "jul_high_f": 95,
+        "precip_in": 32,
+        "snow_in": 0,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "flood",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "portland_or",
+      "name": "Portland",
+      "state": "OR",
+      "region": "West",
+      "location": {
+        "lat": 45.52,
+        "lon": -122.68,
+        "coastal": false
+      },
+      "population_m": 2.5,
+      "cost": {
+        "col_index": 115,
+        "rent_1br": 1600,
+        "median_home_k": 530,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 90,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 4,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 47,
+        "jul_high_f": 82,
+        "precip_in": 43,
+        "snow_in": 4,
+        "sunny_days": 144
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 4,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "rain"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "austin",
+      "name": "Austin",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 30.27,
+        "lon": -97.74,
+        "coastal": false
+      },
+      "population_m": 2.5,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1600,
+        "median_home_k": 500,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 5,
+          "finance": 3,
+          "healthcare": 3,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 62,
+        "jul_high_f": 97,
+        "precip_in": 35,
+        "snow_in": 0,
+        "sunny_days": 228
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "flood",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 38.58,
+        "lon": -121.49,
+        "coastal": false
+      },
+      "population_m": 2.4,
+      "cost": {
+        "col_index": 120,
+        "rent_1br": 1700,
+        "median_home_k": 560,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 90,
+        "unemployment_pct": 4.8,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 54,
+        "jul_high_f": 93,
+        "precip_in": 19,
+        "snow_in": 0,
+        "sunny_days": 265
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "pittsburgh",
+      "name": "Pittsburgh",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.44,
+        "lon": -80,
+        "coastal": false
+      },
+      "population_m": 2.4,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1200,
+        "median_home_k": 220,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 3
+        }
+      },
+      "climate": {
+        "jan_high_f": 36,
+        "jul_high_f": 83,
+        "precip_in": 38,
+        "snow_in": 43,
+        "sunny_days": 163
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": 0,
+      "hazards": [
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "las_vegas",
+      "name": "Las Vegas",
+      "state": "NV",
+      "region": "Southwest",
+      "location": {
+        "lat": 36.17,
+        "lon": -115.14,
+        "coastal": false
+      },
+      "population_m": 2.3,
+      "cost": {
+        "col_index": 104,
+        "rent_1br": 1400,
+        "median_home_k": 440,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 5.4,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 104,
+        "precip_in": 4,
+        "snow_in": 0,
+        "sunny_days": 294
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "cincinnati",
+      "name": "Cincinnati",
+      "state": "OH",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.1,
+        "lon": -84.51,
+        "coastal": false
+      },
+      "population_m": 2.3,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 270,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 40,
+        "jul_high_f": 86,
+        "precip_in": 42,
+        "snow_in": 21,
+        "sunny_days": 184
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": 1,
+      "hazards": [
+        "flood",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "kansas_city",
+      "name": "Kansas City",
+      "state": "MO",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.1,
+        "lon": -94.58,
+        "coastal": false
+      },
+      "population_m": 2.2,
+      "cost": {
+        "col_index": 91,
+        "rent_1br": 1100,
+        "median_home_k": 290,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.1,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 39,
+        "jul_high_f": 90,
+        "precip_in": 40,
+        "snow_in": 18,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "heat",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "columbus",
+      "name": "Columbus",
+      "state": "OH",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.96,
+        "lon": -83,
+        "coastal": false
+      },
+      "population_m": 2.2,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 300,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 85,
+        "precip_in": 40,
+        "snow_in": 25,
+        "sunny_days": 178
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "indianapolis",
+      "name": "Indianapolis",
+      "state": "IN",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.77,
+        "lon": -86.16,
+        "coastal": false
+      },
+      "population_m": 2.1,
+      "cost": {
+        "col_index": 89,
+        "rent_1br": 1100,
+        "median_home_k": 270,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 36,
+        "jul_high_f": 85,
+        "precip_in": 42,
+        "snow_in": 26,
+        "sunny_days": 187
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "cleveland",
+      "name": "Cleveland",
+      "state": "OH",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.5,
+        "lon": -81.69,
+        "coastal": false
+      },
+      "population_m": 2.1,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1000,
+        "median_home_k": 210,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 4.1,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 82,
+        "precip_in": 39,
+        "snow_in": 54,
+        "sunny_days": 166
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "nashville",
+      "name": "Nashville",
+      "state": "TN",
+      "region": "Southeast",
+      "location": {
+        "lat": 36.16,
+        "lon": -86.78,
+        "coastal": false
+      },
+      "population_m": 2.1,
+      "cost": {
+        "col_index": 104,
+        "rent_1br": 1600,
+        "median_home_k": 440,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 84,
+        "unemployment_pct": 2.9,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 89,
+        "precip_in": 48,
+        "snow_in": 6,
+        "sunny_days": 208
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 4,
+        "nightlife": 5,
+        "airport": 4
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "san_jose",
+      "name": "San Jose",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 37.34,
+        "lon": -121.89,
+        "coastal": false
+      },
+      "population_m": 2,
+      "cost": {
+        "col_index": 210,
+        "rent_1br": 2800,
+        "median_home_k": 1450,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 150,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 5,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 60,
+        "jul_high_f": 82,
+        "precip_in": 15,
+        "snow_in": 0,
+        "sunny_days": 257
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "virginia_beach",
+      "name": "Virginia Beach–Norfolk",
+      "state": "VA",
+      "region": "Southeast",
+      "location": {
+        "lat": 36.85,
+        "lon": -75.98,
+        "coastal": true
+      },
+      "population_m": 1.8,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1400,
+        "median_home_k": 330,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 78,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 50,
+        "jul_high_f": 88,
+        "precip_in": 47,
+        "snow_in": 6,
+        "sunny_days": 212
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "jacksonville",
+      "name": "Jacksonville",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 30.33,
+        "lon": -81.66,
+        "coastal": true
+      },
+      "population_m": 1.7,
+      "cost": {
+        "col_index": 95,
+        "rent_1br": 1400,
+        "median_home_k": 350,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 74,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 3,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 65,
+        "jul_high_f": 92,
+        "precip_in": 52,
+        "snow_in": 0,
+        "sunny_days": 221
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "providence",
+      "name": "Providence",
+      "state": "RI",
+      "region": "Northeast",
+      "location": {
+        "lat": 41.82,
+        "lon": -71.41,
+        "coastal": true
+      },
+      "population_m": 1.7,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1600,
+        "median_home_k": 420,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 83,
+        "precip_in": 48,
+        "snow_in": 34,
+        "sunny_days": 202
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": -2,
+      "hazards": [
+        "hurricane",
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "milwaukee",
+      "name": "Milwaukee",
+      "state": "WI",
+      "region": "Midwest",
+      "location": {
+        "lat": 43.04,
+        "lon": -87.91,
+        "coastal": false
+      },
+      "population_m": 1.6,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 280,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 74,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 29,
+        "jul_high_f": 80,
+        "precip_in": 35,
+        "snow_in": 47,
+        "sunny_days": 188
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "raleigh",
+      "name": "Raleigh",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.78,
+        "lon": -78.64,
+        "coastal": false
+      },
+      "population_m": 1.5,
+      "cost": {
+        "col_index": 100,
+        "rent_1br": 1500,
+        "median_home_k": 440,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 96,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 5,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 51,
+        "jul_high_f": 90,
+        "precip_in": 46,
+        "snow_in": 6,
+        "sunny_days": 213
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "oklahoma_city",
+      "name": "Oklahoma City",
+      "state": "OK",
+      "region": "South",
+      "location": {
+        "lat": 35.47,
+        "lon": -97.52,
+        "coastal": false
+      },
+      "population_m": 1.4,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 950,
+        "median_home_k": 230,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 49,
+        "jul_high_f": 94,
+        "precip_in": 36,
+        "snow_in": 8,
+        "sunny_days": 234
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "hail",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "louisville",
+      "name": "Louisville",
+      "state": "KY",
+      "region": "South",
+      "location": {
+        "lat": 38.25,
+        "lon": -85.76,
+        "coastal": false
+      },
+      "population_m": 1.4,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1000,
+        "median_home_k": 250,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 4,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 43,
+        "jul_high_f": 88,
+        "precip_in": 46,
+        "snow_in": 13,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "memphis",
+      "name": "Memphis",
+      "state": "TN",
+      "region": "South",
+      "location": {
+        "lat": 35.15,
+        "lon": -90.05,
+        "coastal": false
+      },
+      "population_m": 1.3,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 1000,
+        "median_home_k": 230,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 62,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 50,
+        "jul_high_f": 93,
+        "precip_in": 54,
+        "snow_in": 4,
+        "sunny_days": 211
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "earthquake",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "state": "VA",
+      "region": "Southeast",
+      "location": {
+        "lat": 37.54,
+        "lon": -77.44,
+        "coastal": false
+      },
+      "population_m": 1.3,
+      "cost": {
+        "col_index": 97,
+        "rent_1br": 1400,
+        "median_home_k": 360,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.1,
+        "industries": {
+          "tech": 3,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 90,
+        "precip_in": 44,
+        "snow_in": 10,
+        "sunny_days": 213
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "salt_lake_city",
+      "name": "Salt Lake City",
+      "state": "UT",
+      "region": "Mountain",
+      "location": {
+        "lat": 40.76,
+        "lon": -111.89,
+        "coastal": false
+      },
+      "population_m": 1.3,
+      "cost": {
+        "col_index": 108,
+        "rent_1br": 1400,
+        "median_home_k": 560,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 94,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 4,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 94,
+        "precip_in": 16,
+        "snow_in": 52,
+        "sunny_days": 222
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 5
+      },
+      "political_lean": 0,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "air_quality"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "new_orleans",
+      "name": "New Orleans",
+      "state": "LA",
+      "region": "South",
+      "location": {
+        "lat": 29.95,
+        "lon": -90.07,
+        "coastal": true
+      },
+      "population_m": 1.3,
+      "cost": {
+        "col_index": 93,
+        "rent_1br": 1400,
+        "median_home_k": 280,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 62,
+        "unemployment_pct": 4.2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 4
+        }
+      },
+      "climate": {
+        "jan_high_f": 63,
+        "jul_high_f": 91,
+        "precip_in": 63,
+        "snow_in": 0,
+        "sunny_days": 212
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 3,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 5,
+        "airport": 4
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "birmingham",
+      "name": "Birmingham",
+      "state": "AL",
+      "region": "Southeast",
+      "location": {
+        "lat": 33.52,
+        "lon": -86.8,
+        "coastal": false
+      },
+      "population_m": 1.2,
+      "cost": {
+        "col_index": 87,
+        "rent_1br": 1100,
+        "median_home_k": 260,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 2.6,
+        "industries": {
+          "tech": 2,
+          "finance": 4,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 54,
+        "jul_high_f": 91,
+        "precip_in": 53,
+        "snow_in": 1,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "hartford",
+      "name": "Hartford",
+      "state": "CT",
+      "region": "Northeast",
+      "location": {
+        "lat": 41.77,
+        "lon": -72.67,
+        "coastal": false
+      },
+      "population_m": 1.2,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1400,
+        "median_home_k": 340,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 92,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 5,
+          "healthcare": 5,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 85,
+        "precip_in": 46,
+        "snow_in": 45,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "flood",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "buffalo",
+      "name": "Buffalo",
+      "state": "NY",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.89,
+        "lon": -78.88,
+        "coastal": false
+      },
+      "population_m": 1.2,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 230,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 80,
+        "precip_in": 40,
+        "snow_in": 95,
+        "sunny_days": 160
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "rochester_ny",
+      "name": "Rochester",
+      "state": "NY",
+      "region": "Northeast",
+      "location": {
+        "lat": 43.16,
+        "lon": -77.61,
+        "coastal": false
+      },
+      "population_m": 1.1,
+      "cost": {
+        "col_index": 93,
+        "rent_1br": 1200,
+        "median_home_k": 230,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 81,
+        "precip_in": 34,
+        "snow_in": 99,
+        "sunny_days": 165
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "tucson",
+      "name": "Tucson",
+      "state": "AZ",
+      "region": "Southwest",
+      "location": {
+        "lat": 32.22,
+        "lon": -110.97,
+        "coastal": false
+      },
+      "population_m": 1.1,
+      "cost": {
+        "col_index": 95,
+        "rent_1br": 1100,
+        "median_home_k": 350,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.7,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 65,
+        "jul_high_f": 100,
+        "precip_in": 11,
+        "snow_in": 0,
+        "sunny_days": 286
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "drought",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "grand_rapids",
+      "name": "Grand Rapids",
+      "state": "MI",
+      "region": "Midwest",
+      "location": {
+        "lat": 42.96,
+        "lon": -85.67,
+        "coastal": false
+      },
+      "population_m": 1.1,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1200,
+        "median_home_k": 300,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 3.4,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 83,
+        "precip_in": 39,
+        "snow_in": 76,
+        "sunny_days": 170
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "honolulu",
+      "name": "Honolulu",
+      "state": "HI",
+      "region": "West",
+      "location": {
+        "lat": 21.31,
+        "lon": -157.86,
+        "coastal": true
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 185,
+        "rent_1br": 2100,
+        "median_home_k": 1000,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 99,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 80,
+        "jul_high_f": 88,
+        "precip_in": 17,
+        "snow_in": 0,
+        "sunny_days": 271
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 4,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "hurricane",
+        "tsunami",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "tulsa",
+      "name": "Tulsa",
+      "state": "OK",
+      "region": "South",
+      "location": {
+        "lat": 36.15,
+        "lon": -95.99,
+        "coastal": false
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 84,
+        "rent_1br": 950,
+        "median_home_k": 220,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 93,
+        "precip_in": 41,
+        "snow_in": 9,
+        "sunny_days": 227
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "hail",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "fresno",
+      "name": "Fresno",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 36.74,
+        "lon": -119.79,
+        "coastal": false
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1400,
+        "median_home_k": 400,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 7,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 55,
+        "jul_high_f": 99,
+        "precip_in": 11,
+        "snow_in": 0,
+        "sunny_days": 270
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "drought",
+        "air_quality",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "worcester",
+      "name": "Worcester",
+      "state": "MA",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.26,
+        "lon": -71.8,
+        "coastal": false
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1600,
+        "median_home_k": 440,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 33,
+        "jul_high_f": 81,
+        "precip_in": 48,
+        "snow_in": 64,
+        "sunny_days": 193
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "omaha",
+      "name": "Omaha",
+      "state": "NE",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.26,
+        "lon": -95.93,
+        "coastal": false
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 280,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 2.5,
+        "industries": {
+          "tech": 3,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 87,
+        "precip_in": 31,
+        "snow_in": 26,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "cold",
+        "hail"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "greenville_sc",
+      "name": "Greenville",
+      "state": "SC",
+      "region": "Southeast",
+      "location": {
+        "lat": 34.85,
+        "lon": -82.4,
+        "coastal": false
+      },
+      "population_m": 1,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1300,
+        "median_home_k": 320,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 53,
+        "jul_high_f": 90,
+        "precip_in": 49,
+        "snow_in": 4,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "bridgeport",
+      "name": "Stamford–Bridgeport",
+      "state": "CT",
+      "region": "Northeast",
+      "location": {
+        "lat": 41.05,
+        "lon": -73.54,
+        "coastal": true
+      },
+      "population_m": 0.95,
+      "cost": {
+        "col_index": 150,
+        "rent_1br": 2300,
+        "median_home_k": 650,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 110,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 3,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 84,
+        "precip_in": 48,
+        "snow_in": 30,
+        "sunny_days": 195
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 4,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "albuquerque",
+      "name": "Albuquerque",
+      "state": "NM",
+      "region": "Southwest",
+      "location": {
+        "lat": 35.08,
+        "lon": -106.65,
+        "coastal": false
+      },
+      "population_m": 0.92,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 330,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 92,
+        "precip_in": 9,
+        "snow_in": 10,
+        "sunny_days": 278
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -1,
+      "hazards": [
+        "drought",
+        "wildfire",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "bakersfield",
+      "name": "Bakersfield",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 35.37,
+        "lon": -119.02,
+        "coastal": false
+      },
+      "population_m": 0.91,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1200,
+        "median_home_k": 370,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 7.5,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 98,
+        "precip_in": 6,
+        "snow_in": 0,
+        "sunny_days": 272
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 1,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "heat",
+        "air_quality",
+        "earthquake",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "albany",
+      "name": "Albany",
+      "state": "NY",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.65,
+        "lon": -73.76,
+        "coastal": false
+      },
+      "population_m": 0.9,
+      "cost": {
+        "col_index": 97,
+        "rent_1br": 1400,
+        "median_home_k": 300,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 82,
+        "precip_in": 40,
+        "snow_in": 59,
+        "sunny_days": 170
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "knoxville",
+      "name": "Knoxville",
+      "state": "TN",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.96,
+        "lon": -83.92,
+        "coastal": false
+      },
+      "population_m": 0.9,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1200,
+        "median_home_k": 330,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 87,
+        "precip_in": 48,
+        "snow_in": 6,
+        "sunny_days": 203
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "mcallen",
+      "name": "McAllen",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 26.2,
+        "lon": -98.23,
+        "coastal": false
+      },
+      "population_m": 0.89,
+      "cost": {
+        "col_index": 78,
+        "rent_1br": 900,
+        "median_home_k": 190,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 48,
+        "unemployment_pct": 6,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 70,
+        "jul_high_f": 97,
+        "precip_in": 24,
+        "snow_in": 0,
+        "sunny_days": 238
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "hurricane",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "north_port",
+      "name": "Sarasota",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 27.34,
+        "lon": -82.53,
+        "coastal": true
+      },
+      "population_m": 0.88,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1900,
+        "median_home_k": 470,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 2,
+          "government": 2,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 72,
+        "jul_high_f": 91,
+        "precip_in": 54,
+        "snow_in": 0,
+        "sunny_days": 245
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "el_paso",
+      "name": "El Paso",
+      "state": "TX",
+      "region": "Southwest",
+      "location": {
+        "lat": 31.76,
+        "lon": -106.49,
+        "coastal": false
+      },
+      "population_m": 0.87,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 1000,
+        "median_home_k": 230,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 55,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 96,
+        "precip_in": 9,
+        "snow_in": 3,
+        "sunny_days": 297
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "baton_rouge",
+      "name": "Baton Rouge",
+      "state": "LA",
+      "region": "South",
+      "location": {
+        "lat": 30.45,
+        "lon": -91.19,
+        "coastal": false
+      },
+      "population_m": 0.87,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1100,
+        "median_home_k": 250,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 62,
+        "jul_high_f": 92,
+        "precip_in": 62,
+        "snow_in": 0,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "allentown",
+      "name": "Allentown",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.61,
+        "lon": -75.49,
+        "coastal": false
+      },
+      "population_m": 0.87,
+      "cost": {
+        "col_index": 97,
+        "rent_1br": 1400,
+        "median_home_k": 320,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 78,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 36,
+        "jul_high_f": 85,
+        "precip_in": 46,
+        "snow_in": 32,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "new_haven",
+      "name": "New Haven",
+      "state": "CT",
+      "region": "Northeast",
+      "location": {
+        "lat": 41.31,
+        "lon": -72.92,
+        "coastal": true
+      },
+      "population_m": 0.86,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1600,
+        "median_home_k": 350,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 83,
+        "precip_in": 48,
+        "snow_in": 32,
+        "sunny_days": 195
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "columbia_sc",
+      "name": "Columbia",
+      "state": "SC",
+      "region": "Southeast",
+      "location": {
+        "lat": 34,
+        "lon": -81.03,
+        "coastal": false
+      },
+      "population_m": 0.85,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1100,
+        "median_home_k": 260,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 56,
+        "jul_high_f": 93,
+        "precip_in": 45,
+        "snow_in": 1,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "heat",
+        "hurricane",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "charleston_sc",
+      "name": "Charleston",
+      "state": "SC",
+      "region": "Southeast",
+      "location": {
+        "lat": 32.78,
+        "lon": -79.93,
+        "coastal": true
+      },
+      "population_m": 0.85,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1800,
+        "median_home_k": 450,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 78,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 60,
+        "jul_high_f": 91,
+        "precip_in": 51,
+        "snow_in": 0,
+        "sunny_days": 221
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 3
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "oxnard",
+      "name": "Ventura County",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 34.2,
+        "lon": -119.18,
+        "coastal": true
+      },
+      "population_m": 0.84,
+      "cost": {
+        "col_index": 165,
+        "rent_1br": 2400,
+        "median_home_k": 850,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 105,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 68,
+        "jul_high_f": 78,
+        "precip_in": 16,
+        "snow_in": 0,
+        "sunny_days": 275
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "earthquake",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "cape_coral",
+      "name": "Cape Coral–Fort Myers",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 26.56,
+        "lon": -81.95,
+        "coastal": true
+      },
+      "population_m": 0.82,
+      "cost": {
+        "col_index": 103,
+        "rent_1br": 1700,
+        "median_home_k": 420,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.4,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 75,
+        "jul_high_f": 92,
+        "precip_in": 55,
+        "snow_in": 0,
+        "sunny_days": 245
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 2,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "dayton",
+      "name": "Dayton",
+      "state": "OH",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.76,
+        "lon": -84.19,
+        "coastal": false
+      },
+      "population_m": 0.81,
+      "cost": {
+        "col_index": 86,
+        "rent_1br": 950,
+        "median_home_k": 210,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 4,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 85,
+        "precip_in": 40,
+        "snow_in": 26,
+        "sunny_days": 180
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "stockton",
+      "name": "Stockton",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 37.96,
+        "lon": -121.29,
+        "coastal": false
+      },
+      "population_m": 0.8,
+      "cost": {
+        "col_index": 125,
+        "rent_1br": 1600,
+        "median_home_k": 520,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 6.5,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 55,
+        "jul_high_f": 93,
+        "precip_in": 14,
+        "snow_in": 0,
+        "sunny_days": 265
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "flood",
+        "heat",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "boise",
+      "name": "Boise",
+      "state": "ID",
+      "region": "Mountain",
+      "location": {
+        "lat": 43.62,
+        "lon": -116.2,
+        "coastal": false
+      },
+      "population_m": 0.8,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1400,
+        "median_home_k": 500,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 78,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 91,
+        "precip_in": 12,
+        "snow_in": 18,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 1,
+      "hazards": [
+        "wildfire",
+        "air_quality",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lakeland",
+      "name": "Lakeland",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 28.04,
+        "lon": -81.95,
+        "coastal": false
+      },
+      "population_m": 0.79,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1400,
+        "median_home_k": 320,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 62,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 2,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 72,
+        "jul_high_f": 92,
+        "precip_in": 50,
+        "snow_in": 0,
+        "sunny_days": 235
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "hurricane",
+        "heat",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "greensboro",
+      "name": "Greensboro",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 36.07,
+        "lon": -79.79,
+        "coastal": false
+      },
+      "population_m": 0.78,
+      "cost": {
+        "col_index": 87,
+        "rent_1br": 1100,
+        "median_home_k": 260,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 62,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 49,
+        "jul_high_f": 88,
+        "precip_in": 44,
+        "snow_in": 7,
+        "sunny_days": 212
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "colorado_springs",
+      "name": "Colorado Springs",
+      "state": "CO",
+      "region": "Mountain",
+      "location": {
+        "lat": 38.83,
+        "lon": -104.82,
+        "coastal": false
+      },
+      "population_m": 0.77,
+      "cost": {
+        "col_index": 103,
+        "rent_1br": 1500,
+        "median_home_k": 470,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 44,
+        "jul_high_f": 85,
+        "precip_in": 17,
+        "snow_in": 38,
+        "sunny_days": 243
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "wildfire",
+        "hail"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "little_rock",
+      "name": "Little Rock",
+      "state": "AR",
+      "region": "South",
+      "location": {
+        "lat": 34.75,
+        "lon": -92.29,
+        "coastal": false
+      },
+      "population_m": 0.76,
+      "cost": {
+        "col_index": 84,
+        "rent_1br": 950,
+        "median_home_k": 220,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 51,
+        "jul_high_f": 93,
+        "precip_in": 50,
+        "snow_in": 4,
+        "sunny_days": 217
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "des_moines",
+      "name": "Des Moines",
+      "state": "IA",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.59,
+        "lon": -93.62,
+        "coastal": false
+      },
+      "population_m": 0.73,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 280,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 3,
+          "finance": 5,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 86,
+        "precip_in": 36,
+        "snow_in": 35,
+        "sunny_days": 200
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "ogden",
+      "name": "Ogden",
+      "state": "UT",
+      "region": "Mountain",
+      "location": {
+        "lat": 41.22,
+        "lon": -111.97,
+        "coastal": false
+      },
+      "population_m": 0.72,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1300,
+        "median_home_k": 470,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 88,
+        "unemployment_pct": 2.7,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 92,
+        "precip_in": 21,
+        "snow_in": 60,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 2,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "earthquake",
+        "air_quality"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "springfield_ma",
+      "name": "Springfield",
+      "state": "MA",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.1,
+        "lon": -72.59,
+        "coastal": false
+      },
+      "population_m": 0.7,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1300,
+        "median_home_k": 300,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 4.4,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 84,
+        "precip_in": 46,
+        "snow_in": 45,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "deltona",
+      "name": "Daytona Beach",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 29.21,
+        "lon": -81.02,
+        "coastal": true
+      },
+      "population_m": 0.7,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1400,
+        "median_home_k": 340,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 2,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 68,
+        "jul_high_f": 90,
+        "precip_in": 50,
+        "snow_in": 0,
+        "sunny_days": 235
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "provo",
+      "name": "Provo–Orem",
+      "state": "UT",
+      "region": "Mountain",
+      "location": {
+        "lat": 40.23,
+        "lon": -111.66,
+        "coastal": false
+      },
+      "population_m": 0.7,
+      "cost": {
+        "col_index": 100,
+        "rent_1br": 1300,
+        "median_home_k": 520,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 92,
+        "unemployment_pct": 2.5,
+        "industries": {
+          "tech": 5,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 93,
+        "precip_in": 19,
+        "snow_in": 60,
+        "sunny_days": 225
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 2,
+        "nightlife": 1,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "earthquake",
+        "air_quality"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "madison",
+      "name": "Madison",
+      "state": "WI",
+      "region": "Midwest",
+      "location": {
+        "lat": 43.07,
+        "lon": -89.4,
+        "coastal": false
+      },
+      "population_m": 0.69,
+      "cost": {
+        "col_index": 100,
+        "rent_1br": 1400,
+        "median_home_k": 390,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 2.4,
+        "industries": {
+          "tech": 4,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 27,
+        "jul_high_f": 82,
+        "precip_in": 35,
+        "snow_in": 51,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "winston_salem",
+      "name": "Winston-Salem",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 36.1,
+        "lon": -80.24,
+        "coastal": false
+      },
+      "population_m": 0.68,
+      "cost": {
+        "col_index": 87,
+        "rent_1br": 1100,
+        "median_home_k": 260,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 62,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 49,
+        "jul_high_f": 88,
+        "precip_in": 45,
+        "snow_in": 7,
+        "sunny_days": 212
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "syracuse",
+      "name": "Syracuse",
+      "state": "NY",
+      "region": "Northeast",
+      "location": {
+        "lat": 43.05,
+        "lon": -76.15,
+        "coastal": false
+      },
+      "population_m": 0.66,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 220,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 82,
+        "precip_in": 40,
+        "snow_in": 124,
+        "sunny_days": 160
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "wichita",
+      "name": "Wichita",
+      "state": "KS",
+      "region": "Midwest",
+      "location": {
+        "lat": 37.69,
+        "lon": -97.34,
+        "coastal": false
+      },
+      "population_m": 0.65,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 850,
+        "median_home_k": 210,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 42,
+        "jul_high_f": 93,
+        "precip_in": 33,
+        "snow_in": 15,
+        "sunny_days": 229
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "hail",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "toledo",
+      "name": "Toledo",
+      "state": "OH",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.65,
+        "lon": -83.54,
+        "coastal": false
+      },
+      "population_m": 0.64,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 850,
+        "median_home_k": 170,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 83,
+        "precip_in": 34,
+        "snow_in": 36,
+        "sunny_days": 180
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "palm_bay",
+      "name": "Melbourne–Space Coast",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 28.08,
+        "lon": -80.61,
+        "coastal": true
+      },
+      "population_m": 0.63,
+      "cost": {
+        "col_index": 95,
+        "rent_1br": 1500,
+        "median_home_k": 360,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 74,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 4,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 72,
+        "jul_high_f": 90,
+        "precip_in": 48,
+        "snow_in": 0,
+        "sunny_days": 240
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "augusta",
+      "name": "Augusta",
+      "state": "GA",
+      "region": "Southeast",
+      "location": {
+        "lat": 33.47,
+        "lon": -81.97,
+        "coastal": false
+      },
+      "population_m": 0.62,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 1000,
+        "median_home_k": 240,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 93,
+        "precip_in": 45,
+        "snow_in": 1,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "heat",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "durham",
+      "name": "Durham–Chapel Hill",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.99,
+        "lon": -78.9,
+        "coastal": false
+      },
+      "population_m": 0.61,
+      "cost": {
+        "col_index": 102,
+        "rent_1br": 1500,
+        "median_home_k": 430,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 3.1,
+        "industries": {
+          "tech": 5,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 51,
+        "jul_high_f": 90,
+        "precip_in": 48,
+        "snow_in": 6,
+        "sunny_days": 213
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 4
+      },
+      "political_lean": -2,
+      "hazards": [
+        "hurricane",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "harrisburg",
+      "name": "Harrisburg",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.27,
+        "lon": -76.88,
+        "coastal": false
+      },
+      "population_m": 0.6,
+      "cost": {
+        "col_index": 93,
+        "rent_1br": 1200,
+        "median_home_k": 270,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 86,
+        "precip_in": 41,
+        "snow_in": 31,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "spokane",
+      "name": "Spokane",
+      "state": "WA",
+      "region": "West",
+      "location": {
+        "lat": 47.66,
+        "lon": -117.43,
+        "coastal": false
+      },
+      "population_m": 0.6,
+      "cost": {
+        "col_index": 100,
+        "rent_1br": 1200,
+        "median_home_k": 410,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 4,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 84,
+        "precip_in": 17,
+        "snow_in": 44,
+        "sunny_days": 200
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "wildfire",
+        "air_quality",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "jackson_ms",
+      "name": "Jackson",
+      "state": "MS",
+      "region": "South",
+      "location": {
+        "lat": 32.3,
+        "lon": -90.18,
+        "coastal": false
+      },
+      "population_m": 0.59,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 950,
+        "median_home_k": 210,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 58,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 4,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 92,
+        "precip_in": 55,
+        "snow_in": 1,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat",
+        "water_infrastructure"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "chattanooga",
+      "name": "Chattanooga",
+      "state": "TN",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.05,
+        "lon": -85.31,
+        "coastal": false
+      },
+      "population_m": 0.58,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1300,
+        "median_home_k": 320,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 50,
+        "jul_high_f": 89,
+        "precip_in": 52,
+        "snow_in": 3,
+        "sunny_days": 205
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "fayetteville_ar",
+      "name": "Northwest Arkansas",
+      "state": "AR",
+      "region": "South",
+      "location": {
+        "lat": 36.06,
+        "lon": -94.16,
+        "coastal": false
+      },
+      "population_m": 0.58,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 380,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 2.3,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 47,
+        "jul_high_f": 90,
+        "precip_in": 48,
+        "snow_in": 8,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "scranton",
+      "name": "Scranton–Wilkes-Barre",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 41.41,
+        "lon": -75.66,
+        "coastal": false
+      },
+      "population_m": 0.57,
+      "cost": {
+        "col_index": 86,
+        "rent_1br": 950,
+        "median_home_k": 190,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 5,
+        "industries": {
+          "tech": 1,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 33,
+        "jul_high_f": 82,
+        "precip_in": 38,
+        "snow_in": 45,
+        "sunny_days": 180
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lancaster_pa",
+      "name": "Lancaster",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.04,
+        "lon": -76.31,
+        "coastal": false
+      },
+      "population_m": 0.55,
+      "cost": {
+        "col_index": 95,
+        "rent_1br": 1300,
+        "median_home_k": 320,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 2,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 38,
+        "jul_high_f": 86,
+        "precip_in": 43,
+        "snow_in": 30,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "flood",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "portland_me",
+      "name": "Portland",
+      "state": "ME",
+      "region": "Northeast",
+      "location": {
+        "lat": 43.66,
+        "lon": -70.26,
+        "coastal": true
+      },
+      "population_m": 0.55,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1700,
+        "median_home_k": 450,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 2.6,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 79,
+        "precip_in": 47,
+        "snow_in": 62,
+        "sunny_days": 195
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold",
+        "flood",
+        "hurricane"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lansing",
+      "name": "Lansing",
+      "state": "MI",
+      "region": "Midwest",
+      "location": {
+        "lat": 42.73,
+        "lon": -84.56,
+        "coastal": false
+      },
+      "population_m": 0.54,
+      "cost": {
+        "col_index": 86,
+        "rent_1br": 1000,
+        "median_home_k": 210,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 2,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 4,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 30,
+        "jul_high_f": 82,
+        "precip_in": 32,
+        "snow_in": 48,
+        "sunny_days": 175
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lexington",
+      "name": "Lexington",
+      "state": "KY",
+      "region": "South",
+      "location": {
+        "lat": 38.04,
+        "lon": -84.5,
+        "coastal": false
+      },
+      "population_m": 0.52,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 300,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 41,
+        "jul_high_f": 86,
+        "precip_in": 46,
+        "snow_in": 11,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 2
+      },
+      "political_lean": -1,
+      "hazards": [
+        "tornado",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "pensacola",
+      "name": "Pensacola",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 30.42,
+        "lon": -87.22,
+        "coastal": true
+      },
+      "population_m": 0.52,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1300,
+        "median_home_k": 320,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 61,
+        "jul_high_f": 90,
+        "precip_in": 64,
+        "snow_in": 0,
+        "sunny_days": 230
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "huntsville",
+      "name": "Huntsville",
+      "state": "AL",
+      "region": "Southeast",
+      "location": {
+        "lat": 34.73,
+        "lon": -86.59,
+        "coastal": false
+      },
+      "population_m": 0.52,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 320,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 2.5,
+        "industries": {
+          "tech": 5,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 4,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 50,
+        "jul_high_f": 90,
+        "precip_in": 56,
+        "snow_in": 2,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "reno",
+      "name": "Reno",
+      "state": "NV",
+      "region": "Southwest",
+      "location": {
+        "lat": 39.53,
+        "lon": -119.81,
+        "coastal": false
+      },
+      "population_m": 0.5,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1400,
+        "median_home_k": 560,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 4.8,
+        "industries": {
+          "tech": 4,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 46,
+        "jul_high_f": 92,
+        "precip_in": 7,
+        "snow_in": 21,
+        "sunny_days": 252
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "wildfire",
+        "drought",
+        "earthquake",
+        "air_quality"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "santa_rosa",
+      "name": "Santa Rosa",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 38.44,
+        "lon": -122.71,
+        "coastal": false
+      },
+      "population_m": 0.48,
+      "cost": {
+        "col_index": 150,
+        "rent_1br": 2200,
+        "median_home_k": 780,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 82,
+        "precip_in": 31,
+        "snow_in": 0,
+        "sunny_days": 250
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 5,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "wildfire",
+        "earthquake",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "springfield_mo",
+      "name": "Springfield",
+      "state": "MO",
+      "region": "Midwest",
+      "location": {
+        "lat": 37.21,
+        "lon": -93.29,
+        "coastal": false
+      },
+      "population_m": 0.48,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 900,
+        "median_home_k": 250,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 58,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 43,
+        "jul_high_f": 89,
+        "precip_in": 45,
+        "snow_in": 15,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "tornado",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "asheville",
+      "name": "Asheville",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 35.6,
+        "lon": -82.55,
+        "coastal": false
+      },
+      "population_m": 0.47,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1500,
+        "median_home_k": 430,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 84,
+        "precip_in": 45,
+        "snow_in": 10,
+        "sunny_days": 205
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 5,
+        "nightlife": 4,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "flood",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "santa_barbara",
+      "name": "Santa Barbara",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 34.42,
+        "lon": -119.7,
+        "coastal": true
+      },
+      "population_m": 0.44,
+      "cost": {
+        "col_index": 180,
+        "rent_1br": 2700,
+        "median_home_k": 1200,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 92,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 65,
+        "jul_high_f": 75,
+        "precip_in": 18,
+        "snow_in": 0,
+        "sunny_days": 280
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "wildfire",
+        "earthquake",
+        "drought",
+        "debris_flow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "salem_or",
+      "name": "Salem",
+      "state": "OR",
+      "region": "West",
+      "location": {
+        "lat": 44.94,
+        "lon": -123.04,
+        "coastal": false
+      },
+      "population_m": 0.44,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1300,
+        "median_home_k": 440,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 48,
+        "jul_high_f": 82,
+        "precip_in": 40,
+        "snow_in": 4,
+        "sunny_days": 150
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "wildfire",
+        "rain",
+        "earthquake"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "wilmington_nc",
+      "name": "Wilmington",
+      "state": "NC",
+      "region": "Southeast",
+      "location": {
+        "lat": 34.23,
+        "lon": -77.94,
+        "coastal": true
+      },
+      "population_m": 0.44,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1400,
+        "median_home_k": 420,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 90,
+        "precip_in": 58,
+        "snow_in": 1,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "salinas",
+      "name": "Monterey–Salinas",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 36.6,
+        "lon": -121.89,
+        "coastal": true
+      },
+      "population_m": 0.43,
+      "cost": {
+        "col_index": 150,
+        "rent_1br": 2200,
+        "median_home_k": 850,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 88,
+        "unemployment_pct": 6,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 60,
+        "jul_high_f": 70,
+        "precip_in": 18,
+        "snow_in": 0,
+        "sunny_days": 260
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "earthquake",
+        "wildfire",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile",
+      "state": "AL",
+      "region": "Southeast",
+      "location": {
+        "lat": 30.69,
+        "lon": -88.04,
+        "coastal": true
+      },
+      "population_m": 0.43,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 950,
+        "median_home_k": 200,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 54,
+        "unemployment_pct": 3.6,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 61,
+        "jul_high_f": 91,
+        "precip_in": 66,
+        "snow_in": 0,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "savannah",
+      "name": "Savannah",
+      "state": "GA",
+      "region": "Southeast",
+      "location": {
+        "lat": 32.08,
+        "lon": -81.09,
+        "coastal": true
+      },
+      "population_m": 0.42,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1400,
+        "median_home_k": 340,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 61,
+        "jul_high_f": 92,
+        "precip_in": 48,
+        "snow_in": 0,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "corpus_christi",
+      "name": "Corpus Christi",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 27.8,
+        "lon": -97.4,
+        "coastal": true
+      },
+      "population_m": 0.42,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 1050,
+        "median_home_k": 240,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 4,
+          "hospitality": 4,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 67,
+        "jul_high_f": 94,
+        "precip_in": 31,
+        "snow_in": 0,
+        "sunny_days": 230
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "hurricane",
+        "heat",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "manchester_nh",
+      "name": "Manchester–Nashua",
+      "state": "NH",
+      "region": "Northeast",
+      "location": {
+        "lat": 42.99,
+        "lon": -71.46,
+        "coastal": false
+      },
+      "population_m": 0.42,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1600,
+        "median_home_k": 460,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 98,
+        "unemployment_pct": 2.6,
+        "industries": {
+          "tech": 4,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 4,
+          "hospitality": 2,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 83,
+        "precip_in": 43,
+        "snow_in": 62,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 2
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "anchorage",
+      "name": "Anchorage",
+      "state": "AK",
+      "region": "West",
+      "location": {
+        "lat": 61.22,
+        "lon": -149.9,
+        "coastal": true
+      },
+      "population_m": 0.4,
+      "cost": {
+        "col_index": 118,
+        "rent_1br": 1300,
+        "median_home_k": 380,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 94,
+        "unemployment_pct": 4.3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 1,
+          "hospitality": 4,
+          "energy": 5
+        }
+      },
+      "climate": {
+        "jan_high_f": 23,
+        "jul_high_f": 66,
+        "precip_in": 17,
+        "snow_in": 75,
+        "sunny_days": 120
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": 1,
+      "hazards": [
+        "earthquake",
+        "cold",
+        "darkness"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "myrtle_beach",
+      "name": "Myrtle Beach",
+      "state": "SC",
+      "region": "Southeast",
+      "location": {
+        "lat": 33.69,
+        "lon": -78.89,
+        "coastal": true
+      },
+      "population_m": 0.4,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1300,
+        "median_home_k": 330,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 4,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 2,
+          "government": 2,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 91,
+        "precip_in": 49,
+        "snow_in": 1,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "hurricane",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "shreveport",
+      "name": "Shreveport",
+      "state": "LA",
+      "region": "South",
+      "location": {
+        "lat": 32.53,
+        "lon": -93.75,
+        "coastal": false
+      },
+      "population_m": 0.39,
+      "cost": {
+        "col_index": 80,
+        "rent_1br": 850,
+        "median_home_k": 190,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 50,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 4
+        }
+      },
+      "climate": {
+        "jan_high_f": 57,
+        "jul_high_f": 93,
+        "precip_in": 52,
+        "snow_in": 1,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 1,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "tornado",
+        "flood",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "tallahassee",
+      "name": "Tallahassee",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 30.44,
+        "lon": -84.28,
+        "coastal": false
+      },
+      "population_m": 0.39,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1200,
+        "median_home_k": 290,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 1,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 64,
+        "jul_high_f": 92,
+        "precip_in": 59,
+        "snow_in": 0,
+        "sunny_days": 225
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "eugene",
+      "name": "Eugene",
+      "state": "OR",
+      "region": "West",
+      "location": {
+        "lat": 44.05,
+        "lon": -123.09,
+        "coastal": false
+      },
+      "population_m": 0.38,
+      "cost": {
+        "col_index": 100,
+        "rent_1br": 1300,
+        "median_home_k": 440,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 47,
+        "jul_high_f": 82,
+        "precip_in": 47,
+        "snow_in": 4,
+        "sunny_days": 150
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "rain",
+        "earthquake"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "fort_collins",
+      "name": "Fort Collins",
+      "state": "CO",
+      "region": "Mountain",
+      "location": {
+        "lat": 40.59,
+        "lon": -105.08,
+        "coastal": false
+      },
+      "population_m": 0.37,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1600,
+        "median_home_k": 560,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 84,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 4,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 43,
+        "jul_high_f": 86,
+        "precip_in": 16,
+        "snow_in": 48,
+        "sunny_days": 245
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "hail",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "ann_arbor",
+      "name": "Ann Arbor",
+      "state": "MI",
+      "region": "Midwest",
+      "location": {
+        "lat": 42.28,
+        "lon": -83.74,
+        "coastal": false
+      },
+      "population_m": 0.37,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1600,
+        "median_home_k": 440,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 90,
+        "unemployment_pct": 3.2,
+        "industries": {
+          "tech": 4,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 31,
+        "jul_high_f": 83,
+        "precip_in": 37,
+        "snow_in": 52,
+        "sunny_days": 175
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 3
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "gainesville",
+      "name": "Gainesville",
+      "state": "FL",
+      "region": "Southeast",
+      "location": {
+        "lat": 29.65,
+        "lon": -82.32,
+        "coastal": false
+      },
+      "population_m": 0.35,
+      "cost": {
+        "col_index": 93,
+        "rent_1br": 1200,
+        "median_home_k": 310,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 58,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 1,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 67,
+        "jul_high_f": 91,
+        "precip_in": 48,
+        "snow_in": 0,
+        "sunny_days": 225
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "hurricane",
+        "heat"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "state": "NE",
+      "region": "Midwest",
+      "location": {
+        "lat": 40.81,
+        "lon": -96.7,
+        "coastal": false
+      },
+      "population_m": 0.34,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1000,
+        "median_home_k": 290,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 2.3,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 88,
+        "precip_in": 29,
+        "snow_in": 26,
+        "sunny_days": 215
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "state": "CO",
+      "region": "Mountain",
+      "location": {
+        "lat": 40.01,
+        "lon": -105.27,
+        "coastal": false
+      },
+      "population_m": 0.33,
+      "cost": {
+        "col_index": 145,
+        "rent_1br": 2000,
+        "median_home_k": 900,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 105,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 5,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 46,
+        "jul_high_f": 88,
+        "precip_in": 20,
+        "snow_in": 82,
+        "sunny_days": 245
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 3,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 4,
+        "airport": 2
+      },
+      "political_lean": -2,
+      "hazards": [
+        "wildfire",
+        "flood",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "lubbock",
+      "name": "Lubbock",
+      "state": "TX",
+      "region": "South",
+      "location": {
+        "lat": 33.58,
+        "lon": -101.86,
+        "coastal": false
+      },
+      "population_m": 0.33,
+      "cost": {
+        "col_index": 82,
+        "rent_1br": 900,
+        "median_home_k": 220,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 3
+        }
+      },
+      "climate": {
+        "jan_high_f": 54,
+        "jul_high_f": 92,
+        "precip_in": 19,
+        "snow_in": 8,
+        "sunny_days": 265
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "heat",
+        "dust",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "green_bay",
+      "name": "Green Bay",
+      "state": "WI",
+      "region": "Midwest",
+      "location": {
+        "lat": 44.51,
+        "lon": -88.01,
+        "coastal": false
+      },
+      "population_m": 0.33,
+      "cost": {
+        "col_index": 86,
+        "rent_1br": 950,
+        "median_home_k": 270,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 2,
+          "finance": 4,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 5,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 24,
+        "jul_high_f": 81,
+        "precip_in": 30,
+        "snow_in": 55,
+        "sunny_days": 185
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 3,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "roanoke",
+      "name": "Roanoke",
+      "state": "VA",
+      "region": "Southeast",
+      "location": {
+        "lat": 37.27,
+        "lon": -79.94,
+        "coastal": false
+      },
+      "population_m": 0.31,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1000,
+        "median_home_k": 260,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 47,
+        "jul_high_f": 87,
+        "precip_in": 42,
+        "snow_in": 15,
+        "sunny_days": 205
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "sioux_falls",
+      "name": "Sioux Falls",
+      "state": "SD",
+      "region": "Midwest",
+      "location": {
+        "lat": 43.55,
+        "lon": -96.73,
+        "coastal": false
+      },
+      "population_m": 0.3,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 950,
+        "median_home_k": 320,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 2,
+        "industries": {
+          "tech": 2,
+          "finance": 5,
+          "healthcare": 5,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 26,
+        "jul_high_f": 85,
+        "precip_in": 27,
+        "snow_in": 43,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "cold",
+        "tornado"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "duluth",
+      "name": "Duluth",
+      "state": "MN",
+      "region": "Midwest",
+      "location": {
+        "lat": 46.79,
+        "lon": -92.1,
+        "coastal": true
+      },
+      "population_m": 0.29,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 1000,
+        "median_home_k": 240,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 3.3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 19,
+        "jul_high_f": 77,
+        "precip_in": 31,
+        "snow_in": 90,
+        "sunny_days": 175
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "cold",
+        "lake_snow"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "san_luis_obispo",
+      "name": "San Luis Obispo",
+      "state": "CA",
+      "region": "West",
+      "location": {
+        "lat": 35.28,
+        "lon": -120.66,
+        "coastal": true
+      },
+      "population_m": 0.28,
+      "cost": {
+        "col_index": 165,
+        "rent_1br": 2200,
+        "median_home_k": 900,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 64,
+        "jul_high_f": 79,
+        "precip_in": 22,
+        "snow_in": 0,
+        "sunny_days": 280
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "earthquake",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "fargo",
+      "name": "Fargo",
+      "state": "ND",
+      "region": "Midwest",
+      "location": {
+        "lat": 46.88,
+        "lon": -96.79,
+        "coastal": false
+      },
+      "population_m": 0.26,
+      "cost": {
+        "col_index": 88,
+        "rent_1br": 950,
+        "median_home_k": 300,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 76,
+        "unemployment_pct": 2.2,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 2
+        }
+      },
+      "climate": {
+        "jan_high_f": 18,
+        "jul_high_f": 82,
+        "precip_in": 24,
+        "snow_in": 50,
+        "sunny_days": 195
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 2,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 1,
+      "hazards": [
+        "cold",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "burlington_vt",
+      "name": "Burlington",
+      "state": "VT",
+      "region": "Northeast",
+      "location": {
+        "lat": 44.48,
+        "lon": -73.21,
+        "coastal": false
+      },
+      "population_m": 0.23,
+      "cost": {
+        "col_index": 120,
+        "rent_1br": 1700,
+        "median_home_k": 460,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 86,
+        "unemployment_pct": 2.2,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 27,
+        "jul_high_f": 81,
+        "precip_in": 37,
+        "snow_in": 81,
+        "sunny_days": 170
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "las_cruces",
+      "name": "Las Cruces",
+      "state": "NM",
+      "region": "Southwest",
+      "location": {
+        "lat": 32.32,
+        "lon": -106.76,
+        "coastal": false
+      },
+      "population_m": 0.22,
+      "cost": {
+        "col_index": 85,
+        "rent_1br": 850,
+        "median_home_k": 260,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 52,
+        "unemployment_pct": 4.5,
+        "industries": {
+          "tech": 2,
+          "finance": 1,
+          "healthcare": 4,
+          "education": 5,
+          "government": 5,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 58,
+        "jul_high_f": 95,
+        "precip_in": 9,
+        "snow_in": 2,
+        "sunny_days": 300
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 4,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "heat",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "charlottesville",
+      "name": "Charlottesville",
+      "state": "VA",
+      "region": "Southeast",
+      "location": {
+        "lat": 38.03,
+        "lon": -78.48,
+        "coastal": false
+      },
+      "population_m": 0.22,
+      "cost": {
+        "col_index": 110,
+        "rent_1br": 1600,
+        "median_home_k": 480,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 2.6,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 1,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 46,
+        "jul_high_f": 88,
+        "precip_in": 42,
+        "snow_in": 15,
+        "sunny_days": 210
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 4,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "heat",
+        "flood"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "champaign",
+      "name": "Champaign–Urbana",
+      "state": "IL",
+      "region": "Midwest",
+      "location": {
+        "lat": 40.12,
+        "lon": -88.24,
+        "coastal": false
+      },
+      "population_m": 0.22,
+      "cost": {
+        "col_index": 86,
+        "rent_1br": 1000,
+        "median_home_k": 210,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 60,
+        "unemployment_pct": 3.9,
+        "industries": {
+          "tech": 4,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 34,
+        "jul_high_f": 85,
+        "precip_in": 40,
+        "snow_in": 20,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 3,
+        "outdoor": 2,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "bend",
+      "name": "Bend",
+      "state": "OR",
+      "region": "West",
+      "location": {
+        "lat": 44.06,
+        "lon": -121.32,
+        "coastal": false
+      },
+      "population_m": 0.21,
+      "cost": {
+        "col_index": 120,
+        "rent_1br": 1700,
+        "median_home_k": 720,
+        "state_income_tax": "high"
+      },
+      "economy": {
+        "median_household_income_k": 82,
+        "unemployment_pct": 4.2,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 42,
+        "jul_high_f": 82,
+        "precip_in": 11,
+        "snow_in": 23,
+        "sunny_days": 250
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 4,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "wildfire",
+        "air_quality",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "st_george",
+      "name": "St. George",
+      "state": "UT",
+      "region": "Mountain",
+      "location": {
+        "lat": 37.1,
+        "lon": -113.58,
+        "coastal": false
+      },
+      "population_m": 0.2,
+      "cost": {
+        "col_index": 105,
+        "rent_1br": 1400,
+        "median_home_k": 520,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 54,
+        "jul_high_f": 101,
+        "precip_in": 9,
+        "snow_in": 1,
+        "sunny_days": 290
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 2,
+        "nightlife": 1,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "heat",
+        "flood",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "iowa_city",
+      "name": "Iowa City",
+      "state": "IA",
+      "region": "Midwest",
+      "location": {
+        "lat": 41.66,
+        "lon": -91.53,
+        "coastal": false
+      },
+      "population_m": 0.18,
+      "cost": {
+        "col_index": 92,
+        "rent_1br": 1100,
+        "median_home_k": 300,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 72,
+        "unemployment_pct": 2.2,
+        "industries": {
+          "tech": 3,
+          "finance": 3,
+          "healthcare": 5,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 30,
+        "jul_high_f": 85,
+        "precip_in": 38,
+        "snow_in": 30,
+        "sunny_days": 195
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 3,
+        "culture": 4,
+        "food": 3,
+        "nightlife": 4,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "flood",
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "coeur_dalene",
+      "name": "Coeur d'Alene",
+      "state": "ID",
+      "region": "Mountain",
+      "location": {
+        "lat": 47.68,
+        "lon": -116.78,
+        "coastal": false
+      },
+      "population_m": 0.18,
+      "cost": {
+        "col_index": 108,
+        "rent_1br": 1500,
+        "median_home_k": 560,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 1,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 2,
+          "government": 3,
+          "manufacturing": 3,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 35,
+        "jul_high_f": 86,
+        "precip_in": 26,
+        "snow_in": 55,
+        "sunny_days": 200
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 3,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "wildfire",
+        "cold",
+        "air_quality"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "bloomington_in",
+      "name": "Bloomington",
+      "state": "IN",
+      "region": "Midwest",
+      "location": {
+        "lat": 39.17,
+        "lon": -86.53,
+        "coastal": false
+      },
+      "population_m": 0.16,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 280,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 56,
+        "unemployment_pct": 3,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 3,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 39,
+        "jul_high_f": 85,
+        "precip_in": 47,
+        "snow_in": 19,
+        "sunny_days": 190
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 4,
+        "food": 3,
+        "nightlife": 4,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "tornado",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "state_college",
+      "name": "State College",
+      "state": "PA",
+      "region": "Northeast",
+      "location": {
+        "lat": 40.79,
+        "lon": -77.86,
+        "coastal": false
+      },
+      "population_m": 0.16,
+      "cost": {
+        "col_index": 98,
+        "rent_1br": 1300,
+        "median_home_k": 340,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 64,
+        "unemployment_pct": 2.8,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 3,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 33,
+        "jul_high_f": 81,
+        "precip_in": 40,
+        "snow_in": 40,
+        "sunny_days": 165
+      },
+      "lifestyle": {
+        "walkability": 4,
+        "transit": 2,
+        "outdoor": 4,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "santa_fe",
+      "name": "Santa Fe",
+      "state": "NM",
+      "region": "Southwest",
+      "location": {
+        "lat": 35.69,
+        "lon": -105.94,
+        "coastal": false
+      },
+      "population_m": 0.15,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1600,
+        "median_home_k": 560,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 74,
+        "unemployment_pct": 3.8,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 3,
+          "government": 5,
+          "manufacturing": 1,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 45,
+        "jul_high_f": 86,
+        "precip_in": 14,
+        "snow_in": 32,
+        "sunny_days": 280
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 5,
+        "food": 5,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -2,
+      "hazards": [
+        "wildfire",
+        "drought"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "rapid_city",
+      "name": "Rapid City",
+      "state": "SD",
+      "region": "Midwest",
+      "location": {
+        "lat": 44.08,
+        "lon": -103.23,
+        "coastal": false
+      },
+      "population_m": 0.15,
+      "cost": {
+        "col_index": 90,
+        "rent_1br": 1100,
+        "median_home_k": 360,
+        "state_income_tax": "none"
+      },
+      "economy": {
+        "median_household_income_k": 70,
+        "unemployment_pct": 2,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 3,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 37,
+        "jul_high_f": 85,
+        "precip_in": 18,
+        "snow_in": 40,
+        "sunny_days": 220
+      },
+      "lifestyle": {
+        "walkability": 2,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 2,
+        "food": 2,
+        "nightlife": 2,
+        "airport": 1
+      },
+      "political_lean": 2,
+      "hazards": [
+        "wildfire",
+        "hail",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "flagstaff",
+      "name": "Flagstaff",
+      "state": "AZ",
+      "region": "Southwest",
+      "location": {
+        "lat": 35.2,
+        "lon": -111.65,
+        "coastal": false
+      },
+      "population_m": 0.15,
+      "cost": {
+        "col_index": 112,
+        "rent_1br": 1500,
+        "median_home_k": 600,
+        "state_income_tax": "low"
+      },
+      "economy": {
+        "median_household_income_k": 68,
+        "unemployment_pct": 3.5,
+        "industries": {
+          "tech": 2,
+          "finance": 1,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 44,
+        "jul_high_f": 81,
+        "precip_in": 22,
+        "snow_in": 80,
+        "sunny_days": 260
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "cold"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "bozeman",
+      "name": "Bozeman",
+      "state": "MT",
+      "region": "Mountain",
+      "location": {
+        "lat": 45.68,
+        "lon": -111.04,
+        "coastal": false
+      },
+      "population_m": 0.12,
+      "cost": {
+        "col_index": 130,
+        "rent_1br": 1700,
+        "median_home_k": 780,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 80,
+        "unemployment_pct": 2.3,
+        "industries": {
+          "tech": 3,
+          "finance": 2,
+          "healthcare": 3,
+          "education": 4,
+          "government": 3,
+          "manufacturing": 2,
+          "hospitality": 5,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 32,
+        "jul_high_f": 82,
+        "precip_in": 16,
+        "snow_in": 85,
+        "sunny_days": 200
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": 0,
+      "hazards": [
+        "cold",
+        "wildfire"
+      ],
+      "has_districts": false
+    },
+    {
+      "id": "missoula",
+      "name": "Missoula",
+      "state": "MT",
+      "region": "Mountain",
+      "location": {
+        "lat": 46.87,
+        "lon": -113.99,
+        "coastal": false
+      },
+      "population_m": 0.12,
+      "cost": {
+        "col_index": 108,
+        "rent_1br": 1400,
+        "median_home_k": 560,
+        "state_income_tax": "mid"
+      },
+      "economy": {
+        "median_household_income_k": 66,
+        "unemployment_pct": 2.6,
+        "industries": {
+          "tech": 2,
+          "finance": 2,
+          "healthcare": 4,
+          "education": 5,
+          "government": 4,
+          "manufacturing": 2,
+          "hospitality": 4,
+          "energy": 1
+        }
+      },
+      "climate": {
+        "jan_high_f": 33,
+        "jul_high_f": 85,
+        "precip_in": 14,
+        "snow_in": 40,
+        "sunny_days": 180
+      },
+      "lifestyle": {
+        "walkability": 3,
+        "transit": 1,
+        "outdoor": 5,
+        "culture": 3,
+        "food": 3,
+        "nightlife": 3,
+        "airport": 1
+      },
+      "political_lean": -1,
+      "hazards": [
+        "wildfire",
+        "air_quality",
+        "cold"
+      ],
+      "has_districts": false
+    }
+  ]
+}

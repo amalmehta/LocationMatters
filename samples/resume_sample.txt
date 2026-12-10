@@ -1,0 +1,29 @@
+JORDAN REYES (fictional sample resume for testing)
+jordan.reyes@example.com
+
+SUMMARY
+Data engineer with 7 years building analytics platforms for healthcare and
+insurance companies. Comfortable leading small teams. Has worked fully remote
+since 2021 and prefers remote-first roles.
+
+EXPERIENCE
+Senior Data Engineer — Northwind Health Analytics (remote)          2021–present
+- Led a team of 3 building a claims data lakehouse (Spark, Delta Lake, AWS)
+- Cut nightly pipeline runtime from 6 hours to 50 minutes
+- Built HIPAA-compliant data access controls used by 40 analysts
+
+Data Engineer — Contoso Mutual Insurance, Columbus OH                2018–2021
+- Migrated on-prem ETL jobs to Airflow and Snowflake
+- Built actuarial reporting datasets for pricing teams
+
+Data Analyst — Fabrikam Regional Hospital, Columbus OH               2016–2018
+- Automated readmission-rate dashboards in SQL and Tableau
+
+EDUCATION
+B.S. Statistics, Ohio State University, 2016
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, Snowflake, AWS, dbt, data modeling, team leadership
+
+INTERESTS
+Trail running, backpacking, live music, cooking

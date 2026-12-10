@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "metro_id": "san_jose",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "downtown_sj",
+      "name": "Downtown San Jose",
+      "rent_1br": 2500,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "tech",
+        "diverse"
+      ],
+      "blurb": "Light rail hub, SJSU and the most walkable part of the South Bay."
+    },
+    {
+      "id": "willow_glen",
+      "name": "Willow Glen",
+      "rent_1br": 2700,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "upscale"
+      ],
+      "blurb": "Tree-lined streets and a classic small-town shopping avenue."
+    },
+    {
+      "id": "santana_row",
+      "name": "Santana Row / Valley Fair",
+      "rent_1br": 3000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "upscale",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "European-style shopping street with restaurants and condos."
+    },
+    {
+      "id": "japantown_sj",
+      "name": "Japantown",
+      "rent_1br": 2500,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "diverse",
+        "foodie"
+      ],
+      "blurb": "One of three remaining US Japantowns, small and walkable."
+    },
+    {
+      "id": "rose_garden",
+      "name": "Rose Garden",
+      "rent_1br": 2700,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "historic"
+      ],
+      "blurb": "Spanish-style homes around a municipal rose garden."
+    },
+    {
+      "id": "mountain_view",
+      "name": "Mountain View",
+      "rent_1br": 3200,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "tech",
+        "family",
+        "upscale"
+      ],
+      "blurb": "Google's home city with Castro Street dining and Caltrain."
+    },
+    {
+      "id": "sunnyvale",
+      "name": "Sunnyvale",
+      "rent_1br": 3000,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Apple and LinkedIn offices, good schools and quiet streets."
+    },
+    {
+      "id": "palo_alto",
+      "name": "Palo Alto",
+      "rent_1br": 3400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "tech",
+        "upscale",
+        "student"
+      ],
+      "blurb": "Stanford, venture capital row and the priciest housing in the valley."
+    },
+    {
+      "id": "campbell",
+      "name": "Campbell",
+      "rent_1br": 2800,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "family",
+        "suburban",
+        "foodie"
+      ],
+      "blurb": "Walkable downtown with a weekly farmers market and light rail."
+    },
+    {
+      "id": "almaden",
+      "name": "Almaden Valley",
+      "rent_1br": 3000,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 2,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Quiet hillside subdivisions with top schools and trails."
+    }
+  ]
+}

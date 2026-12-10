@@ -1,0 +1,42 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Anthropic API key</title>
+<style>
+  body { font: 14px/1.5 -apple-system, system-ui, sans-serif; margin: 0; padding: 22px; background: #f4f3f1; color: #171614; }
+  h1 { font-size: 16px; margin: 0 0 6px; }
+  p { color: #6a665f; margin: 0 0 14px; }
+  input { width: 100%; box-sizing: border-box; font: 13px ui-monospace, Menlo, monospace; padding: 8px; border: 1px solid #ddd9d4; border-radius: 5px; background: #fff; }
+  .row { display: flex; gap: 8px; justify-content: flex-end; margin-top: 14px; }
+  button { font: 600 13px -apple-system, system-ui, sans-serif; padding: 7px 14px; border-radius: 5px; border: 1px solid #ddd9d4; background: #fff; cursor: pointer; }
+  button.primary { background: #1f1e1b; border-color: #1f1e1b; color: #faf9f7; }
+  .note { font-size: 12px; margin-top: 10px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #171614; color: #edeae4; } p, .note { color: #a39d94; }
+    input { background: #201f1c; border-color: #34302b; color: #edeae4; }
+    button { background: #201f1c; border-color: #34302b; color: #edeae4; }
+    button.primary { background: #edeae4; color: #1b1a17; border-color: #edeae4; }
+  }
+</style>
+<h1>Anthropic API key</h1>
+<p>Only needed to read resumes and write explanations. Everything else works without it.</p>
+<input id="key" type="password" placeholder="sk-ant-…" autofocus>
+<div class="row">
+  <button id="clear">Remove key</button>
+  <button id="save" class="primary">Save</button>
+</div>
+<p class="note" id="status"></p>
+<script>
+  const status = document.getElementById("status");
+  window.locationMatters.maskedKey().then((m) => {
+    status.textContent = m ? `A key ending ${m} is saved on this Mac.` : "No key saved. The key is stored in this app's own folder, never sent anywhere but Anthropic.";
+  });
+  document.getElementById("save").onclick = async () => {
+    await window.locationMatters.setKey(document.getElementById("key").value);
+    window.close();
+  };
+  document.getElementById("clear").onclick = async () => {
+    await window.locationMatters.setKey("");
+    window.close();
+  };
+  document.addEventListener("keydown", (e) => { if (e.key === "Enter") document.getElementById("save").click(); if (e.key === "Escape") window.close(); });
+</script>

@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "metro_id": "san_diego",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "north_park",
+      "name": "North Park",
+      "rent_1br": 2100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "artsy",
+        "nightlife",
+        "lgbtq"
+      ],
+      "blurb": "Craft breweries, old theaters and the most walkable strip in the city."
+    },
+    {
+      "id": "la_jolla",
+      "name": "La Jolla",
+      "rent_1br": 3000,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 5
+      },
+      "tags": [
+        "beach",
+        "upscale",
+        "outdoorsy"
+      ],
+      "blurb": "Cliffs, coves, sea lions and the most expensive coastline in San Diego."
+    },
+    {
+      "id": "pacific_beach",
+      "name": "Pacific Beach",
+      "rent_1br": 2500,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "nightlife",
+        "young_professional"
+      ],
+      "blurb": "Boardwalk, surf and the city's busiest beach bar scene."
+    },
+    {
+      "id": "hillcrest",
+      "name": "Hillcrest",
+      "rent_1br": 2200,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 3,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "lgbtq",
+        "foodie",
+        "young_professional"
+      ],
+      "blurb": "San Diego's LGBTQ+ center, walkable and full of restaurants."
+    },
+    {
+      "id": "little_italy",
+      "name": "Little Italy",
+      "rent_1br": 2700,
+      "commute_min": 5,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "foodie",
+        "upscale",
+        "young_professional"
+      ],
+      "blurb": "Saturday market, waterfront walks and new high-rises."
+    },
+    {
+      "id": "ocean_beach",
+      "name": "Ocean Beach",
+      "rent_1br": 2300,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "artsy"
+      ],
+      "blurb": "Bohemian beach town with a long pier and a Wednesday farmers market."
+    },
+    {
+      "id": "south_park",
+      "name": "South Park",
+      "rent_1br": 2200,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 2,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "foodie"
+      ],
+      "blurb": "Quiet craftsman blocks next to Balboa Park with a small shopping street."
+    },
+    {
+      "id": "point_loma",
+      "name": "Point Loma",
+      "rent_1br": 2400,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "family",
+        "outdoorsy"
+      ],
+      "blurb": "Harbor views, Cabrillo National Monument and sailing."
+    },
+    {
+      "id": "chula_vista",
+      "name": "Chula Vista",
+      "rent_1br": 2000,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 2,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "suburban",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Affordable family suburb near the bay and the border."
+    },
+    {
+      "id": "carlsbad",
+      "name": "Carlsbad",
+      "rent_1br": 2600,
+      "commute_min": 45,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 1,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "beach",
+        "family",
+        "suburban"
+      ],
+      "blurb": "Beach town up the coast with lagoons, good schools and biotech jobs."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+id,name,state,region,lat,lon,pop_m,col_index,rent_1br,home_k,income_k,unemp_pct,tech,finance,healthcare,education,government,manufacturing,hospitality,energy,jan_high_f,jul_high_f,precip_in,snow_in,sunny_days,walkability,transit,outdoor,culture,food,nightlife,airport,state_tax,lean,coastal,hazards
+rochester_ny,Rochester,NY,Northeast,43.16,-77.61,1.1,93,1200,230,70,3.9,3,2,5,5,3,4,2,1,32,81,34,99,165,3,2,3,3,3,3,2,high,-1,0,cold|lake_snow
+tucson,Tucson,AZ,Southwest,32.22,-110.97,1.1,95,1100,350,64,3.7,3,2,4,5,5,3,4,1,65,100,11,0,286,2,2,5,3,4,3,3,low,-1,0,heat|drought|wildfire
+honolulu,Honolulu,HI,West,21.31,-157.86,1.0,185,2100,1000,99,3.0,2,2,4,4,5,1,5,1,80,88,17,0,271,4,4,5,4,5,4,4,high,-2,1,hurricane|tsunami|flood
+tulsa,Tulsa,OK,South,36.15,-95.99,1.0,84,950,220,64,3.3,2,3,4,3,3,4,3,5,48,93,41,9,227,2,1,3,3,3,3,2,mid,2,0,tornado|hail|flood
+fresno,Fresno,CA,West,36.74,-119.79,1.0,110,1400,400,66,7.0,1,2,4,3,4,3,3,1,55,99,11,0,270,2,1,4,2,3,2,2,high,0,0,heat|drought|air_quality|wildfire
+worcester,Worcester,MA,Northeast,42.26,-71.80,1.0,110,1600,440,86,3.9,3,3,5,5,3,3,2,1,33,81,48,64,193,3,2,3,3,3,3,2,mid,-1,0,cold
+omaha,Omaha,NE,Midwest,41.26,-95.93,1.0,90,1100,280,80,2.5,3,5,4,3,3,3,3,1,34,87,31,26,215,2,1,2,3,3,3,3,mid,0,0,tornado|cold|hail
+bridgeport,Stamford–Bridgeport,CT,Northeast,41.05,-73.54,0.95,150,2300,650,110,4.0,3,5,4,3,3,3,3,1,38,84,48,30,195,4,4,4,4,4,3,3,high,-1,1,hurricane|flood|cold
+greenville_sc,Greenville,SC,Southeast,34.85,-82.40,1.0,90,1300,320,68,3.0,2,3,4,3,3,5,3,1,53,90,49,4,215,2,1,4,3,4,3,2,mid,2,0,tornado|heat
+albuquerque,Albuquerque,NM,Southwest,35.08,-106.65,0.92,92,1100,330,64,3.8,3,2,4,4,5,2,3,2,48,92,9,10,278,2,2,5,3,4,3,3,mid,-1,0,drought|wildfire|heat
+bakersfield,Bakersfield,CA,West,35.37,-119.02,0.91,105,1200,370,64,7.5,1,2,3,3,4,2,3,5,57,98,6,0,272,1,1,3,1,3,2,1,high,1,0,heat|air_quality|earthquake|drought
+albany,Albany,NY,Northeast,42.65,-73.76,0.90,97,1400,300,82,3.5,3,3,4,5,5,3,3,1,31,82,40,59,170,3,2,4,3,3,3,2,high,-1,0,cold|flood
+knoxville,Knoxville,TN,Southeast,35.96,-83.92,0.90,88,1200,330,66,3.0,3,2,4,5,4,3,3,2,48,87,48,6,203,2,1,5,3,3,3,2,none,2,0,tornado|flood
+el_paso,El Paso,TX,Southwest,31.76,-106.49,0.87,85,1000,230,55,4.5,2,2,4,4,5,3,3,1,58,96,9,3,297,2,2,4,3,4,3,2,none,-1,0,heat|drought
+baton_rouge,Baton Rouge,LA,South,30.45,-91.19,0.87,88,1100,250,66,3.8,2,2,4,4,5,4,3,5,62,92,62,0,210,1,1,2,3,4,3,2,low,1,0,hurricane|flood|heat
+mcallen,McAllen,TX,South,26.20,-98.23,0.89,78,900,190,48,6.0,1,2,4,3,4,2,3,1,70,97,24,0,238,1,1,2,2,3,2,2,none,-1,0,heat|hurricane|flood
+new_haven,New Haven,CT,Northeast,41.31,-72.92,0.86,112,1600,350,82,3.9,3,2,5,5,3,3,3,1,37,83,48,32,195,4,3,4,4,5,4,2,high,-1,1,hurricane|flood|cold
+allentown,Allentown,PA,Northeast,40.61,-75.49,0.87,97,1400,320,78,4.0,2,3,4,3,3,4,3,1,36,85,46,32,190,2,1,3,2,3,2,2,low,0,0,cold|flood
+oxnard,Ventura County,CA,West,34.20,-119.18,0.84,165,2400,850,105,4.5,3,2,4,3,4,3,3,2,68,78,16,0,275,2,1,5,3,4,3,2,high,-1,1,wildfire|earthquake|drought
+columbia_sc,Columbia,SC,Southeast,34.00,-81.03,0.85,88,1100,260,66,3.0,2,3,4,5,5,3,3,1,56,93,45,1,215,2,1,3,3,3,3,2,mid,1,0,heat|hurricane|tornado
+north_port,Sarasota,FL,Southeast,27.34,-82.53,0.88,110,1900,470,76,3.2,2,3,5,2,2,2,5,1,72,91,54,0,245,2,1,5,4,4,3,3,none,1,1,hurricane|flood|heat
+dayton,Dayton,OH,Midwest,39.76,-84.19,0.81,86,950,210,64,3.8,3,2,4,3,5,4,2,1,37,85,40,26,180,2,2,3,3,3,3,2,low,1,0,tornado|cold
+charleston_sc,Charleston,SC,Southeast,32.78,-79.93,0.85,105,1800,450,78,2.8,3,2,4,3,5,3,5,1,60,91,51,0,221,3,1,4,4,5,4,3,mid,0,1,hurricane|flood|heat
+greensboro,Greensboro,NC,Southeast,36.07,-79.79,0.78,87,1100,260,62,3.8,2,3,4,4,3,4,3,1,49,88,44,7,212,2,1,3,3,3,3,2,low,0,0,heat|tornado
+stockton,Stockton,CA,West,37.96,-121.29,0.80,125,1600,520,76,6.5,1,2,4,3,3,3,2,1,55,93,14,0,265,2,1,3,2,3,2,1,high,-1,0,flood|heat|drought
+cape_coral,Cape Coral–Fort Myers,FL,Southeast,26.56,-81.95,0.82,103,1700,420,70,3.4,2,2,4,2,3,2,5,1,75,92,55,0,245,1,1,5,2,3,3,3,none,2,1,hurricane|flood|heat
+boise,Boise,ID,Mountain,43.62,-116.20,0.80,105,1400,500,78,3.2,3,3,4,3,4,3,3,1,38,91,12,18,210,3,1,5,3,3,3,3,mid,1,0,wildfire|air_quality|cold
+colorado_springs,Colorado Springs,CO,Mountain,38.83,-104.82,0.77,103,1500,470,82,3.8,3,2,4,3,5,2,4,1,44,85,17,38,243,2,1,5,3,3,3,2,low,1,0,wildfire|hail
+little_rock,Little Rock,AR,South,34.75,-92.29,0.76,84,950,220,64,3.3,2,3,4,3,5,2,3,1,51,93,50,4,217,2,1,4,3,3,3,2,mid,1,0,tornado|flood|heat
+lakeland,Lakeland,FL,Southeast,28.04,-81.95,0.79,90,1400,320,62,4.0,1,2,4,2,2,3,3,1,72,92,50,0,235,1,1,3,2,3,2,1,none,2,0,hurricane|heat|flood
+des_moines,Des Moines,IA,Midwest,41.59,-93.62,0.73,90,1100,280,82,2.8,3,5,4,3,4,3,3,1,31,86,36,35,200,2,1,3,3,3,3,2,mid,0,0,tornado|cold|flood
+ogden,Ogden,UT,Mountain,41.22,-111.97,0.72,98,1300,470,88,2.7,2,2,3,3,5,4,3,1,37,92,21,60,220,2,1,5,2,2,2,1,low,2,0,earthquake|air_quality
+springfield_ma,Springfield,MA,Northeast,42.10,-72.59,0.70,98,1300,300,68,4.4,2,3,5,4,3,4,3,1,34,84,46,45,190,2,2,3,3,3,2,2,mid,-1,0,cold|flood
+madison,Madison,WI,Midwest,43.07,-89.40,0.69,100,1400,390,86,2.4,4,3,5,5,5,2,3,1,27,82,35,51,190,4,3,4,4,4,4,2,mid,-2,0,cold
+winston_salem,Winston-Salem,NC,Southeast,36.10,-80.24,0.68,87,1100,260,62,3.6,2,3,5,4,3,3,2,1,49,88,45,7,212,2,1,3,3,3,2,1,low,0,0,heat
+deltona,Daytona Beach,FL,Southeast,29.21,-81.02,0.70,92,1400,340,60,3.8,1,2,4,2,2,2,4,1,68,90,50,0,235,2,1,4,2,3,3,1,none,1,1,hurricane|flood|heat
+syracuse,Syracuse,NY,Northeast,43.05,-76.15,0.66,92,1100,220,68,4.0,2,2,5,5,4,3,2,1,31,82,40,124,160,3,2,4,3,3,3,2,high,-1,0,cold|lake_snow
+provo,Provo–Orem,UT,Mountain,40.23,-111.66,0.70,100,1300,520,92,2.5,5,2,3,5,3,3,2,1,38,93,19,60,225,2,2,5,2,2,1,1,low,2,0,earthquake|air_quality
+wichita,Wichita,KS,Midwest,37.69,-97.34,0.65,82,850,210,64,3.3,2,2,4,3,3,5,3,2,42,93,33,15,229,2,1,2,3,3,3,2,mid,1,0,tornado|hail|heat
+toledo,Toledo,OH,Midwest,41.65,-83.54,0.64,82,850,170,60,4.3,2,2,5,3,3,5,3,1,32,83,34,36,180,2,2,3,3,3,3,1,low,0,0,cold|flood
+durham,Durham–Chapel Hill,NC,Southeast,35.99,-78.90,0.61,102,1500,430,82,3.1,5,2,5,5,4,3,3,1,51,90,48,6,213,3,2,4,4,4,3,4,low,-2,0,hurricane|heat
+augusta,Augusta,GA,Southeast,33.47,-81.97,0.62,85,1000,240,60,3.8,3,2,5,3,5,3,3,1,58,93,45,1,215,1,1,3,2,3,2,1,mid,0,0,heat|tornado
+palm_bay,Melbourne–Space Coast,FL,Southeast,28.08,-80.61,0.63,95,1500,360,74,3.3,4,2,4,2,4,4,3,1,72,90,48,0,240,2,1,5,2,3,3,2,none,1,1,hurricane|flood|heat
+harrisburg,Harrisburg,PA,Northeast,40.27,-76.88,0.60,93,1200,270,76,3.5,2,3,4,3,5,3,3,1,38,86,41,31,190,2,1,3,2,3,2,2,low,0,0,flood|cold
+spokane,Spokane,WA,West,47.66,-117.43,0.60,100,1200,410,68,4.5,2,2,5,4,4,3,3,1,34,84,17,44,200,3,2,5,3,3,3,2,none,1,0,wildfire|air_quality|cold
+chattanooga,Chattanooga,TN,Southeast,35.05,-85.31,0.58,90,1300,320,66,3.2,2,4,4,3,3,4,3,2,50,89,52,3,205,3,2,5,3,3,3,2,none,1,0,tornado|flood|heat
+scranton,Scranton–Wilkes-Barre,PA,Northeast,41.41,-75.66,0.57,86,950,190,60,5.0,1,3,4,3,3,4,3,1,33,82,38,45,180,2,1,4,2,3,2,1,low,1,0,flood|cold
+lancaster_pa,Lancaster,PA,Northeast,40.04,-76.31,0.55,95,1300,320,76,3.2,2,3,4,3,2,5,3,1,38,86,43,30,190,3,1,3,3,4,2,1,low,1,0,flood|cold
+portland_me,Portland,ME,Northeast,43.66,-70.26,0.55,112,1700,450,82,2.6,2,3,5,3,3,3,4,1,31,79,47,62,195,4,2,5,4,5,4,2,mid,-2,1,cold|flood|hurricane
+lexington,Lexington,KY,South,38.04,-84.50,0.52,90,1100,300,68,3.6,2,2,5,5,4,4,3,1,41,86,46,11,190,2,1,4,3,3,3,2,low,-1,0,tornado|flood

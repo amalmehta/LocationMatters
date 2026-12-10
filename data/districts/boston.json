@@ -1,0 +1,528 @@
+{
+  "version": 1,
+  "metro_id": "boston",
+  "notes": "Approximate; ratings 1-5 (quiet: 5 = quietest). See data/SOURCES.md.",
+  "districts": [
+    {
+      "id": "back_bay",
+      "name": "Back Bay",
+      "rent_1br": 3500,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "upscale",
+        "young_professional"
+      ],
+      "blurb": "Brownstones on Commonwealth Avenue with Newbury Street shopping and the Esplanade."
+    },
+    {
+      "id": "south_end",
+      "name": "South End",
+      "rent_1br": 3300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "lgbtq",
+        "foodie",
+        "historic"
+      ],
+      "blurb": "Victorian row houses, parks and some of Boston's best restaurants."
+    },
+    {
+      "id": "jamaica_plain",
+      "name": "Jamaica Plain",
+      "rent_1br": 2600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "outdoorsy",
+        "artsy",
+        "diverse",
+        "family"
+      ],
+      "blurb": "Jamaica Pond and the Arnold Arboretum with a creative, progressive community."
+    },
+    {
+      "id": "somerville",
+      "name": "Somerville (Davis/Union)",
+      "rent_1br": 2800,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 3,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "young_professional",
+        "artsy",
+        "foodie",
+        "tech"
+      ],
+      "blurb": "Squares full of bars and restaurants on the Green and Red lines."
+    },
+    {
+      "id": "cambridge_central",
+      "name": "Cambridge (Central/Kendall)",
+      "rent_1br": 3300,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "tech",
+        "student",
+        "young_professional"
+      ],
+      "blurb": "Biotech and tech campuses next to MIT and Harvard."
+    },
+    {
+      "id": "seaport",
+      "name": "Seaport",
+      "rent_1br": 3900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 4,
+        "quiet": 3,
+        "family": 2,
+        "green": 2,
+        "dining": 4
+      },
+      "tags": [
+        "tech",
+        "upscale",
+        "young_professional"
+      ],
+      "blurb": "Glassy new waterfront towers near innovation offices and harbor walks."
+    },
+    {
+      "id": "brookline",
+      "name": "Brookline",
+      "rent_1br": 2900,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "upscale"
+      ],
+      "blurb": "Top schools, tree-lined streets and quick Green Line trips into the city."
+    },
+    {
+      "id": "north_end",
+      "name": "North End",
+      "rent_1br": 2900,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 2,
+        "family": 2,
+        "green": 2,
+        "dining": 5
+      },
+      "tags": [
+        "historic",
+        "foodie"
+      ],
+      "blurb": "Boston's Little Italy with narrow historic streets and bakeries."
+    },
+    {
+      "id": "allston",
+      "name": "Allston / Brighton",
+      "rent_1br": 2300,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 4,
+        "quiet": 2,
+        "family": 2,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "young_professional"
+      ],
+      "blurb": "Affordable student-heavy area near BU and BC with a dive-bar music scene."
+    },
+    {
+      "id": "dorchester",
+      "name": "Dorchester (Savin Hill)",
+      "rent_1br": 2200,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 3
+      },
+      "tags": [
+        "diverse",
+        "family",
+        "beach"
+      ],
+      "blurb": "Triple-deckers, beaches and Red Line access at lower rents than downtown."
+    },
+    {
+      "id": "beacon_hill",
+      "name": "Beacon Hill",
+      "rent_1br": 3600,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 5,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "upscale"
+      ],
+      "blurb": "Gaslit brick streets below the State House, the city's oldest look."
+    },
+    {
+      "id": "fenway",
+      "name": "Fenway / Kenmore",
+      "rent_1br": 3000,
+      "commute_min": 10,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 2,
+        "green": 4,
+        "dining": 5
+      },
+      "tags": [
+        "student",
+        "nightlife"
+      ],
+      "blurb": "Ballpark, colleges and the Emerald Necklace parks."
+    },
+    {
+      "id": "charlestown",
+      "name": "Charlestown",
+      "rent_1br": 3100,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "historic",
+        "family"
+      ],
+      "blurb": "Bunker Hill, the Navy Yard and steep rows of colonial houses."
+    },
+    {
+      "id": "east_boston",
+      "name": "East Boston",
+      "rent_1br": 2500,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "diverse",
+        "foodie",
+        "beach"
+      ],
+      "blurb": "Harbor views, Latin American food and the shortest hop to the airport."
+    },
+    {
+      "id": "cambridge_porter",
+      "name": "Cambridge (Porter/North)",
+      "rent_1br": 3100,
+      "commute_min": 20,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 4,
+        "green": 3,
+        "dining": 5
+      },
+      "tags": [
+        "student",
+        "family",
+        "foodie"
+      ],
+      "blurb": "Quieter Cambridge streets near Harvard with a red line stop."
+    },
+    {
+      "id": "arlington",
+      "name": "Arlington",
+      "rent_1br": 2700,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "suburban"
+      ],
+      "blurb": "Bike path, strong schools and a steady commuter bus to Harvard."
+    },
+    {
+      "id": "medford",
+      "name": "Medford / Tufts",
+      "rent_1br": 2600,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 4,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "family",
+        "diverse"
+      ],
+      "blurb": "Tufts campus, the Mystic River and the new Green Line extension."
+    },
+    {
+      "id": "quincy",
+      "name": "Quincy",
+      "rent_1br": 2400,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 3,
+        "quiet": 4,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "diverse",
+        "beach"
+      ],
+      "blurb": "Red Line access, beaches and the lowest prices near the city."
+    },
+    {
+      "id": "watertown",
+      "name": "Watertown",
+      "rent_1br": 2600,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 4,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "diverse"
+      ],
+      "blurb": "Armenian community, riverside paths and a quiet grid."
+    },
+    {
+      "id": "roslindale",
+      "name": "Roslindale",
+      "rent_1br": 2400,
+      "commute_min": 25,
+      "ratings": {
+        "safety": 4,
+        "walkability": 4,
+        "transit": 4,
+        "nightlife": 2,
+        "quiet": 4,
+        "family": 5,
+        "green": 5,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "diverse",
+        "outdoorsy"
+      ],
+      "blurb": "Village square with a commuter rail stop and the arboretum nearby."
+    },
+    {
+      "id": "newton",
+      "name": "Newton",
+      "rent_1br": 3200,
+      "commute_min": 30,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 3,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "family",
+        "upscale",
+        "suburban"
+      ],
+      "blurb": "Thirteen villages, top schools and the priciest suburban housing."
+    },
+    {
+      "id": "south_boston",
+      "name": "South Boston",
+      "rent_1br": 3000,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 4,
+        "walkability": 5,
+        "transit": 4,
+        "nightlife": 5,
+        "quiet": 2,
+        "family": 3,
+        "green": 3,
+        "dining": 4
+      },
+      "tags": [
+        "young_professional",
+        "nightlife",
+        "beach"
+      ],
+      "blurb": "Beaches, a dense bar scene and a quick bus to downtown."
+    },
+    {
+      "id": "mission_hill",
+      "name": "Mission Hill",
+      "rent_1br": 2400,
+      "commute_min": 15,
+      "ratings": {
+        "safety": 3,
+        "walkability": 4,
+        "transit": 5,
+        "nightlife": 3,
+        "quiet": 3,
+        "family": 2,
+        "green": 4,
+        "dining": 4
+      },
+      "tags": [
+        "student",
+        "diverse"
+      ],
+      "blurb": "Hospitals and colleges with the cheapest rents close to the center."
+    },
+    {
+      "id": "lexington",
+      "name": "Lexington",
+      "rent_1br": 3100,
+      "commute_min": 35,
+      "ratings": {
+        "safety": 5,
+        "walkability": 3,
+        "transit": 2,
+        "nightlife": 2,
+        "quiet": 5,
+        "family": 5,
+        "green": 5,
+        "dining": 3
+      },
+      "tags": [
+        "family",
+        "historic",
+        "suburban"
+      ],
+      "blurb": "Revolutionary history, top-ranked schools and big lots."
+    }
+  ]
+}
