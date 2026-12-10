@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The neighborhood and city photos in app/photos/ are not covered by this
-licence. Each keeps its own Creative Commons or public-domain licence, credited
-in data/photo_credits.json and data/metro_photo_credits.json. Map geometry from
-OpenStreetMap is © OpenStreetMap contributors, under the ODbL.

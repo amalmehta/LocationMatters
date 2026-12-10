@@ -4,7 +4,7 @@ What's where. Generated files say what generates them; edit their sources instea
 
 ```
 README.md                    what it is, a screenshot, links
-LICENSE                      MIT, for the code (photos keep their own licences)
+LICENSE                      MIT, for the code (photo and map licences: README)
 location_matters.md          the project spec: goals, constraints, decisions, changelog
 CLAUDE.md, Shortcuts.md      working notes for Claude Code sessions on this repo
 package.json                 `npm test` and `npm run data`; no dependencies
