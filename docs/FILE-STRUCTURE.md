@@ -65,7 +65,7 @@ desktop/                     the macOS app (Electron)
   preload.js                 gives the page the Artifact's window.claude.use() shape
   key.html                   the API-key dialog
   sync-renderer.mjs          copies app/ into renderer/ with a CSP-wrapped page
-  smoke-test.mjs             21 end-to-end checks against the synced UI
+  smoke-test.mjs             25 end-to-end checks against the synced UI
   icon.png, icon.icns, icon.iconset/  app icon
   package.json               scripts: start, dist, dmg
   renderer/, dist/, node_modules/     generated, not in git

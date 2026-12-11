@@ -40,6 +40,9 @@ Everything else works: the survey, rankings, maps, city pages and rental links.
 5. **Roommates** (web Artifact only): post one listing per city, after a
    consent tick, and see others ranked by how well they match you.
 
+To see what's stored about you, or delete it, open "What's saved, and deleting
+it" under the results. Delete asks once to confirm, then starts the page over.
+
 `samples/resume_sample.txt` is a made-up resume for trying the resume step.
 
 ## Run the tests
@@ -80,13 +83,14 @@ npm start
 `npm run data` in the root first if you changed any data.
 
 - **Answers** save to `~/Library/Application Support/Location Matters/answers.json`.
-  The app menu's "Reveal Saved Answers…" shows the file.
+  The app menu's "Reveal Saved Answers…" shows the file; "What's saved, and
+  deleting it" in the page deletes it.
 - **Resume reading and explanations** need an Anthropic API key, set from the
   app menu ("Anthropic API Key…") or the `ANTHROPIC_API_KEY` environment
   variable. Calls are billed to that key.
 - **The roommate tab is hidden**: listings are shared and need the web version.
 
-Check the Mac app end to end (expect 21 passing checks):
+Check the Mac app end to end (expect 25 passing checks):
 
 ```bash
 cd desktop

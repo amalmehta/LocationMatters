@@ -389,3 +389,4 @@ FUTURE (not in scope):
 - 2026-11-09 — updated the meta-instructions to the current meta doc
 - 2026-12-10 — updated the meta-instructions to the current meta doc
 - 2026-12-10 — open-sourced: git repo with .gitignore, MIT licence, README screenshot and doc links; added docs/INSTRUCTIONS.md, docs/SYSTEM-DESIGN.md, docs/FILE-STRUCTURE.md
+- 2026-12-11 — saved answers can be deleted in the app ("What's saved, and deleting it", web and Mac), with an inline confirm; smoke test grew to 25 checks

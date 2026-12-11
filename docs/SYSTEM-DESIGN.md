@@ -101,6 +101,12 @@ shareable.
 `data/users/<viewer id>/profile` in the Artifact `db`. On the Mac, the same
 object is written to `~/Library/Application Support/Location Matters/answers.json`.
 
+**Deleting saved answers.** "What's saved, and deleting it", under the
+results, says what is stored and where. Delete asks once more inline, then
+`forgetAnswers()` stops any pending or running save (so it can't write the
+answers back), deletes the profile document (on the Mac, `answers.json`), and
+resets the page to step 1. Nothing is saved again until an answer changes.
+
 **Roommates (web only).** Each viewer has one document at
 `roommates/<viewer id>` holding at most one listing per metro, posted only
 after a consent tick. Other people's
@@ -113,8 +119,8 @@ listings pass through `cleanListing()` before display and are ranked with
 |---|---|---|---|
 | Metro and neighborhood figures | `data/raw/*.csv`, bundled into `app/` | Anyone with the code or the page | Until edited |
 | Photos and credits | `app/photos/`, `data/photo_credits.json`, `data/metro_photo_credits.json` | Anyone | Until refetched |
-| Profile and survey answers (web) | Artifact `db`, `data/users/<id>/profile` | That viewer only | Indefinitely: there is no in-app delete yet (see Known limits) |
-| Profile and survey answers (Mac) | `answers.json` in the app's support folder | Anyone with access to that Mac account | Until deleted by hand (the app menu reveals the file) |
+| Profile and survey answers (web) | Artifact `db`, `data/users/<id>/profile` | That viewer only | Until they delete it ("What's saved, and deleting it") |
+| Profile and survey answers (Mac) | `answers.json` in the app's support folder | Anyone with access to that Mac account | Until they delete it in the app, or remove the file |
 | Anthropic API key (Mac) | `settings.json` in the same folder, or `ANTHROPIC_API_KEY` | Anyone with access to that Mac account | Until replaced |
 | Roommate listings (web) | Artifact `db`, `roommates/<id>` | Everyone who can open the artifact; only the author can change or delete | Until the author deletes it |
 | Feedback (web) | Artifact `db`, `feedback/<id>/entries` | The artifact owner | Indefinitely |
@@ -161,9 +167,10 @@ listings pass through `cleanListing()` before display and are ranked with
   data: scoring direction (raising a weight moves its metros up), dealbreakers,
   profile and notes normalisation, roommate cleaning and matching, map maths,
   rental links, and that every neighborhood has a licensed photo.
-- `desktop/smoke-test.mjs` loads the synced UI in Electron and runs 21 checks
+- `desktop/smoke-test.mjs` loads the synced UI in Electron and runs 25 checks
   end to end: survey, ranking, city page, map keyboard access, photos, rental
-  links, saving and no console errors.
+  links, saving, deleting saved answers (cancel keeps them, delete removes them
+  and they stay gone) and no console errors.
 - `npm run data` rebuilds every generated data file; on an unchanged checkout it
   changes nothing but the `generated` date in `data/metros.json`.
 
@@ -177,9 +184,8 @@ listings pass through `cleanListing()` before display and are ranked with
 - 22 of 45 cities have published neighborhood boundaries; the rest use Voronoi
   cells around each neighborhood's center.
 - Scanned (image-only) PDF resumes can't be read; pasting text is the fallback.
-- Saved answers can't be deleted from inside the app: "Start over" restarts the
-  survey but keeps what's stored. On the web there is no delete at all; on the
-  Mac the file has to be removed by hand.
+- Deleting saved answers doesn't touch roommate listings (each is deleted from
+  its city's Roommates tab) or feedback already sent, and there's no export yet.
 - The Mac app stores the API key in a plain JSON file, not the Keychain, and is
   unsigned.
 - Rental-site link formats can't be machine-checked because the sites block

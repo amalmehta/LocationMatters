@@ -105,6 +105,24 @@ app.whenReady().then(async () => {
   await isTrue(() => store?.shortlist?.length === 1);
   check("answers saved locally", Boolean(store?.survey), store ? `keys: ${Object.keys(store).join(", ")}` : "nothing written");
   check("shortlist saved", Array.isArray(store?.shortlist) && store.shortlist.length === 1);
+
+  // deleting saved answers: Cancel keeps them, Delete removes them and they stay gone
+  await waitFor("document.querySelector('#forget')");
+  check("saved-data section says where answers live", /answers\.json/.test(await run("document.querySelector('#saved-body')?.textContent")));
+  await run("document.querySelector('#forget').click()");
+  await waitFor("document.querySelector('#forget-no')");
+  await run("document.querySelector('#forget-no').click()");
+  await waitFor("document.querySelector('#forget')");
+  check("cancel keeps saved answers", Boolean(store?.survey));
+  await run("document.querySelector('#forget').click()");
+  await waitFor("document.querySelector('#forget-yes')");
+  await run("document.querySelector('#forget-yes').click()");
+  await isTrue(() => store === null);
+  await waitFor("document.querySelector('#save-status')?.textContent === 'Deleted from this Mac'");
+  await new Promise((r) => setTimeout(r, 1600)); // longer than the save debounce
+  check("delete removes saved answers", store === null, store ? `still has: ${Object.keys(store).join(", ")}` : "");
+  check("page starts over after delete", (await run("document.querySelector('.step-head h2')?.textContent")) === "Start with your work"
+    && (await run("document.querySelector('#save-status')?.textContent")) === "Deleted from this Mac");
   check("no console errors", errors.length === 0, errors.slice(0, 2).join(" | "));
 
   for (const c of checks) console.log(`${c.ok ? "✓" : "✗"} ${c.name}${c.detail ? `  (${c.detail})` : ""}`);
