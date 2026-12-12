@@ -89,6 +89,7 @@ const state = {
   compare: false,
   room: { listings: [], mine: null, draft: null, consent: false, status: "", editing: false, unsub: null },
   metroResult: null,
+  forget: "idle", // deleting saved answers: idle | confirm | busy | error
 };
 
 const platform = { db: null, doc: null, uid: null, sample: null };
@@ -490,6 +491,7 @@ function renderAbout() {
   const panel = $("#about-panel");
   if (!panel) return;
   const metros = METROS.length;
+  const savedOpen = $("#saved-about")?.open ?? false;
   panel.innerHTML = `
     <details class="about">
       <summary>How accurate is this data?</summary>
@@ -505,7 +507,40 @@ function renderAbout() {
           <li><strong>The ranking is a fixed formula</strong> you can see in each breakdown. Claude only writes explanations; it never changes a score.</li>
         </ul>
       </div>
+    </details>
+    <details class="about" id="saved-about" ${savedOpen ? "open" : ""}>
+      <summary>What's saved, and deleting it</summary>
+      <div class="about-body" id="saved-body"></div>
     </details>`;
+  renderSaved();
+}
+
+// Says plainly what is kept and where, and lets the person delete it.
+function renderSaved() {
+  const body = $("#saved-body");
+  if (!body) return;
+  if (!platform.doc) {
+    body.innerHTML = `<p class="note">${platform.checked
+      ? "Nothing is saved in this view. Your answers stay in this tab and are gone when you close it."
+      : "Checking whether answers can be saved…"}</p>`;
+    return;
+  }
+  const where = DESKTOP
+    ? "in a file on this Mac (Application Support › Location Matters › answers.json). Anyone using this Mac account can open it."
+    : "in your claude.ai account, where only you can read them.";
+  const f = state.forget;
+  body.innerHTML = `
+    <p class="note">Your work profile, survey answers, neighborhood answers and shortlists are saved ${where} Your resume text is never saved.${DESKTOP ? "" : " Roommate listings you post are kept apart from this: delete each one from its city's Roommates tab."} Feedback you send goes to the app's owner and isn't removed here.</p>
+    ${f === "confirm"
+      ? `<div class="row" role="group" aria-label="Confirm deleting your saved answers">
+          <span class="note"><strong>Delete your saved answers?</strong> This can't be undone.</span>
+          <button type="button" class="btn small danger" id="forget-yes">Delete</button>
+          <button type="button" class="btn small" id="forget-no">Cancel</button>
+        </div>`
+      : `<div class="row">
+          <button type="button" class="btn small" id="forget" ${f === "busy" ? "disabled" : ""}>${f === "busy" ? "Deleting…" : "Delete my saved answers"}</button>
+          ${f === "error" ? `<span class="note" role="alert">Couldn't delete. Try again in a moment.</span>` : ""}
+        </div>`}`;
 }
 
 function renderShortlist() {
@@ -1084,12 +1119,42 @@ async function flushSave() {
     });
     setSaveStatus(DESKTOP ? "Saved on this Mac" : "Saved to your account", "saved");
   } catch (e) {
-    if (e.code === "invalid_argument") { platform.doc = null; setSaveStatus("View-only: answers aren't saved", "error"); }
+    if (e.code === "invalid_argument") { platform.doc = null; setSaveStatus("View-only: answers aren't saved", "error"); renderSaved(); }
     else setSaveStatus("Couldn't save. Your next change will try again.", "error");
   } finally {
     saving = false;
     if (saveAgain) { saveAgain = false; flushSave(); }
   }
+}
+
+// Deletes the saved answers, then starts the page over as if on a first visit.
+// A pending or running save is stopped first so it can't write the answers back.
+async function forgetAnswers() {
+  state.forget = "busy";
+  renderSaved();
+  clearTimeout(saveTimer);
+  saveAgain = false;
+  while (saving) await new Promise((r) => setTimeout(r, 50));
+  try {
+    await platform.doc.delete();
+  } catch {
+    state.forget = "error";
+    renderSaved();
+    return;
+  }
+  resumeCtl?.abort();
+  explainCtl?.abort();
+  Object.assign(state, {
+    profile: { ...BLANK_PROFILE }, started: false, survey: defaultSurvey(), districtSurveys: {},
+    shortlist: [], shortlistDistricts: [], compare: false, phase: "guided", step: 0, visited: 0, msg: null,
+    expanded: new Set(), limit: 10, explain: { status: "idle", text: "", forKey: "" }, why: {}, whyBusy: null,
+    forget: "idle",
+  });
+  renderAnswers();
+  if (state.mode === "districts") closeCity();
+  else renderResultsShell();
+  setSaveStatus(DESKTOP ? "Deleted from this Mac" : "Deleted from your account");
+  $("#step-title")?.focus();
 }
 
 async function connect() {
@@ -1129,6 +1194,7 @@ async function connect() {
   renderProfile();
   renderExplain();
   renderFeedback();
+  renderSaved();
 }
 
 /* ---------- Feedback ---------- */
@@ -1285,6 +1351,9 @@ document.addEventListener("click", (e) => {
       case "cancel-listing": state.room.draft = null; state.room.editing = false; state.room.status = ""; renderRoommates(); break;
       case "save-listing": saveListing(); break;
       case "delete-listing": deleteListing(); break;
+      case "forget": state.forget = "confirm"; renderSaved(); $("#forget-no")?.focus(); break;
+      case "forget-no": state.forget = "idle"; renderSaved(); $("#forget")?.focus(); break;
+      case "forget-yes": forgetAnswers(); break;
       case "explain": explainTop3(); break;
       case "stop-explain": explainCtl?.abort(); break;
       case "fb-toggle": renderFeedback(!$("#fb-form")); break;

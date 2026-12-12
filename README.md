@@ -85,7 +85,7 @@ cd desktop
 npm install          # once
 npm start            # run it
 npm run dmg          # build dist/Location Matters-1.0.0.dmg
-npx electron smoke-test.mjs   # 21 checks against the synced UI
+npx electron smoke-test.mjs   # 25 checks against the synced UI
 ```
 
 `sync-renderer.mjs` copies `app/` into `desktop/renderer`, so rebuild the web
